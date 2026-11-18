@@ -1,0 +1,19 @@
+# Zero-Storage & Security Rules (Do NOT commit raw media or API keys)
+*.mp4
+*.mkv
+*.webm
+*.avi
+*.mov
+*.flv
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.ogg
+*.flac
+
+.env
+*.key
+__pycache__/
+*.py[cod]
+tmp_*/

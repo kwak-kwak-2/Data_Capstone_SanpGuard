@@ -1,0 +1,156 @@
+# Western Creature Horror Short Films Only (<= 20 min, auto-collected via YouTube Data API v3)
+# Format: url,domain_type,license_type
+# [STANDARD | 791s | Crypt TV] BEAST UNDER THE BED | "Flesh And Blood" | Crypt TV Monster Universe | Short Film
+https://www.youtube.com/watch?v=s8BEcfSer9Q,short_film,standard
+# [STANDARD | 750s | Screamfest] Monsters | Scary Short Horror Film | Screamfest
+https://www.youtube.com/watch?v=36rjDJ81GK0,short_film,standard
+# [STANDARD | 573s | Screamfest] Intruders | Scary Short Horror Film | Screamfest
+https://www.youtube.com/watch?v=fSWFUFdV5TU,short_film,standard
+# [STANDARD | 562s | Crypt TV] RUBBERNECK | Crypt TV Monster Universe | Short Film
+https://www.youtube.com/watch?v=SWlGbcvFLtI,short_film,standard
+# [STANDARD | 465s | Crypt TV] KEEP OUT | Crypt TV Monster Universe | Short Film
+https://www.youtube.com/watch?v=31a2EzUoWic,short_film,standard
+# [STANDARD | 282s | Crypt TV] Sleep Tight | Short Film
+https://www.youtube.com/watch?v=8luATe3HEI8,short_film,standard
+# [STANDARD | 389s | Crypt TV] MISS ANNITY | "Prim And Proper" | S1E1 | Crypt TV Monster Universe | Short Film
+https://www.youtube.com/watch?v=r6hzO5ngKBs,short_film,standard
+# [STANDARD | 387s | Crypt TV] Strange Creatures | Short Film
+https://www.youtube.com/watch?v=gVKIWLYU-bk,short_film,standard
+# [STANDARD | 206s | Crypt TV] THE TEDDY BEAR'S PICNIC | Featured Creature | Short Film
+https://www.youtube.com/watch?v=N8zPa9pBxjk,short_film,standard
+# [STANDARD | 181s | Bloody Cuts - Horror Short Films] "Dare" - POV Horror Short
+https://www.youtube.com/watch?v=2eryUkfziro,short_film,standard
+# [STANDARD | 1170s | Crypt TV] SCAMP | "Arrival" | Crypt TV Monster Universe | Short Film
+https://www.youtube.com/watch?v=mzXfhSkbXTE,short_film,standard
+# [STANDARD | 1115s | Crypt TV] CAMP MONSTER | "The Mauler" | Crypt TV Monster Universe | Short Film
+https://www.youtube.com/watch?v=zhK9flGswkY,short_film,standard
+# [STANDARD | 1092s | Screamfest] THE AUTUMN OF ZAO | HORROR/FANTASY SHORT | SCREAMFEST
+https://www.youtube.com/watch?v=vy8fgfEdpQo,short_film,standard
+# [STANDARD | 1091s | Crypt TV] Vines | Short Film
+https://www.youtube.com/watch?v=4sTgW6FkJU4,short_film,standard
+# [STANDARD | 1073s | Screamfest] Tinglewood: A Family Camping Trip Turns Deadly In This Scary Short Horror Film From Screamfest
+https://www.youtube.com/watch?v=_sOZcsC27ZE,short_film,standard
+# [STANDARD | 1032s | Crypt TV] SEW | Featured Creature | Short Film
+https://www.youtube.com/watch?v=9lmo6HcAk0w,short_film,standard
+# [STANDARD | 901s | Screamfest] Darker Short Horror Film | Screamfest
+https://www.youtube.com/watch?v=AEBicPWtobg,short_film,standard
+# [STANDARD | 890s | Crypt TV] DREAM SCREECHERS | "Purple Paradise" | Crypt TV Monster Universe | Short Film
+https://www.youtube.com/watch?v=odlO-IHsVPc,short_film,standard
+# [STANDARD | 855s | Crypt TV] AN EVENING WITH OLIVER | Featured Creature | Short Film
+https://www.youtube.com/watch?v=aRN_Zt1rT9w,short_film,standard
+# [STANDARD | 836s | Bloody Cuts - Horror Short Films] “Don't Move” - Award Winning Horror Film
+https://www.youtube.com/watch?v=f9jd6lyGvMI,short_film,standard
+# [STANDARD | 811s | Screamfest] Short Horror Film The Rotting of Casey Culpepper | Screamfest
+https://www.youtube.com/watch?v=_sWXaYcpQOk,short_film,standard
+# [STANDARD | 751s | Screamfest] A Good Scream Short Horror Film | Screamfest
+https://www.youtube.com/watch?v=St9XgkZuu2Q,short_film,standard
+# [STANDARD | 741s | Crypt TV] Dunwich | Short Film
+https://www.youtube.com/watch?v=yEbWWz9rsZQ,short_film,standard
+# [STANDARD | 697s | Screamfest] Dead Packet | Short Horror Film | Screamfest
+https://www.youtube.com/watch?v=Wb8_CZi8YVg,short_film,standard
+# [STANDARD | 695s | Screamfest] My Mother Mary | Horror Short Film | Screamfest
+https://www.youtube.com/watch?v=Uj5rX3HUo6g,short_film,standard
+# [STANDARD | 595s | Crypt TV] LIMP | Featured Creature | Short Film
+https://www.youtube.com/watch?v=MLkwJKBEVSA,short_film,standard
+# [STANDARD | 576s | Crypt TV] The Clayman | Short Film
+https://www.youtube.com/watch?v=lhLrYZe4I1k,short_film,standard
+# [STANDARD | 558s | Bloody Cuts - Horror Short Films] "Dead Man's Lake" - Twisted Short Horror Film - BLOODY CUTS
+https://www.youtube.com/watch?v=D7uWygcyHrM,short_film,standard
+# [STANDARD | 553s | Crypt TV] LET ME PLAY | Featured Creature | Short Film
+https://www.youtube.com/watch?v=pjKITjS4JSU,short_film,standard
+# [STANDARD | 551s | Crypt TV] OLD MACDONALD | Featured Creature | Short Film
+https://www.youtube.com/watch?v=w467AlZzi84,short_film,standard
+# [STANDARD | 548s | Screamfest] Mr Dentonn | Scary Short Horror Film | Screamfest
+https://www.youtube.com/watch?v=htaFpAeXJ34,short_film,standard
+# [STANDARD | 542s | Screamfest] Black Eyed Child (BEC) | Scary Horror Short | Screamfest
+https://www.youtube.com/watch?v=-712lIK9DE8,short_film,standard
+# [STANDARD | 539s | Crypt TV] HELIX | Featured Creature | Short Film
+https://www.youtube.com/watch?v=hV99fv7fZWU,short_film,standard
+# [STANDARD | 531s | Crypt TV] FATHER | Featured Creature | Short Film
+https://www.youtube.com/watch?v=vZ6fDt5f_rg,short_film,standard
+# [STANDARD | 509s | Crypt TV] The Babysitter Murders: Timing's Off | Short Film
+https://www.youtube.com/watch?v=s3YOkGO3bAE,short_film,standard
+# [STANDARD | 493s | Crypt TV] THE CROSSING | Featured Creature | Short Film
+https://www.youtube.com/watch?v=B0kzRpwRaD0,short_film,standard
+# [STANDARD | 488s | Crypt TV] "Thing in the Dark" | Short Film
+https://www.youtube.com/watch?v=19ryyXaVWsE,short_film,standard
+# [STANDARD | 481s | Bloody Cuts - Horror Short Films] "Prey" - Scary Short Horror Film - BLOODY CUTS
+https://www.youtube.com/watch?v=JKCjVyTSZ1I,short_film,standard
+# [STANDARD | 465s | Screamfest] Psycho Therapy Short Horror Film | Screamfest
+https://www.youtube.com/watch?v=Trax8qtVXUE,short_film,standard
+# [STANDARD | 453s | Screamfest] Welcome To Our Home Horror Short Film | Screamfest
+https://www.youtube.com/watch?v=wj_FUFKPMm4,short_film,standard
+# [STANDARD | 448s | Screamfest] Mad Machine Short Horror Film | Screamfest
+https://www.youtube.com/watch?v=2CkkbD2Ma4A,short_film,standard
+# [STANDARD | 446s | Crypt TV] MISS ANNITY | "Baby On Board" | S1E2 | Crypt TV Monster Universe | Short Film
+https://www.youtube.com/watch?v=JGlUlOZz6hY,short_film,standard
+# [STANDARD | 446s | Crypt TV] TRUTH OR SCARE | Featured Creature | Short Film
+https://www.youtube.com/watch?v=tSLQMlKaTKU,short_film,standard
+# [STANDARD | 438s | Bloody Cuts - Horror Short Films] "Mother Died" - Chilling Short Horror Film - Bloody Cuts
+https://www.youtube.com/watch?v=FPGajeDRAM8,short_film,standard
+# [STANDARD | 435s | Screamfest] The Visitant | Scary Short Horror Film | Screamfest
+https://www.youtube.com/watch?v=Yn31BfAGk6E,short_film,standard
+# [STANDARD | 428s | Bloody Cuts - Horror Short Films] "Death Scenes" - Scary Horror Film (HD) - BLOODY CUTS
+https://www.youtube.com/watch?v=hhBCYRcC3bA,short_film,standard
+# [STANDARD | 427s | Crypt TV] LAUNDRY NIGHT | Featured Creature | Short Film
+https://www.youtube.com/watch?v=d4BfFJu9_Qw,short_film,standard
+# [STANDARD | 425s | Crypt TV] EMOJIHEAD | Featured Creature | Short Film
+https://www.youtube.com/watch?v=L-tXg6yhgrY,short_film,standard
+# [STANDARD | 408s | Crypt TV] HER LIPS ARE MINE | Featured Creature | Short Film
+https://www.youtube.com/watch?v=x1msEk1c0Hw,short_film,standard
+# [STANDARD | 400s | Crypt TV] CRAWL SPACE | Featured Creature | Short Film
+https://www.youtube.com/watch?v=5bJ_su15frA,short_film,standard
+# [STANDARD | 397s | Bloody Cuts - Horror Short Films] "Mother Died: Remastered" - Gut Wrenching Short Horror Film - Bloody Cuts
+https://www.youtube.com/watch?v=PvrXHqf3Cg8,short_film,standard
+# [STANDARD | 394s | Crypt TV] JOVIAN PROJECT | Featured Creature | Short Film
+https://www.youtube.com/watch?v=b1DXQ-_onv0,short_film,standard
+# [STANDARD | 393s | Crypt TV] DAVE LIVE | Featured Creature | Short Film
+https://www.youtube.com/watch?v=dq9KwpK_OoI,short_film,standard
+# [STANDARD | 350s | Bloody Cuts - Horror Short Films] "Deathly Presents" - Christmas Short Horror Film - BLOODY CUTS
+https://www.youtube.com/watch?v=dZuRlvVWJ30,short_film,standard
+# [STANDARD | 331s | Bloody Cuts - Horror Short Films] "Stitches" - Frightening Short Horror Film - BLOODY CUTS
+https://www.youtube.com/watch?v=Ji4ZdqewhEA,short_film,standard
+# [STANDARD | 320s | Crypt TV] SHELLEY | "The Old School Tie" | S2E3 | Crypt TV Monster Universe | Short Film
+https://www.youtube.com/watch?v=Gg97uf9mFoY,short_film,standard
+# [STANDARD | 317s | Bloody Cuts - Horror Short Films] The Nest - Found Footage Horror Short
+https://www.youtube.com/watch?v=Ma8jfhGywy4,short_film,standard
+# [STANDARD | 312s | Screamfest] Juliette Wasn't Invited Tonight: A Short Horror Film | Screamfest
+https://www.youtube.com/watch?v=Xok91KgMUdg,short_film,standard
+# [STANDARD | 308s | Crypt TV] TIXIE | Featured Creature | Short Film
+https://www.youtube.com/watch?v=Z_9SPtAY2Po,short_film,standard
+# [STANDARD | 308s | Crypt TV] MISTER SANDMAN: OLIVIA'S GHOST | Featured Creature | Short Film
+https://www.youtube.com/watch?v=iOECfjQHcHo,short_film,standard
+# [STANDARD | 301s | Crypt TV] BEAUTY JUICE | Featured Creature | Short Film
+https://www.youtube.com/watch?v=HQ16Z0rW7dY,short_film,standard
+# [STANDARD | 292s | Crypt TV] 20 HZ | Featured Creature | Short Film
+https://www.youtube.com/watch?v=CxHLLIN5sJs,short_film,standard
+# [STANDARD | 277s | Crypt TV] NIGHTSHADE LABS | Featured Creature | Short Film
+https://www.youtube.com/watch?v=XLXOV6Tg4so,short_film,standard
+# [STANDARD | 276s | Crypt TV] Housewife | Short Film
+https://www.youtube.com/watch?v=PzhBbnOhTQM,short_film,standard
+# [STANDARD | 249s | Crypt TV] MOMMY | Featured Creature | Short Film
+https://www.youtube.com/watch?v=MfcPtYIXU8I,short_film,standard
+# [STANDARD | 248s | Crypt TV] MORDEO | "NO ESCAPE" | S1E5 | Crypt TV Monster Universe | Short Film
+https://www.youtube.com/watch?v=UnJOhvy_H2Q,short_film,standard
+# [STANDARD | 247s | Crypt TV] A CHRISTMAS MIRACLE | Featured Creature | Short Film
+https://www.youtube.com/watch?v=UqJMOSQ2mgI,short_film,standard
+# [STANDARD | 244s | Crypt TV] FEED | Featured Creature | Short Film
+https://www.youtube.com/watch?v=dNPWM7vNARA,short_film,standard
+# [STANDARD | 243s | ponysmasher] Cam Closer II - Horror Short
+https://www.youtube.com/watch?v=S--600PIa9I,short_film,standard
+# [STANDARD | 236s | Crypt TV] MAYHEM & MONSTERS | “The Legend Of The School Spirit” ft. Cam Johnson | Sponsored
+https://www.youtube.com/watch?v=7BoO2SnDXKs,short_film,standard
+# [STANDARD | 234s | Screamfest] The Creeping Terror
+https://www.youtube.com/watch?v=4dGW-IcYRYo,short_film,standard
+# [STANDARD | 227s | Crypt TV] "The Crooked Man" | Short Film
+https://www.youtube.com/watch?v=hZ2Ww8G_AUo,short_film,standard
+# [STANDARD | 225s | Crypt TV] SHADOW | Featured Creature | Short Film
+https://www.youtube.com/watch?v=h9a4D2C4-cY,short_film,standard
+# [STANDARD | 215s | Crypt TV] CLAY | Featured Creature | Short Film
+https://www.youtube.com/watch?v=H7jZX-eVdV4,short_film,standard
+# [STANDARD | 215s | Bloody Cuts - Horror Short Films] "Lock Up" - Creepy Short Horror Film - BLOODY CUTS
+https://www.youtube.com/watch?v=dH95Ls5mZJU,short_film,standard
+# [STANDARD | 193s | Crypt TV] THE FRIEND | Featured Creature | Short Film
+https://www.youtube.com/watch?v=Y3ZmLQfYlzU,short_film,standard
+# [STANDARD | 186s | Crypt TV] THE MAN IN THE CRADLE | Featured Creature | Short Film
+https://www.youtube.com/watch?v=w-jOpjgOG9U,short_film,standard

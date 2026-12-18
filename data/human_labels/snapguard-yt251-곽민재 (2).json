@@ -1,0 +1,1498 @@
+{
+  "schema": "snapguard-labels/v3",
+  "dataset": "yt251",
+  "reviewer": "mj",
+  "reviewer_name": "곽민재",
+  "exported_at": "2026-11-21T14:12:35.185Z",
+  "videos": [
+    {
+      "video_id": "yt_-712lIK9DE8",
+      "complete": true,
+      "marks": [
+        {
+          "id": "93c71b28-d842-4e79-ab05-0a024522701c",
+          "timestamp_sec": 235.70499999999998,
+          "label": "jump_scare",
+          "note": ""
+        },
+        {
+          "id": "446786e9-8819-4819-92c0-dbc385640eac",
+          "timestamp_sec": 308.184,
+          "label": "jump_scare",
+          "note": ""
+        }
+      ],
+      "segments": [
+        {
+          "id": "18946ed1-a0f6-4f91-8f65-6dd8015db700",
+          "kind": "intro",
+          "start_sec": 0,
+          "end_sec": 5.445,
+          "note": ""
+        },
+        {
+          "id": "9793f3f7-d3f0-4f89-a835-934df3a08ad6",
+          "kind": "outro",
+          "start_sec": 488.463,
+          "end_sec": 542,
+          "note": ""
+        }
+      ],
+      "none": {
+        "intro": false,
+        "outro": false
+      }
+    },
+    {
+      "video_id": "yt_-90aUDQ8khU",
+      "complete": true,
+      "marks": [
+        {
+          "id": "d84a88db-2dd8-4825-a106-87f1591c36b3",
+          "timestamp_sec": 686.45,
+          "label": "jump_scare",
+          "note": ""
+        },
+        {
+          "id": "07b1d4bd-287f-48a7-99c5-43729a0fa769",
+          "timestamp_sec": 707.684,
+          "label": "jump_scare",
+          "note": ""
+        }
+      ],
+      "segments": [
+        {
+          "id": "28cd8249-ad01-44e1-8d03-570a0c52eb16",
+          "kind": "intro",
+          "start_sec": 0,
+          "end_sec": 10.836,
+          "note": ""
+        },
+        {
+          "id": "7363fba2-8528-4597-a040-d71300c13207",
+          "kind": "outro",
+          "start_sec": 714.967,
+          "end_sec": 778,
+          "note": ""
+        }
+      ],
+      "none": {
+        "intro": false,
+        "outro": false
+      }
+    },
+    {
+      "video_id": "yt_-GHVEeMJc0M",
+      "complete": true,
+      "marks": [
+        {
+          "id": "45457d40-5aa3-4834-bc4b-baebbdbb2c1a",
+          "timestamp_sec": 796.718,
+          "label": "jump_scare",
+          "note": ""
+        }
+      ],
+      "segments": [
+        {
+          "id": "a5ed380e-6426-4adb-b4ab-a30b6a611959",
+          "kind": "intro",
+          "start_sec": 0,
+          "end_sec": 22.015,
+          "note": ""
+        },
+        {
+          "id": "3893debe-3e57-4c78-8854-ba949c280f83",
+          "kind": "outro",
+          "start_sec": 1121.695,
+          "end_sec": 1149.501,
+          "note": ""
+        }
+      ],
+      "none": {
+        "intro": false,
+        "outro": false
+      }
+    },
+    {
+      "video_id": "yt_02dXrKji15U",
+      "complete": true,
+      "marks": [
+        {
+          "id": "5cd579a3-92cb-4272-a22c-a313a37dde62",
+          "timestamp_sec": 110.594,
+          "label": "jump_scare",
+          "note": ""
+        },
+        {
+          "id": "c34804b8-c376-415b-b2d8-a7ea05fea320",
+          "timestamp_sec": 303.056,
+          "label": "jump_scare",
+          "note": ""
+        },
+        {
+          "id": "525b18b6-ea25-41a0-92aa-482214be45d8",
+          "timestamp_sec": 446.214,
+          "label": "jump_scare",
+          "note": ""
+        }
+      ],
+      "segments": [
+        {
+          "id": "22748209-8841-4de7-98d8-88a8bea3962d",
+          "kind": "intro",
+          "start_sec": 0,
+          "end_sec": 16.634,
+          "note": ""
+        },
+        {
+          "id": "384444c9-cf61-41c5-9a93-78a1828ce0fb",
+          "kind": "outro",
+          "start_sec": 927.728,
+          "end_sec": 948,
+          "note": ""
+        }
+      ],
+      "none": {
+        "intro": false,
+        "outro": false
+      }
+    },
+    {
+      "video_id": "yt_0ELXS1lD3M4",
+      "complete": true,
+      "marks": [],
+      "segments": [
+        {
+          "id": "f0759a14-8f67-479d-80a5-4b39a2ebc72d",
+          "kind": "intro",
+          "start_sec": 0,
+          "end_sec": 6.242,
+          "note": ""
+        },
+        {
+          "id": "aa78000b-e9c0-4a13-afca-310340542b50",
+          "kind": "outro",
+          "start_sec": 732.219,
+          "end_sec": 878.861,
+          "note": ""
+        }
+      ],
+      "none": {
+        "intro": false,
+        "outro": false
+      }
+    },
+    {
+      "video_id": "yt_0WI7WSNfDn0",
+      "complete": true,
+      "marks": [
+        {
+          "id": "6e25e5b2-33c8-4056-971a-60b7d5dec049",
+          "timestamp_sec": 579.64,
+          "label": "jump_scare",
+          "note": ""
+        }
+      ],
+      "segments": [
+        {
+          "id": "6ed9a8bc-533a-4201-bbed-8169f004a47a",
+          "kind": "outro",
+          "start_sec": 673.477,
+          "end_sec": 696.181,
+          "note": ""
+        }
+      ],
+      "none": {
+        "intro": true,
+        "outro": false
+      }
+    },
+    {
+      "video_id": "yt_0_TaX-IyAFU",
+      "complete": true,
+      "marks": [],
+      "segments": [
+        {
+          "id": "c951822a-450c-45f9-8197-1ccbe82fb4ca",
+          "kind": "outro",
+          "start_sec": 444.996,
+          "end_sec": 489,
+          "note": ""
+        }
+      ],
+      "none": {
+        "intro": true,
+        "outro": false
+      }
+    },
+    {
+      "video_id": "yt_19ryyXaVWsE",
+      "complete": true,
+      "marks": [],
+      "segments": [
+        {
+          "id": "6c811c78-df60-4888-a101-1a1676dac313",
+          "kind": "intro",
+          "start_sec": 0,
+          "end_sec": 35.695,
+          "note": ""
+        },
+        {
+          "id": "80852638-3f60-4d27-8df2-7ab6e9a823c8",
+          "kind": "outro",
+          "start_sec": 463.026,
+          "end_sec": 488,
+          "note": ""
+        }
+      ],
+      "none": {
+        "intro": false,
+        "outro": false
+      }
+    },
+    {
+      "video_id": "yt_1JLgEBMGaYg",
+      "complete": true,
+      "marks": [],
+      "segments": [
+        {
+          "id": "8ed5e361-3908-475d-aab0-fd2f5566b420",
+          "kind": "intro",
+          "start_sec": 0,
+          "end_sec": 3.092,
+          "note": ""
+        },
+        {
+          "id": "215a6d19-2b5f-4070-a82c-56ab39a2e271",
+          "kind": "outro",
+          "start_sec": 504.582,
+          "end_sec": 537,
+          "note": ""
+        }
+      ],
+      "none": {
+        "intro": false,
+        "outro": false
+      }
+    },
+    {
+      "video_id": "yt_1NWLvXbUmCs",
+      "complete": true,
+      "marks": [],
+      "segments": [
+        {
+          "id": "f2cbe6e4-1894-4055-af17-e3fce4d8beef",
+          "kind": "outro",
+          "start_sec": 883.653,
+          "end_sec": 917.941,
+          "note": ""
+        }
+      ],
+      "none": {
+        "intro": true,
+        "outro": false
+      }
+    },
+    {
+      "video_id": "yt_1_UbTsuSPCU",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ed68e8a1-9c27-4049-bf30-f306c6fb9c7d",
+          "timestamp_sec": 222.008,
+          "label": "jump_scare",
+          "note": ""
+        },
+        {
+          "id": "f5e55355-1c1a-4c09-bcbf-4d8fb97df42c",
+          "timestamp_sec": 232.065,
+          "label": "jump_scare",
+          "note": ""
+        }
+      ],
+      "segments": [
+        {
+          "id": "be1d6065-5b59-41ff-b995-9fccd9ff471d",
+          "kind": "intro",
+          "start_sec": 0,
+          "end_sec": 2.627,
+          "note": ""
+        },
+        {
+          "id": "38c0a5f6-891f-4c70-9adf-5064ad195de2",
+          "kind": "outro",
+          "start_sec": 750.574,
+          "end_sec": 849,
+          "note": ""
+        }
+      ],
+      "none": {
+        "intro": false,
+        "outro": false
+      }
+    },
+    {
+      "video_id": "yt_1b-DQdbeEQc",
+      "complete": true,
+      "marks": [],
+      "segments": [
+        {
+          "id": "d84b12f4-c078-4c67-ac0f-3a91226f20c2",
+          "kind": "outro",
+          "start_sec": 645.377,
+          "end_sec": 715.081,
+          "note": ""
+        }
+      ],
+      "none": {
+        "intro": true,
+        "outro": false
+      }
+    },
+    {
+      "video_id": "yt_1drVfYiDJDk",
+      "complete": true,
+      "marks": [],
+      "segments": [
+        {
+          "id": "bb79a942-95ec-450c-982a-bb9c8da9ec3d",
+          "kind": "intro",
+          "start_sec": 0,
+          "end_sec": 5.448,
+          "note": ""
+        },
+        {
+          "id": "273937f9-c854-47c4-938b-8b89c0a719c6",
+          "kind": "outro",
+          "start_sec": 405.384,
+          "end_sec": 425.361,
+          "note": ""
+        }
+      ],
+      "none": {
+        "intro": false,
+        "outro": false
+      }
+    },
+    {
+      "video_id": "yt_1s5H4vX7KII",
+      "complete": true,
+      "marks": [
+        {
+          "id": "40306f01-bd39-41db-b6c2-659031db7bf1",
+          "timestamp_sec": 434.547,
+          "label": "jump_scare",
+          "note": ""
+        },
+        {
+          "id": "6e4e4654-46c5-41af-89a2-2ed9b967705e",
+          "timestamp_sec": 800.407,
+          "label": "jump_scare",
+          "note": ""
+        }
+      ],
+      "segments": [
+        {
+          "id": "7bac5119-eabf-4390-aa78-bc762b136834",
+          "kind": "intro",
+          "start_sec": 0,
+          "end_sec": 12.142,
+          "note": ""
+        },
+        {
+          "id": "5e097ec6-699b-4ddc-921b-e6d590ec12ae",
+          "kind": "outro",
+          "start_sec": 959.194,
+          "end_sec": 988,
+          "note": ""
+        }
+      ],
+      "none": {
+        "intro": false,
+        "outro": false
+      }
+    },
+    {
+      "video_id": "yt_20CiRinFNoQ",
+      "complete": true,
+      "marks": [
+        {
+          "id": "b57d6a10-bdfa-4237-8c54-5b8a139ed71b",
+          "timestamp_sec": 203.304,
+          "label": "jump_scare",
+          "note": ""
+        }
+      ],
+      "segments": [
+        {
+          "id": "45e7836c-c927-4ce7-8ea7-c85584832e60",
+          "kind": "intro",
+          "start_sec": 0,
+          "end_sec": 18.237,
+          "note": ""
+        },
+        {
+          "id": "c2da0e7d-3f8f-4cc1-951b-eb8e4052e0d2",
+          "kind": "outro",
+          "start_sec": 279.086,
+          "end_sec": 341.021,
+          "note": ""
+        }
+      ],
+      "none": {
+        "intro": false,
+        "outro": false
+      }
+    },
+    {
+      "video_id": "yt_2CkkbD2Ma4A",
+      "complete": true,
+      "marks": [],
+      "segments": [
+        {
+          "id": "d3db5b4a-d17d-47f2-86e5-17198a36af11",
+          "kind": "intro",
+          "start_sec": 0,
+          "end_sec": 8.553,
+          "note": ""
+        },
+        {
+          "id": "682f5592-2b08-49cb-b7d0-b1d3f7293dbc",
+          "kind": "outro",
+          "start_sec": 428.377,
+          "end_sec": 448,
+          "note": ""
+        }
+      ],
+      "none": {
+        "intro": false,
+        "outro": false
+      }
+    },
+    {
+      "video_id": "yt_2UguX_nDeao",
+      "complete": true,
+      "marks": [
+        {
+          "id": "10742b52-4fde-4658-adff-272830795234",
+          "timestamp_sec": 341.008,
+          "label": "jump_scare",
+          "note": ""
+        }
+      ],
+      "segments": [
+        {
+          "id": "ac28d425-2247-45fe-b17f-40b91dbb3d9e",
+          "kind": "intro",
+          "start_sec": 0,
+          "end_sec": 24.464,
+          "note": ""
+        },
+        {
+          "id": "7343e323-351b-462a-8fff-b96ece7c4355",
+          "kind": "outro",
+          "start_sec": 602.042,
+          "end_sec": 736,
+          "note": ""
+        }
+      ],
+      "none": {
+        "intro": false,
+        "outro": false
+      }
+    },
+    {
+      "video_id": "yt_2eryUkfziro",
+      "complete": true,
+      "marks": [],
+      "segments": [
+        {
+          "id": "f22f254e-e6e3-4525-9f2d-02bcc0a7e636",
+          "kind": "intro",
+          "start_sec": 0,
+          "end_sec": 20.274,
+          "note": ""
+        },
+        {
+          "id": "f00c9c48-824c-4505-ab56-79521f7e6751",
+          "kind": "outro",
+          "start_sec": 154.391,
+          "end_sec": 180.061,
+          "note": ""
+        }
+      ],
+      "none": {
+        "intro": false,
+        "outro": false
+      }
+    },
+    {
+      "video_id": "yt_2zYk1D7diUE",
+      "complete": true,
+      "marks": [],
+      "segments": [
+        {
+          "id": "1a6b8ede-bcbf-40d2-843c-74d88594f438",
+          "kind": "intro",
+          "start_sec": 0,
+          "end_sec": 45.189,
+          "note": ""
+        },
+        {
+          "id": "7314be42-92c9-4ebd-9efd-3ba3aa272105",
+          "kind": "outro",
+          "start_sec": 325.295,
+          "end_sec": 382.941,
+          "note": ""
+        }
+      ],
+      "none": {
+        "intro": false,
+        "outro": false
+      }
+    },
+    {
+      "video_id": "yt_31a2EzUoWic",
+      "complete": true,
+      "marks": [
+        {
+          "id": "e373a47f-d9bb-4ce7-a3bc-ea213ac6ade3",
+          "timestamp_sec": 213.929,
+          "label": "jump_scare",
+          "note": ""
+        },
+        {
+          "id": "d77b3084-b964-45d9-bd1c-b3536389443e",
+          "timestamp_sec": 369.243,
+          "label": "jump_scare",
+          "note": ""
+        },
+        {
+          "id": "13ce6b10-806c-4788-bf9c-574634c1ea8f",
+          "timestamp_sec": 428.092,
+          "label": "jump_scare",
+          "note": ""
+        }
+      ],
+      "segments": [
+        {
+          "id": "b12ddfd6-9bd7-47d7-89f7-dbdcb3dd0d6d",
+          "kind": "intro",
+          "start_sec": 0,
+          "end_sec": 34.666,
+          "note": ""
+        },
+        {
+          "id": "50889bfa-c805-4340-b5f2-9027670d958d",
+          "kind": "outro",
+          "start_sec": 432.805,
+          "end_sec": 465,
+          "note": ""
+        }
+      ],
+      "none": {
+        "intro": false,
+        "outro": false
+      }
+    },
+    {
+      "video_id": "yt_36rjDJ81GK0",
+      "complete": true,
+      "marks": [],
+      "segments": [
+        {
+          "id": "2ba6bcb3-8837-4560-a83d-c99e8415ad1b",
+          "kind": "intro",
+          "start_sec": 0,
+          "end_sec": 19.18,
+          "note": ""
+        },
+        {
+          "id": "f2b55ec2-fe58-4ce5-a24a-857b890b468c",
+          "kind": "outro",
+          "start_sec": 677.8389999999999,
+          "end_sec": 750,
+          "note": ""
+        }
+      ],
+      "none": {
+        "intro": false,
+        "outro": false
+      }
+    },
+    {
+      "video_id": "yt_3mWAdKfSo7k",
+      "complete": true,
+      "marks": [
+        {
+          "id": "39866794-ac8e-40f9-84e9-19d5c652cccd",
+          "timestamp_sec": 232.933,
+          "label": "jump_scare",
+          "note": ""
+        }
+      ],
+      "segments": [
+        {
+          "id": "a3c5e3b4-0c83-482f-ac53-ac524bad7745",
+          "kind": "outro",
+          "start_sec": 533.66,
+          "end_sec": 566.001,
+          "note": ""
+        }
+      ],
+      "none": {
+        "intro": true,
+        "outro": false
+      }
+    },
+    {
+      "video_id": "yt_4HYDxpva4EE",
+      "complete": true,
+      "marks": [],
+      "segments": [
+        {
+          "id": "2e763f5d-ea09-4f1f-a893-426e5ee40bd3",
+          "kind": "outro",
+          "start_sec": 300.073,
+          "end_sec": 321,
+          "note": ""
+        }
+      ],
+      "none": {
+        "intro": true,
+        "outro": false
+      }
+    },
+    {
+      "video_id": "yt_4_8K13uZmSI",
+      "complete": true,
+      "marks": [
+        {
+          "id": "f2b7d32a-a811-46f9-ae72-b299f00aa50c",
+          "timestamp_sec": 464.139,
+          "label": "jump_scare",
+          "note": ""
+        },
+        {
+          "id": "96f064eb-2527-4a37-8dfa-e450b6dcd226",
+          "timestamp_sec": 499.645,
+          "label": "jump_scare",
+          "note": ""
+        },
+        {
+          "id": "252f8a27-8c86-4742-b58f-79a20023db0b",
+          "timestamp_sec": 528.949,
+          "label": "jump_scare",
+          "note": ""
+        }
+      ],
+      "segments": [
+        {
+          "id": "7f910cf5-3780-44c7-9ba7-7f979e5736a0",
+          "kind": "intro",
+          "start_sec": 0,
+          "end_sec": 15.389,
+          "note": ""
+        },
+        {
+          "id": "cfd7f1ea-7090-409d-a196-e35b47b18584",
+          "kind": "outro",
+          "start_sec": 533.72,
+          "end_sec": 560,
+          "note": ""
+        }
+      ],
+      "none": {
+        "intro": false,
+        "outro": false
+      }
+    },
+    {
+      "video_id": "yt_4dGW-IcYRYo",
+      "complete": true,
+      "marks": [],
+      "segments": [
+        {
+          "id": "59a2c553-c9d8-46a3-a0b3-936490862768",
+          "kind": "intro",
+          "start_sec": 0,
+          "end_sec": 7.414,
+          "note": ""
+        },
+        {
+          "id": "a33b3e32-d996-45cc-a51f-c1d3e108dd76",
+          "kind": "outro",
+          "start_sec": 221.922,
+          "end_sec": 233.221,
+          "note": ""
+        }
+      ],
+      "none": {
+        "intro": false,
+        "outro": false
+      }
+    },
+    {
+      "video_id": "yt_4sTgW6FkJU4",
+      "complete": true,
+      "marks": [],
+      "segments": [
+        {
+          "id": "8ac93dc6-bf52-43d3-bd30-fce937fc887f",
+          "kind": "intro",
+          "start_sec": 0,
+          "end_sec": 26.283,
+          "note": ""
+        },
+        {
+          "id": "169f455a-d4a3-43cf-a1cc-f6bcf0fea492",
+          "kind": "outro",
+          "start_sec": 1047.363,
+          "end_sec": 1090.981,
+          "note": ""
+        }
+      ],
+      "none": {
+        "intro": false,
+        "outro": false
+      }
+    },
+    {
+      "video_id": "yt_5Uu-dqZdTPk",
+      "complete": true,
+      "marks": [
+        {
+          "id": "02dc77a9-dd11-4f8c-be24-0365cbef59c7",
+          "timestamp_sec": 351.638,
+          "label": "jump_scare",
+          "note": ""
+        }
+      ],
+      "segments": [
+        {
+          "id": "92313b79-6067-40e3-ba17-80de5baaac38",
+          "kind": "intro",
+          "start_sec": 0,
+          "end_sec": 7.748,
+          "note": ""
+        },
+        {
+          "id": "b01b564a-7888-4027-8951-a9cdbde27395",
+          "kind": "outro",
+          "start_sec": 445.649,
+          "end_sec": 470.121,
+          "note": ""
+        }
+      ],
+      "none": {
+        "intro": false,
+        "outro": false
+      }
+    },
+    {
+      "video_id": "yt_5bJ_su15frA",
+      "complete": true,
+      "marks": [
+        {
+          "id": "2eed7d2f-ee6f-4e41-9108-333bc87810c1",
+          "timestamp_sec": 147.586,
+          "label": "jump_scare",
+          "note": ""
+        }
+      ],
+      "segments": [
+        {
+          "id": "39385be7-4558-49f3-9291-cc00128da685",
+          "kind": "intro",
+          "start_sec": 0,
+          "end_sec": 6.57,
+          "note": ""
+        },
+        {
+          "id": "8acf690b-533e-4e3d-9638-bbb46de4b8da",
+          "kind": "outro",
+          "start_sec": 379.479,
+          "end_sec": 399.141,
+          "note": ""
+        }
+      ],
+      "none": {
+        "intro": false,
+        "outro": false
+      }
+    },
+    {
+      "video_id": "yt_5fje6_ou5RY",
+      "complete": true,
+      "marks": [
+        {
+          "id": "900f4e1d-fbb4-4ea2-8150-ac8a1d5b8826",
+          "timestamp_sec": 175.642,
+          "label": "jump_scare",
+          "note": ""
+        }
+      ],
+      "segments": [
+        {
+          "id": "290adb59-bb70-4e36-9bdc-ad2f39966b47",
+          "kind": "intro",
+          "start_sec": 0,
+          "end_sec": 4.351,
+          "note": ""
+        },
+        {
+          "id": "adbc8cf8-7a55-4bc9-9808-fe02a2705da3",
+          "kind": "outro",
+          "start_sec": 184.00900000000001,
+          "end_sec": 188.881,
+          "note": ""
+        }
+      ],
+      "none": {
+        "intro": false,
+        "outro": false
+      }
+    },
+    {
+      "video_id": "yt_5nR6gdEEsgA",
+      "complete": true,
+      "marks": [
+        {
+          "id": "926de768-0959-4f98-bf4c-c64be69a4d25",
+          "timestamp_sec": 109.186,
+          "label": "jump_scare",
+          "note": ""
+        },
+        {
+          "id": "1cccaab5-7eed-4926-8aec-2e17d0249efb",
+          "timestamp_sec": 296.151,
+          "label": "jump_scare",
+          "note": ""
+        }
+      ],
+      "segments": [
+        {
+          "id": "0243dc08-9817-41ec-86c2-e275de486e4d",
+          "kind": "outro",
+          "start_sec": 535.8340000000001,
+          "end_sec": 650,
+          "note": ""
+        }
+      ],
+      "none": {
+        "intro": true,
+        "outro": false
+      }
+    },
+    {
+      "video_id": "yt_6FFfWIjRr8E",
+      "complete": true,
+      "marks": [
+        {
+          "id": "986912c2-00a0-4a51-96f4-08883d1372a5",
+          "timestamp_sec": 305.987,
+          "label": "jump_scare",
+          "note": ""
+        }
+      ],
+      "segments": [
+        {
+          "id": "f67a213a-b446-44b4-98a0-02ba527400f8",
+          "kind": "outro",
+          "start_sec": 514.006,
+          "end_sec": 534.501,
+          "note": ""
+        }
+      ],
+      "none": {
+        "intro": true,
+        "outro": false
+      }
+    },
+    {
+      "video_id": "yt_6Q_1DviodZg",
+      "complete": true,
+      "marks": [],
+      "segments": [
+        {
+          "id": "2e58e3d1-6ac9-4071-97f4-fecdd6817e43",
+          "kind": "outro",
+          "start_sec": 542.941,
+          "end_sec": 579,
+          "note": ""
+        }
+      ],
+      "none": {
+        "intro": true,
+        "outro": false
+      }
+    },
+    {
+      "video_id": "yt_6h_aX9Sgupo",
+      "complete": true,
+      "marks": [
+        {
+          "id": "031813ad-2166-4351-aa75-a2f1dba14e62",
+          "timestamp_sec": 271.694,
+          "label": "jump_scare",
+          "note": ""
+        }
+      ],
+      "segments": [
+        {
+          "id": "8b2e89f9-17ab-41cd-af81-94358565fe1a",
+          "kind": "intro",
+          "start_sec": 0,
+          "end_sec": 3.129,
+          "note": ""
+        },
+        {
+          "id": "fb0f4edf-e428-4b9f-9c06-d80d3c02a41a",
+          "kind": "outro",
+          "start_sec": 379.827,
+          "end_sec": 408,
+          "note": ""
+        }
+      ],
+      "none": {
+        "intro": false,
+        "outro": false
+      }
+    },
+    {
+      "video_id": "yt_7BoO2SnDXKs",
+      "complete": true,
+      "marks": [
+        {
+          "id": "5ac902b9-dc67-4e45-94b3-59d6d09a347a",
+          "timestamp_sec": 45.369,
+          "label": "jump_scare",
+          "note": ""
+        }
+      ],
+      "segments": [
+        {
+          "id": "2d71c00b-a6e3-4a34-9ade-99e4f5c51704",
+          "kind": "intro",
+          "start_sec": 0,
+          "end_sec": 3.574,
+          "note": ""
+        },
+        {
+          "id": "fc6121a3-7949-4690-9675-e4a6183f798e",
+          "kind": "outro",
+          "start_sec": 217.60399999999998,
+          "end_sec": 235.661,
+          "note": ""
+        }
+      ],
+      "none": {
+        "intro": false,
+        "outro": false
+      }
+    },
+    {
+      "video_id": "yt_7c2Gb8y77WM",
+      "complete": true,
+      "marks": [
+        {
+          "id": "a9decff7-38df-4439-8afe-4fef44bae164",
+          "timestamp_sec": 456.382,
+          "label": "jump_scare",
+          "note": ""
+        }
+      ],
+      "segments": [
+        {
+          "id": "0a511f0c-a7c0-40e4-a50e-54862c62aa94",
+          "kind": "intro",
+          "start_sec": 0,
+          "end_sec": 41.87,
+          "note": ""
+        },
+        {
+          "id": "fbb4c78f-d89a-44bc-ab0f-b7334345eef5",
+          "kind": "outro",
+          "start_sec": 673.619,
+          "end_sec": 709,
+          "note": ""
+        }
+      ],
+      "none": {
+        "intro": false,
+        "outro": false
+      }
+    },
+    {
+      "video_id": "yt_7tVMvIgfSqM",
+      "complete": true,
+      "marks": [
+        {
+          "id": "0081f447-b570-410c-979f-999066e539cc",
+          "timestamp_sec": 12.791,
+          "label": "jump_scare",
+          "note": ""
+        },
+        {
+          "id": "48d47bce-9c8d-4199-bbce-cdec102f3321",
+          "timestamp_sec": 71.438,
+          "label": "jump_scare",
+          "note": ""
+        }
+      ],
+      "segments": [
+        {
+          "id": "310b2eb0-5767-43ad-8b04-7210824f0c5c",
+          "kind": "outro",
+          "start_sec": 269.659,
+          "end_sec": 300.501,
+          "note": ""
+        }
+      ],
+      "none": {
+        "intro": true,
+        "outro": false
+      }
+    },
+    {
+      "video_id": "yt_7vVzraLIrdY",
+      "complete": true,
+      "marks": [
+        {
+          "id": "5dd6b854-0c2d-42f5-853c-8b6e4ebed605",
+          "timestamp_sec": 135.459,
+          "label": "jump_scare",
+          "note": ""
+        },
+        {
+          "id": "577740d7-092f-4251-9429-2ef9ec5281fb",
+          "timestamp_sec": 276.372,
+          "label": "jump_scare",
+          "note": ""
+        }
+      ],
+      "segments": [
+        {
+          "id": "413e1c94-01d0-42c4-b8ef-d2235da76b65",
+          "kind": "intro",
+          "start_sec": 0,
+          "end_sec": 41.322,
+          "note": ""
+        },
+        {
+          "id": "a0fddb91-9f78-4474-be0a-c268e3056b29",
+          "kind": "outro",
+          "start_sec": 278.573,
+          "end_sec": 330.021,
+          "note": ""
+        }
+      ],
+      "none": {
+        "intro": false,
+        "outro": false
+      }
+    },
+    {
+      "video_id": "yt_89Ai1YX4u_k",
+      "complete": true,
+      "marks": [],
+      "segments": [
+        {
+          "id": "eb5802c5-ed56-49bd-97d0-3fea07d583b0",
+          "kind": "intro",
+          "start_sec": 0,
+          "end_sec": 7.072,
+          "note": ""
+        },
+        {
+          "id": "68cea2ec-d035-4cf3-9d16-520a1ba2007a",
+          "kind": "outro",
+          "start_sec": 408.806,
+          "end_sec": 431.821,
+          "note": ""
+        }
+      ],
+      "none": {
+        "intro": false,
+        "outro": false
+      }
+    },
+    {
+      "video_id": "yt_8dV0y81l7p0",
+      "complete": true,
+      "marks": [
+        {
+          "id": "04bd4273-17b1-4872-8464-903bee16e4fd",
+          "timestamp_sec": 207.377,
+          "label": "jump_scare",
+          "note": ""
+        },
+        {
+          "id": "8fc2da28-0ec6-4866-94c3-ebe586e1f8d8",
+          "timestamp_sec": 292.854,
+          "label": "jump_scare",
+          "note": ""
+        },
+        {
+          "id": "e3de211c-23f2-4504-830e-499cabb4b797",
+          "timestamp_sec": 381,
+          "label": "jump_scare",
+          "note": ""
+        }
+      ],
+      "segments": [
+        {
+          "id": "652d5708-e799-425d-bbba-a40ad79647fb",
+          "kind": "intro",
+          "start_sec": 0,
+          "end_sec": 7.02,
+          "note": ""
+        },
+        {
+          "id": "734a9d4a-f36c-4320-a08d-3e4b99ee85b4",
+          "kind": "outro",
+          "start_sec": 408.594,
+          "end_sec": 421,
+          "note": ""
+        }
+      ],
+      "none": {
+        "intro": false,
+        "outro": false
+      }
+    },
+    {
+      "video_id": "yt_8luATe3HEI8",
+      "complete": true,
+      "marks": [
+        {
+          "id": "29d32316-7884-4d65-95da-94a94108ab70",
+          "timestamp_sec": 170.851,
+          "label": "jump_scare",
+          "note": ""
+        }
+      ],
+      "segments": [
+        {
+          "id": "d94668ee-c8cc-491c-a18f-586054a1233c",
+          "kind": "outro",
+          "start_sec": 259.578,
+          "end_sec": 282,
+          "note": ""
+        }
+      ],
+      "none": {
+        "intro": true,
+        "outro": false
+      }
+    },
+    {
+      "video_id": "yt_8pcHB-sEGvc",
+      "complete": true,
+      "marks": [],
+      "segments": [
+        {
+          "id": "307314a0-9fd9-4fd4-91c1-c5e407c154f8",
+          "kind": "intro",
+          "start_sec": 0,
+          "end_sec": 22.718,
+          "note": ""
+        },
+        {
+          "id": "e6ac9455-f66b-4209-a5f3-8283b6254d60",
+          "kind": "outro",
+          "start_sec": 846.402,
+          "end_sec": 914.681,
+          "note": ""
+        }
+      ],
+      "none": {
+        "intro": false,
+        "outro": false
+      }
+    },
+    {
+      "video_id": "yt_8yDerZj09yE",
+      "complete": true,
+      "marks": [
+        {
+          "id": "cd9c1152-3b40-4448-b5d1-5219e88fa127",
+          "timestamp_sec": 443.703,
+          "label": "jump_scare",
+          "note": ""
+        },
+        {
+          "id": "89042aa7-5508-454c-bae6-66c8908ea420",
+          "timestamp_sec": 461.097,
+          "label": "jump_scare",
+          "note": ""
+        }
+      ],
+      "segments": [
+        {
+          "id": "50dbb1c8-a764-415c-91c6-e1401cd24afa",
+          "kind": "outro",
+          "start_sec": 816.341,
+          "end_sec": 886,
+          "note": ""
+        }
+      ],
+      "none": {
+        "intro": true,
+        "outro": false
+      }
+    },
+    {
+      "video_id": "yt_9a2FmgKNOTM",
+      "complete": true,
+      "marks": [],
+      "segments": [
+        {
+          "id": "834c2218-ba25-44d6-a06a-a47fa75404ba",
+          "kind": "intro",
+          "start_sec": 0,
+          "end_sec": 7.945,
+          "note": ""
+        },
+        {
+          "id": "e1de6d61-67fe-4dd7-8174-be29f2ad9b96",
+          "kind": "outro",
+          "start_sec": 308.181,
+          "end_sec": 370,
+          "note": ""
+        }
+      ],
+      "none": {
+        "intro": false,
+        "outro": false
+      }
+    },
+    {
+      "video_id": "yt_9lmo6HcAk0w",
+      "complete": true,
+      "marks": [
+        {
+          "id": "5ecf481a-7e97-49aa-9301-43a8fafdd42d",
+          "timestamp_sec": 455.10699999999997,
+          "label": "jump_scare",
+          "note": ""
+        }
+      ],
+      "segments": [
+        {
+          "id": "25a3a730-6924-4442-a022-922671b6bad2",
+          "kind": "outro",
+          "start_sec": 1009.45,
+          "end_sec": 1031.601,
+          "note": ""
+        }
+      ],
+      "none": {
+        "intro": true,
+        "outro": false
+      }
+    },
+    {
+      "video_id": "yt_9tVvi5xoLZ4",
+      "complete": true,
+      "marks": [
+        {
+          "id": "63e5d80a-1e6e-4615-9ecd-0e4e6ffb47ed",
+          "timestamp_sec": 126.834,
+          "label": "jump_scare",
+          "note": ""
+        }
+      ],
+      "segments": [
+        {
+          "id": "243cf371-7d54-4f71-a946-917c9ed901a5",
+          "kind": "intro",
+          "start_sec": 0,
+          "end_sec": 82.543,
+          "note": ""
+        },
+        {
+          "id": "d085fa11-0e06-446f-83c9-7404d7e1e7e4",
+          "kind": "outro",
+          "start_sec": 527.938,
+          "end_sec": 558.541,
+          "note": ""
+        }
+      ],
+      "none": {
+        "intro": false,
+        "outro": false
+      }
+    },
+    {
+      "video_id": "yt_AEBicPWtobg",
+      "complete": true,
+      "marks": [],
+      "segments": [
+        {
+          "id": "5fe44412-536b-4006-a2a6-83d7a59be94c",
+          "kind": "intro",
+          "start_sec": 0,
+          "end_sec": 11.196,
+          "note": ""
+        },
+        {
+          "id": "fb192feb-fb82-4594-ae22-93136e41e34f",
+          "kind": "outro",
+          "start_sec": 881.531,
+          "end_sec": 900.281,
+          "note": ""
+        }
+      ],
+      "none": {
+        "intro": false,
+        "outro": false
+      }
+    },
+    {
+      "video_id": "yt_AFmLxwxO_eU",
+      "complete": true,
+      "marks": [
+        {
+          "id": "2e5cde00-f525-407a-bf03-41631b2bb65b",
+          "timestamp_sec": 258.14300000000003,
+          "label": "jump_scare",
+          "note": ""
+        }
+      ],
+      "segments": [
+        {
+          "id": "35003e51-ac2a-40a5-9dd1-03bf2f1adbdd",
+          "kind": "intro",
+          "start_sec": 0,
+          "end_sec": 9.778,
+          "note": ""
+        },
+        {
+          "id": "a7b7c483-b7ac-4f5a-a8ae-ea9086b26540",
+          "kind": "outro",
+          "start_sec": 278.024,
+          "end_sec": 306.441,
+          "note": ""
+        }
+      ],
+      "none": {
+        "intro": false,
+        "outro": false
+      }
+    },
+    {
+      "video_id": "yt_B0kzRpwRaD0",
+      "complete": true,
+      "marks": [
+        {
+          "id": "c84b173d-4c64-4172-afc7-3985743e596d",
+          "timestamp_sec": 111.38,
+          "label": "jump_scare",
+          "note": ""
+        },
+        {
+          "id": "a31d230e-5646-4ff4-a217-2035b45a983b",
+          "timestamp_sec": 192.13400000000001,
+          "label": "jump_scare",
+          "note": ""
+        },
+        {
+          "id": "1ac24035-104f-4ca1-9a87-e766a02b2458",
+          "timestamp_sec": 263.677,
+          "label": "jump_scare",
+          "note": ""
+        },
+        {
+          "id": "62643e51-1eae-4da1-acf1-202d2403d5bc",
+          "timestamp_sec": 332.532,
+          "label": "jump_scare",
+          "note": ""
+        },
+        {
+          "id": "2c5ecce5-bf9d-46a2-aa52-71b9b000f989",
+          "timestamp_sec": 380.01800000000003,
+          "label": "jump_scare",
+          "note": ""
+        }
+      ],
+      "segments": [
+        {
+          "id": "6e3daafa-0a66-4985-827b-fc05c46d48a0",
+          "kind": "outro",
+          "start_sec": 450.379,
+          "end_sec": 492.081,
+          "note": ""
+        }
+      ],
+      "none": {
+        "intro": true,
+        "outro": false
+      }
+    },
+    {
+      "video_id": "yt_BAMNlRnzEEg",
+      "complete": true,
+      "marks": [],
+      "segments": [
+        {
+          "id": "54712028-a6b2-4cd5-a53a-accb495832f9",
+          "kind": "intro",
+          "start_sec": 0,
+          "end_sec": 9.007,
+          "note": ""
+        },
+        {
+          "id": "7c82aca2-64e8-4627-8e67-1f013805a94b",
+          "kind": "intro",
+          "start_sec": 0,
+          "end_sec": 9.007,
+          "note": ""
+        },
+        {
+          "id": "1e1ec755-bc81-4b3a-b727-ba2097ba95aa",
+          "kind": "intro",
+          "start_sec": 0,
+          "end_sec": 22.647,
+          "note": ""
+        },
+        {
+          "id": "7af34f2a-5176-4e10-9cb0-42244e03f6af",
+          "kind": "outro",
+          "start_sec": 502.502,
+          "end_sec": 537.101,
+          "note": ""
+        }
+      ],
+      "none": {
+        "intro": false,
+        "outro": false
+      }
+    },
+    {
+      "video_id": "yt_Bg8K6FuxTio",
+      "complete": true,
+      "marks": [],
+      "segments": [
+        {
+          "id": "afaf8aa0-ffa7-4245-96a4-0580090d4f4e",
+          "kind": "intro",
+          "start_sec": 0,
+          "end_sec": 8.731,
+          "note": ""
+        },
+        {
+          "id": "1888ce40-654c-440e-8723-0b44dcd506a8",
+          "kind": "outro",
+          "start_sec": 441.911,
+          "end_sec": 481,
+          "note": ""
+        }
+      ],
+      "none": {
+        "intro": false,
+        "outro": false
+      }
+    }
+  ]
+}

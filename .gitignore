@@ -17,3 +17,6 @@
 __pycache__/
 *.py[cod]
 tmp_*/
+temp_clips/
+~$*
+~WRL*.tmp

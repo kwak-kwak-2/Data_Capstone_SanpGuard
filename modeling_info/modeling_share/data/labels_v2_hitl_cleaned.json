@@ -1,0 +1,5199 @@
+{
+  "schema": "snapguard-labels-hitl-cleaned/v2",
+  "dataset": "yt250",
+  "reviewer": "ai_multimodal_v2",
+  "reviewer_name": "Gemini Flash Multimodal (10s Clip Verification)",
+  "videos": [
+    {
+      "video_id": "yt_-712lIK9DE8",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_-712lIK9DE8-1",
+          "timestamp_sec": 235.5,
+          "original_timestamp_sec": 235.5,
+          "original_movie_timestamp": "00:03:55.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "어두운 문틈을 살피던 정적 직후 00:05에 검은 눈의 아이 귀신이 여성 얼굴 바로 뒤 클로즈업으로 급습하며 날카로운 비명과 충격음이 동시에 터진다."
+        },
+        {
+          "id": "ai2-yt_-712lIK9DE8-2",
+          "timestamp_sec": 335.0,
+          "original_timestamp_sec": 335.0,
+          "original_movie_timestamp": "00:05:35.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "빈 복도의 산소통을 바라보던 직후 00:06에 괴물의 발톱 달린 손이 프레임 밖에서 갑자기 튀어나와 여성의 얼굴을 덮치며 날카로운 괴성 스팅어가 터진다."
+        },
+        {
+          "id": "ai2-yt_-712lIK9DE8-3",
+          "timestamp_sec": 439.0,
+          "original_timestamp_sec": 439.0,
+          "original_movie_timestamp": "00:07:19.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "바닥에 쓰러진 여성 뒤 어두운 복도를 비추던 중 00:05에 괴생명체가 갑자기 뒤에서 솟아올라 덮치며 강한 충격음과 괴성이 터진다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_-90aUDQ8khU",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_-90aUDQ8khU-1",
+          "timestamp_sec": 685.5,
+          "original_timestamp_sec": 685.5,
+          "original_movie_timestamp": "00:11:25.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "00:05에 정적과 낮은 울림을 깨고 날카로운 고음 스팅어와 함께 피투성이에 흰 눈을 한 사진사의 모습이 갑자기 컷 전환으로 등장한다."
+        },
+        {
+          "id": "ai2-yt_-90aUDQ8khU-2",
+          "timestamp_sec": 707.0,
+          "original_timestamp_sec": 707.0,
+          "original_movie_timestamp": "00:11:47.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "00:05에 셔터 소리와 함께 찢어지는 듯한 괴성 스팅어가 터지며 흑백의 기괴하게 일그러진 귀신 얼굴이 클로즈업으로 나타난다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_-GHVEeMJc0M",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_-GHVEeMJc0M-2",
+          "timestamp_sec": 796.0,
+          "original_timestamp_sec": 796.0,
+          "original_movie_timestamp": "00:13:16.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "어두운 벽면의 문/창문 쪽을 손전등으로 비추다 00:05에 괴생명체가 갑자기 카메라를 향해 튀어나오며 날카로운 비명·스팅어가 터진다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_02dXrKji15U",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_02dXrKji15U-1",
+          "timestamp_sec": 255.5,
+          "original_timestamp_sec": 255.5,
+          "original_movie_timestamp": "00:04:15.50",
+          "label": "jump_scare",
+          "confidence": "medium",
+          "note": "조용히 쟁반을 들고 걷던 중 00:04~00:05에 커튼 컷 전환과 함께 커튼 뒤 괴물 그림자가 펄럭이며 날카로운 포효음이 갑자기 터짐."
+        },
+        {
+          "id": "ai2-yt_02dXrKji15U-2",
+          "timestamp_sec": 302.0,
+          "original_timestamp_sec": 302.0,
+          "original_movie_timestamp": "00:05:02.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "바닥과 TV를 비추던 조용한 흐름을 깨고 00:05에 프레임 밖에서 촉수가 갑자기 날아와 주인공의 목을 조르며 날카로운 괴성과 비명이 터짐."
+        },
+        {
+          "id": "ai2-yt_02dXrKji15U-3",
+          "timestamp_sec": 446.0,
+          "original_timestamp_sec": 446.0,
+          "original_movie_timestamp": "00:07:26.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "어둠 속에서 00:05에 푸른 빛과 함께 괴물의 얼굴이 클로즈업으로 갑자기 나타나며 강렬한 포효음과 스팅어가 터짐."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_0ELXS1lD3M4",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [
+        {
+          "start_sec": 662.5,
+          "end_sec": 665.5,
+          "center_sec": 664.0,
+          "note": ""
+        }
+      ],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_0WI7WSNfDn0",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_0WI7WSNfDn0-1",
+          "timestamp_sec": 579.0,
+          "original_timestamp_sec": 579.0,
+          "original_movie_timestamp": "00:09:39.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "00:05 지점에서 고요한 방 안에 서 있던 아이 뒤의 판자 막힌 창문을 괴물이 굉음·유리 파손음·괴성과 함께 불시에 부수고 침입함."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_0_TaX-IyAFU",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_19ryyXaVWsE",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_19ryyXaVWsE-1",
+          "timestamp_sec": 309.0,
+          "original_timestamp_sec": 309.0,
+          "original_movie_timestamp": "00:05:09.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "00:08에 남성이 정면을 응시하던 정적을 깨고 날카로운 괴성·스팅어와 함께 괴물이 화면 왼쪽 밖에서 갑자기 덮친다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_1JLgEBMGaYg",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_1JLgEBMGaYg-1",
+          "timestamp_sec": 449.0,
+          "original_timestamp_sec": 449.0,
+          "original_movie_timestamp": "00:07:29.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "멀리 서 있던 괴물 형체에서 00:03에 갑자기 밝은 야간투시경 해골 얼굴 클로즈업으로 컷 전환되며 날카로운 괴성이 터진다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_1NWLvXbUmCs",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_1_UbTsuSPCU",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_1_UbTsuSPCU-1",
+          "timestamp_sec": 231.5,
+          "original_timestamp_sec": 231.5,
+          "original_movie_timestamp": "00:03:51.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "여성이 숨을 고르던 중 00:05에 프레임 밖에서 창백한 손이 갑자기 어깨를 낚아채며 강한 스팅어와 비명이 동시에 터짐."
+        },
+        {
+          "id": "ai2-yt_1_UbTsuSPCU-2",
+          "timestamp_sec": 604.5,
+          "original_timestamp_sec": 604.5,
+          "original_movie_timestamp": "00:10:04.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "여성이 소리치는 장면 직후 00:05에 기괴하게 변한 괴물 얼굴 클로즈업으로 급컷 전환되며 강렬한 포효음과 충격음이 터짐."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_1b-DQdbeEQc",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_1drVfYiDJDk",
+      "complete": true,
+      "marks": [
+        {
+          "timestamp_sec": 293.5,
+          "confidence": "human_recovered",
+          "source": "hitl_top100",
+          "note": ""
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_1s5H4vX7KII",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_1s5H4vX7KII-1",
+          "timestamp_sec": 837.0,
+          "original_timestamp_sec": 837.0,
+          "original_movie_timestamp": "00:13:57.00",
+          "label": "jump_scare",
+          "confidence": "medium",
+          "note": "00:04~00:05에 시선이 다른 데 팔린 사이 화면 전환과 동시에 날카로운 비명·스팅어와 함께 감염된 인물이 옆에서 갑자기 덮친다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_20CiRinFNoQ",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_20CiRinFNoQ-1",
+          "timestamp_sec": 203.0,
+          "original_timestamp_sec": 203.0,
+          "original_movie_timestamp": "00:03:23.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "정적 속에서 여성이 입을 막고 경계하던 중 00:05에 강한 충격음·괴성과 함께 창밖에서 괴물의 발톱 달린 손이 갑자기 들이닥쳐 운전자를 덮친다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_2CkkbD2Ma4A",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_2UguX_nDeao",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_2eryUkfziro",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_2eryUkfziro-1",
+          "timestamp_sec": 135.0,
+          "original_timestamp_sec": 135.0,
+          "original_movie_timestamp": "00:02:15.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "거울 속 정적인 소녀의 모습을 비추다 00:04에 날카로운 비명 스팅어와 동시에 입을 크게 벌린 공포 인물이 화면 정면 클로즈업으로 갑작스레 들이닥친다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_2zYk1D7diUE",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_31a2EzUoWic",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_31a2EzUoWic-1",
+          "timestamp_sec": 309.0,
+          "original_timestamp_sec": 309.0,
+          "original_movie_timestamp": "00:05:09.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "직전 00:01~00:03 동안 복도만 비추다가 00:04에 컷 전환과 함께 창백한 괴물이 문틈에서 튀어나오며 날카로운 괴성과 스팅어가 터진다."
+        },
+        {
+          "id": "ai2-yt_31a2EzUoWic-2",
+          "timestamp_sec": 368.5,
+          "original_timestamp_sec": 368.5,
+          "original_movie_timestamp": "00:06:08.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "대사가 이어지던 00:04에 컷 전환과 동시에 괴물이 인물 코앞에 갑자기 나타나 양손을 들며 강렬한 비명·스팅어 효과음이 터진다."
+        },
+        {
+          "id": "ai2-yt_31a2EzUoWic-3",
+          "timestamp_sec": 426.5,
+          "original_timestamp_sec": 426.5,
+          "original_movie_timestamp": "00:07:06.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "차 안에서 조용히 주변을 살피던 00:03에 바깥에서 괴물이 갑자기 차 문을 뜯어내며 덮쳐 폭발적인 굉음과 비명이 터진다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_36rjDJ81GK0",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_3mWAdKfSo7k",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_3mWAdKfSo7k-1",
+          "timestamp_sec": 232.5,
+          "original_timestamp_sec": 232.5,
+          "original_movie_timestamp": "00:03:52.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "여성이 커튼을 닫고 고개를 돌리는 순간(00:05) 커튼 뒤에서 후드를 쓴 침입자가 강한 충격음과 함께 불시에 튀어나와 여성을 덮친다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_4HYDxpva4EE",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_4_8K13uZmSI",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_4_8K13uZmSI-1",
+          "timestamp_sec": 463.0,
+          "original_timestamp_sec": 463.0,
+          "original_movie_timestamp": "00:07:43.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "어두운 복도가 비춰지다가 00:04에 복도 안쪽에 괴생명체가 갑자기 모습을 드러내는 순간 날카로운 충격음과 함께 인물이 놀라 뒤로 물러나는 컷 전환이 발생함."
+        },
+        {
+          "id": "ai2-yt_4_8K13uZmSI-2",
+          "timestamp_sec": 499.0,
+          "original_timestamp_sec": 499.0,
+          "original_movie_timestamp": "00:08:19.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "낮은 배경음과 짧은 대사 직후인 00:04에 어둠 속에서 괴생명체가 굉음·비명과 함께 인물의 뒤쪽에서 기습적으로 덮치며 카메라가 격렬하게 흔들림."
+        },
+        {
+          "id": "ai2-yt_4_8K13uZmSI-3",
+          "timestamp_sec": 528.0,
+          "original_timestamp_sec": 528.0,
+          "original_movie_timestamp": "00:08:48.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "피 묻은 벽면이 정적으로 비춰지다가 00:02에 괴생명체의 얼굴이 날카로운 괴성과 함께 프레임 밖에서 카메라 정면 클로즈업으로 갑자기 튀어나옴."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_4dGW-IcYRYo",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_4sTgW6FkJU4",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_5Uu-dqZdTPk",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_5Uu-dqZdTPk-1",
+          "timestamp_sec": 286.5,
+          "original_timestamp_sec": 286.5,
+          "original_movie_timestamp": "00:04:46.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "침대에 누운 남자가 기괴한 존재와 눈을 마주친 직후 00:05에 날카로운 스팅어·비명과 함께 갑자기 목이 졸리며 습격당합니다."
+        },
+        {
+          "id": "ai2-yt_5Uu-dqZdTPk-2",
+          "timestamp_sec": 349.5,
+          "original_timestamp_sec": 349.5,
+          "original_movie_timestamp": "00:05:49.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "여성이 뒤를 돌아보는 00:04에 프레임 밖에서 검은 존재가 망치를 휘두르며 갑자기 나타나 강렬한 타격음·비명과 함께 내리칩니다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_5bJ_su15frA",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_5bJ_su15frA-1",
+          "timestamp_sec": 146.5,
+          "original_timestamp_sec": 146.5,
+          "original_movie_timestamp": "00:02:26.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "낮은 드론음 속 어둠을 비추던 손전등 불빛 앞으로 00:05경 거미 괴수가 날카로운 괴성 및 충격음과 함께 갑작스럽게 덮쳐든다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_5fje6_ou5RY",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_5nR6gdEEsgA",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_6FFfWIjRr8E",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [
+        {
+          "start_sec": 355.0,
+          "end_sec": 358.0,
+          "center_sec": 356.5,
+          "note": ""
+        }
+      ],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_6Q_1DviodZg",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_6h_aX9Sgupo",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_6h_aX9Sgupo-1",
+          "timestamp_sec": 175.5,
+          "original_timestamp_sec": 175.5,
+          "original_movie_timestamp": "00:02:55.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "00:02경 조용하던 차 안에서 갑자기 차 밑의 손이 발목을 낚아채며 비명과 충격음이 동시에 터진다."
+        },
+        {
+          "id": "ai2-yt_6h_aX9Sgupo-2",
+          "timestamp_sec": 271.0,
+          "original_timestamp_sec": 271.0,
+          "original_movie_timestamp": "00:04:31.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "00:05경 정적 속 숨고르기를 깨고 대시보드 쪽에서 검은 손이 불시에 튀어나오며 날카로운 충격음과 비명이 터진다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [
+        {
+          "start_sec": 174.0,
+          "end_sec": 177.0,
+          "center_sec": 175.5,
+          "note": ""
+        }
+      ],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_7BoO2SnDXKs",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_7c2Gb8y77WM",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_7tVMvIgfSqM",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_7vVzraLIrdY",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_7vVzraLIrdY-1",
+          "timestamp_sec": 74.0,
+          "original_timestamp_sec": 74.0,
+          "original_movie_timestamp": "00:01:14.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "소녀가 조용히 엄마를 부르던 00:05에 강한 저음 스팅어 충격음과 동시에 소녀의 손 위에 얹힌 기괴하고 어두운 괴물의 손으로 컷 전환됨."
+        },
+        {
+          "id": "ai2-yt_7vVzraLIrdY-2",
+          "timestamp_sec": 135.0,
+          "original_timestamp_sec": 135.0,
+          "original_movie_timestamp": "00:02:15.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "침대 밑을 살피던 정적을 깨고 00:05에 강렬한 금속성 스팅어·굉음과 동시에 엄마 뒤 침대 위에 앉아 있는 어두운 괴물 형체로 컷 전환됨."
+        },
+        {
+          "id": "ai2-yt_7vVzraLIrdY-3",
+          "timestamp_sec": 276.0,
+          "original_timestamp_sec": 276.0,
+          "original_movie_timestamp": "00:04:36.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "엄마의 숨소리만 들리던 정적 후 00:05에 폭발적인 괴성과 함께 소녀의 눈을 가리고 포효하는 괴물의 얼굴이 클로즈업으로 급전환됨."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_89Ai1YX4u_k",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_8dV0y81l7p0",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_8dV0y81l7p0-1",
+          "timestamp_sec": 207.0,
+          "original_timestamp_sec": 207.0,
+          "original_movie_timestamp": "00:03:27.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "00:05에 남자가 휴대폰을 보던 중 날카로운 비명·충격음과 함께 등 뒤에서 귀신이 팔을 뻗어 덮치는 장면이 예고 없이 돌발적으로 나타난다."
+        },
+        {
+          "id": "ai2-yt_8dV0y81l7p0-2",
+          "timestamp_sec": 220.0,
+          "original_timestamp_sec": 220.0,
+          "original_movie_timestamp": "00:03:40.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "남자가 현관문을 닫고 밖을 살피던 00:05에 날카로운 비명 스팅어와 함께 프레임 밖 등 뒤에서 기괴한 손이 갑자기 나타나 어깨를 잡는다."
+        },
+        {
+          "id": "ai2-yt_8dV0y81l7p0-3",
+          "timestamp_sec": 380.5,
+          "original_timestamp_sec": 380.5,
+          "original_movie_timestamp": "00:06:20.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "부엌 쪽을 바라보던 남자가 고개를 돌리는 00:04에 강렬한 비명·충격음과 동시에 기괴한 얼굴의 귀신이 바로 앞 클로즈업으로 돌발 등장한다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_8luATe3HEI8",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_8luATe3HEI8-1",
+          "timestamp_sec": 170.5,
+          "original_timestamp_sec": 170.5,
+          "original_movie_timestamp": "00:02:50.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "어두운 방문 쪽을 바라보던 정적 속에서 00:05에 강한 충격음·스팅어와 동시에 창백한 괴물 얼굴이 클로즈업으로 갑작스럽게 나타난다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_8pcHB-sEGvc",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_8yDerZj09yE",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_8yDerZj09yE-1",
+          "timestamp_sec": 477.5,
+          "original_timestamp_sec": 477.5,
+          "original_movie_timestamp": "00:07:57.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "00:05에 날카로운 금속성 스팅어 굉음과 동시에 어두운 의자 위의 형체가 갑자기 괴생물체처럼 몸을 일으키며 기습한다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": [
+        {
+          "timestamp_sec": 477.5,
+          "category": "FN_HIGH",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "video_id": "yt_9a2FmgKNOTM",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_9lmo6HcAk0w",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_9lmo6HcAk0w-1",
+          "timestamp_sec": 454.0,
+          "original_timestamp_sec": 454.0,
+          "original_movie_timestamp": "00:07:34.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "조용히 문 앞에서 뒤돌아보는 순간 00:03에 후드를 쓴 괴물이 코앞에 불시에 나타나며 강렬한 저음 스팅어와 비명이 터진다."
+        },
+        {
+          "id": "ai2-yt_9lmo6HcAk0w-2",
+          "timestamp_sec": 510.0,
+          "original_timestamp_sec": 510.0,
+          "original_movie_timestamp": "00:08:30.00",
+          "label": "jump_scare",
+          "confidence": "medium",
+          "note": "현관문을 향해 기어가던 중 00:05에 프레임 밖 왼쪽에서 괴물의 손이 갑자기 팔을 낚아채며 강한 충격음과 스팅어가 터진다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_9tVvi5xoLZ4",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_AEBicPWtobg",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_AEBicPWtobg-1",
+          "timestamp_sec": 351.5,
+          "original_timestamp_sec": 351.5,
+          "original_movie_timestamp": "00:05:51.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "조용히 속삭이던 직후 00:05에 굉음 및 나무 뿌리가 뒤틀리는 파열음과 함께 덤불/뿌리 속에 파묻혀 고통스러워하는 기괴한 남성의 인서트 컷이 불시에 들이닥쳐 판별 기준 1~4를 모두 충족합니다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_AFmLxwxO_eU",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": [
+        {
+          "timestamp_sec": 258.5,
+          "category": "FP_ZERO_VID",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "video_id": "yt_B0kzRpwRaD0",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_B0kzRpwRaD0-1",
+          "timestamp_sec": 191.5,
+          "original_timestamp_sec": 191.5,
+          "original_movie_timestamp": "00:03:11.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "사슬에 묶여 정지해 있던 검은 괴물이 00:05에 날카로운 비명·충격음과 함께 갑자기 여성을 향해 돌진한다."
+        },
+        {
+          "id": "ai2-yt_B0kzRpwRaD0-2",
+          "timestamp_sec": 238.0,
+          "original_timestamp_sec": 238.0,
+          "original_movie_timestamp": "00:03:58.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "어둠 속에서 뒤돌아본 여성에게 00:04에 강렬한 포효음과 함께 검은 괴물이 정면으로 들이닥친다."
+        },
+        {
+          "id": "ai2-yt_B0kzRpwRaD0-3",
+          "timestamp_sec": 332.0,
+          "original_timestamp_sec": 332.0,
+          "original_movie_timestamp": "00:05:32.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "복도에 서 있던 여성 뒤쪽 문틈에서 00:05에 괴성이 터짐과 동시에 검은 괴물이 불시에 튀어나와 덮친다."
+        },
+        {
+          "id": "ai2-yt_B0kzRpwRaD0-4",
+          "timestamp_sec": 359.5,
+          "original_timestamp_sec": 359.5,
+          "original_movie_timestamp": "00:05:59.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "정적과 속삭임 직후 00:05에 강한 타격음·괴성과 함께 검은 손이 여성의 목을 갑자기 움켜쥐고 들어 올린다."
+        },
+        {
+          "id": "ai2-yt_B0kzRpwRaD0-5",
+          "timestamp_sec": 372.0,
+          "original_timestamp_sec": 372.0,
+          "original_movie_timestamp": "00:06:12.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "가쁜 숨소리만 들리던 암흑 속에서 00:05에 날카로운 포효음과 함께 괴물의 해골 얼굴이 정면에 갑자기 나타난다."
+        },
+        {
+          "id": "ai2-yt_B0kzRpwRaD0-6",
+          "timestamp_sec": 379.5,
+          "original_timestamp_sec": 379.5,
+          "original_movie_timestamp": "00:06:19.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "어둠 속에 서 있던 여성 등 뒤로 00:05에 거대한 괴물 머리 셋이 굉음·비명과 동시에 불시에 출현한다."
+        },
+        {
+          "id": "ai2-yt_B0kzRpwRaD0-7",
+          "timestamp_sec": 394.5,
+          "original_timestamp_sec": 394.5,
+          "original_movie_timestamp": "00:06:34.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "십자가를 들고 긴장한 여성 뒤에서 00:05에 강한 충격음과 함께 검은 괴물이 갑자기 목을 낚아챈다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_BAMNlRnzEEg",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_BiK4Dd39qpw",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_BiK4Dd39qpw-1",
+          "timestamp_sec": 123.5,
+          "original_timestamp_sec": 123.5,
+          "original_movie_timestamp": "00:02:03.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "00:04에 남성이 호박을 돌리는 순간 호박 눈구멍 안의 살아있는 눈알이 클로즈업으로 드러나며 강한 충격음과 스팅어가 동시에 터진다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_CE4xx71H9SM",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_CE4xx71H9SM-1",
+          "timestamp_sec": 544.0,
+          "original_timestamp_sec": 544.0,
+          "original_movie_timestamp": "00:09:04.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "식탁 아래에서 조용히 거친 숨소리만 들리던 중 00:05에 강한 타격음과 함께 괴물의 피 묻은 다리가 위쪽 프레임 밖에서 갑자기 내리꽂힌다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_Cb2SsM3yyjE",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_CoHcQaOaTYE",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_CoHcQaOaTYE-1",
+          "timestamp_sec": 144.0,
+          "original_timestamp_sec": 144.0,
+          "original_movie_timestamp": "00:02:24.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "남자 얼굴 클로즈업 직후 불타는 눈을 가진 괴물이 컷 전환과 굉음·괴성을 동반해 얼굴 바로 앞에 갑자기 나타남."
+        },
+        {
+          "id": "ai2-yt_CoHcQaOaTYE-2",
+          "timestamp_sec": 208.5,
+          "original_timestamp_sec": 208.5,
+          "original_movie_timestamp": "00:03:28.50",
+          "label": "jump_scare",
+          "confidence": "medium",
+          "note": "악몽 몽타주 컷 전환 중 강한 충격음·괴성과 함께 불타는 눈의 괴물이 클로즈업으로 갑자기 튀어나옴."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_CxHLLIN5sJs",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_CxHLLIN5sJs-1",
+          "timestamp_sec": 268.5,
+          "original_timestamp_sec": 268.5,
+          "original_movie_timestamp": "00:04:28.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "침대에 앉아 있던 여성의 발목을 00:05경 침대 밑에서 나온 손이 기습적으로 움켜쥐며 날카로운 충격음과 비명이 동시에 터짐."
+        },
+        {
+          "id": "ai2-yt_CxHLLIN5sJs-2",
+          "timestamp_sec": 279.0,
+          "original_timestamp_sec": 279.0,
+          "original_movie_timestamp": "00:04:39.00",
+          "label": "jump_scare",
+          "confidence": "medium",
+          "note": "엔딩 크레딧이 올라가던 중 00:09경 바닥의 녹음기 위로 괴물 형체가 갑작스럽게 덮치며 큰 포효음이 터짐."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_D7uWygcyHrM",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_DL11OXMlLUk",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_DL11OXMlLUk-1",
+          "timestamp_sec": 495.5,
+          "original_timestamp_sec": 495.5,
+          "original_movie_timestamp": "00:08:15.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "여성이 닫힌 유리문을 열려고 시도하던 중 00:05에 괴물의 손과 형체가 유리창 너머로 불시에 들이닥치며 날카로운 괴성과 강한 충격음이 동시에 터진다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [
+        {
+          "start_sec": 494.0,
+          "end_sec": 497.0,
+          "center_sec": 495.5,
+          "note": ""
+        }
+      ],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_EqVPMf_BY10",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_EqVPMf_BY10-1",
+          "timestamp_sec": 205.0,
+          "original_timestamp_sec": 205.0,
+          "original_movie_timestamp": "00:03:25.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "눈을 감은 여성의 클로즈업 직후 00:05에 강한 충격음과 함께 뿔 달린 악마가 여성 바로 뒤에 갑자기 나타난다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [
+        {
+          "start_sec": 203.5,
+          "end_sec": 206.5,
+          "center_sec": 205.0,
+          "note": ""
+        }
+      ],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_F62KXQCiC-s",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_F7J-vbQaDgM",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_FGukFTW25cg",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_FPGajeDRAM8",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_F_-1Jl7n5Og",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_F_-1Jl7n5Og-1",
+          "timestamp_sec": 313.0,
+          "original_timestamp_sec": 313.0,
+          "original_movie_timestamp": "00:05:13.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "정적 속 휴대폰 카메라 화면 뒤편에 귀신 얼굴이 나타난 직후 00:05에 강렬한 비명·타격음과 함께 암전되는 점프스케어가 발생한다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_Fd6iKKBVfV0",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_Fd6iKKBVfV0-1",
+          "timestamp_sec": 428.5,
+          "original_timestamp_sec": 428.5,
+          "original_movie_timestamp": "00:07:08.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "어두운 실내에서 남자가 손의 피를 내려다보던 중 00:03에 갑작스러운 굉음·포효와 함께 좀비 얼굴이 클로즈업 컷 전환으로 나타나며 덮침."
+        },
+        {
+          "id": "ai2-yt_Fd6iKKBVfV0-2",
+          "timestamp_sec": 473.0,
+          "original_timestamp_sec": 473.0,
+          "original_movie_timestamp": "00:07:53.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "정적 속에서 선장이 숨을 고르던 중 00:04에 어둠 속 프레임 밖에서 괴생명체가 굉음·포효와 함께 갑자기 튀어나와 덮침."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_Fhu8neq-4T0",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_Fq-lR5vwSG8",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [
+        {
+          "start_sec": 431.0,
+          "end_sec": 434.0,
+          "center_sec": 432.5,
+          "note": ""
+        }
+      ],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_G0h3fvgtGWc",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_G0h3fvgtGWc-1",
+          "timestamp_sec": 174.0,
+          "original_timestamp_sec": 174.0,
+          "original_movie_timestamp": "00:02:54.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "차 안에서 대화를 나누던 중 00:05에 괴한이 유리창을 깨고 비명 및 파열음과 함께 프레임 밖에서 갑자기 덮침."
+        },
+        {
+          "id": "ai2-yt_G0h3fvgtGWc-2",
+          "timestamp_sec": 226.0,
+          "original_timestamp_sec": 226.0,
+          "original_movie_timestamp": "00:03:46.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "남자가 고개를 돌린 직후 00:05에 뒷좌석 어둠 속에 있던 괴물(변이한 여자)이 날카로운 비명과 함께 앞으로 갑자기 덮침."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_GMx8zT-9nkA",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_GMx8zT-9nkA-1",
+          "timestamp_sec": 298.5,
+          "original_timestamp_sec": 298.5,
+          "original_movie_timestamp": "00:04:58.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "어두운 숲속에서 주위를 살피던 순간 00:04에 강렬한 괴성·충격음과 함께 빛나는 눈을 가진 웬디고 해골 괴물이 화면 정면 클로즈업으로 갑자기 나타난다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_Gg97uf9mFoY",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_Gg97uf9mFoY-1",
+          "timestamp_sec": 153.0,
+          "original_timestamp_sec": 153.0,
+          "original_movie_timestamp": "00:02:33.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "조용히 차량 안을 들여다보던 순간 00:05에 남성의 훼손된 얼굴이 창문 쪽으로 갑자기 쓰러져 드러나며 날카로운 스팅어 효과음이 터집니다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_GiMCzjaDD0A",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_GiMCzjaDD0A-1",
+          "timestamp_sec": 157.5,
+          "original_timestamp_sec": 157.5,
+          "original_movie_timestamp": "00:02:37.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "여성의 나지막한 대사 직후 정적이 흐르던 중(00:04) 화면 좌측 시야 밖에 있던 괴물이 고음량 괴성·비명 및 충격음과 동시에 남성의 목을 덮치며 프레임 안으로 급습하여 판별 기준 1~4를 모두 충족함."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_GxuwBr18uEI",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_GxuwBr18uEI-1",
+          "timestamp_sec": 516.0,
+          "original_timestamp_sec": 516.0,
+          "original_movie_timestamp": "00:08:36.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "눈을 감고 가쁜 숨을 내쉬며 조용히 기대어 있던 소년을 향해 00:04경 프레임 밖에서 괴수가 강한 타격음·포효와 함께 갑작스럽게 덮쳐든다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_H40znY8YShg",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [
+        {
+          "start_sec": 459.0,
+          "end_sec": 462.0,
+          "center_sec": 460.5,
+          "note": ""
+        }
+      ],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_H7jZX-eVdV4",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_HQ16Z0rW7dY",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_I27SVvbULSw",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_IiYTh-riuBU",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_IiYTh-riuBU-1",
+          "timestamp_sec": 786.5,
+          "original_timestamp_sec": 786.5,
+          "original_movie_timestamp": "00:13:06.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "조용한 밤 대화 중 00:05에 예고 없이 날카로운 비명·포효음과 함께 화면 밖에서 괴한이 덮쳐 남성을 쓰러뜨린다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_JGlUlOZz6hY",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_JGlUlOZz6hY-1",
+          "timestamp_sec": 202.0,
+          "original_timestamp_sec": 202.0,
+          "original_movie_timestamp": "00:03:22.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "영상을 보던 중 00:05에 날카로운 굉음·충격음과 동시에 거대한 거미 다리 형태의 괴물이 노트북 화면을 뚫고 튀어나와 덮침."
+        },
+        {
+          "id": "ai2-yt_JGlUlOZz6hY-2",
+          "timestamp_sec": 259.5,
+          "original_timestamp_sec": 259.5,
+          "original_movie_timestamp": "00:04:19.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "바닥을 보던 남자가 고개를 들자 00:04에 강한 타격음·괴성과 함께 주방 조리대 위에 웅크린 괴물이 컷 전환되며 덮쳐옴."
+        },
+        {
+          "id": "ai2-yt_JGlUlOZz6hY-3",
+          "timestamp_sec": 345.0,
+          "original_timestamp_sec": 345.0,
+          "original_movie_timestamp": "00:05:45.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "정적 속에서 초점이 괴물 얼굴로 맞은 직후 00:05에 날카로운 비명·굉음과 함께 괴물이 카메라를 향해 돌진하며 덮침."
+        },
+        {
+          "id": "ai2-yt_JGlUlOZz6hY-4",
+          "timestamp_sec": 389.5,
+          "original_timestamp_sec": 389.5,
+          "original_movie_timestamp": "00:06:29.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "아내의 부름에 뒤를 돌아보는 순간 00:05에 폭발적인 굉음·비명과 함께 괴물이 남자를 덮치는 장면으로 급변함."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_JKCjVyTSZ1I",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_JKCjVyTSZ1I-1",
+          "timestamp_sec": 188.5,
+          "original_timestamp_sec": 188.5,
+          "original_movie_timestamp": "00:03:08.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "수돗가 거울장을 닫는 순간(00:08) 거울 속에 유령 여인이 남자 바로 뒤에 서 있는 모습이 급작스럽게 드러나며 날카로운 현악 스팅어 충격음이 터진다."
+        },
+        {
+          "id": "ai2-yt_JKCjVyTSZ1I-2",
+          "timestamp_sec": 233.0,
+          "original_timestamp_sec": 233.0,
+          "original_movie_timestamp": "00:03:53.00",
+          "label": "jump_scare",
+          "confidence": "medium",
+          "note": "세면대 앞에서 거울을 들여다보는 순간(00:05) 등 뒤 문틈에서 기괴한 여인이 얼굴을 내미는 모습이 급격히 초점에 잡히며 강한 충격음이 터진다."
+        },
+        {
+          "id": "ai2-yt_JKCjVyTSZ1I-3",
+          "timestamp_sec": 271.5,
+          "original_timestamp_sec": 271.5,
+          "original_movie_timestamp": "00:04:31.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "침대 밑 휴대폰을 잡으려 바닥을 짚는 순간(00:04) 어둠 속에서 창백한 유령 여인이 정면을 응시하며 들이닥치고 날카로운 굉음·스팅어가 터진다."
+        },
+        {
+          "id": "ai2-yt_JKCjVyTSZ1I-4",
+          "timestamp_sec": 315.5,
+          "original_timestamp_sec": 315.5,
+          "original_movie_timestamp": "00:05:15.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "어두운 방 안을 손전등으로 비추다 00:05에 하얀 잠옷을 입은 유령 여인이 코앞에 서 있는 모습이 점등과 함께 드러나며 강렬한 스팅어 충격음이 터진다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [
+        {
+          "start_sec": 187.0,
+          "end_sec": 190.0,
+          "center_sec": 188.5,
+          "note": ""
+        }
+      ],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_JYJJsTW8hmM",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_JYJJsTW8hmM-1",
+          "timestamp_sec": 451.0,
+          "original_timestamp_sec": 451.0,
+          "original_movie_timestamp": "00:07:31.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "시신 보관함을 살피던 중 00:04에 시신의 얼굴이 클로즈업으로 불시에 들이닥치며 강한 스팅어와 비명이 터진다."
+        },
+        {
+          "id": "ai2-yt_JYJJsTW8hmM-2",
+          "timestamp_sec": 523.5,
+          "original_timestamp_sec": 523.5,
+          "original_movie_timestamp": "00:08:43.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "가방 안을 뒤지던 중 00:05에 가방 속에서 괴이한 얼굴이 갑자기 나타나며 날카로운 스팅어와 비명이 동반된다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": [
+        {
+          "timestamp_sec": 609.5,
+          "category": "FP_STANDARD",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "video_id": "yt_Ji4ZdqewhEA",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_Ji4ZdqewhEA-1",
+          "timestamp_sec": 273.5,
+          "original_timestamp_sec": 273.5,
+          "original_movie_timestamp": "00:04:33.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "여성이 겁에 질려 통화하던 중 00:05에 날카로운 금속성 효과음과 함께 광대 괴물이 칼을 휘두르며 기습 공격한다."
+        },
+        {
+          "id": "ai2-yt_Ji4ZdqewhEA-2",
+          "timestamp_sec": 313.0,
+          "original_timestamp_sec": 313.0,
+          "original_movie_timestamp": "00:05:13.00",
+          "label": "jump_scare",
+          "confidence": "medium",
+          "note": "엔딩 크레딧 후 암전 상태에서 00:01에 강한 전환 스팅어와 함께 칼을 든 광대가 불시에 나타나 덮친다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_JrRV3C17nZk",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": [
+        {
+          "timestamp_sec": 721.5,
+          "category": "FP_ZERO_VID",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "video_id": "yt_KEFKHckLlkk",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_KEFKHckLlkk-1",
+          "timestamp_sec": 235.5,
+          "original_timestamp_sec": 235.5,
+          "original_movie_timestamp": "00:03:55.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "어두운 문틈을 주시하는 정적 뒤 00:04에 컷 전환과 동시에 남자 등 뒤에서 입을 크게 벌린 스킨워커(괴물)가 들이닥치며 강렬한 괴성·충격음이 터진다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_KWfuETAjMqk",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_KdGFqhsGZdk",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_KdGFqhsGZdk-1",
+          "timestamp_sec": 694.0,
+          "original_timestamp_sec": 694.0,
+          "original_movie_timestamp": "00:11:34.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "00:03에 조용한 호흡음 직후 날카로운 괴성·충격음과 함께 괴물이 갑자기 들이닥쳐 여성의 목을 조르는 클로즈업 컷으로 전환된다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_Ke4r_PzB_oQ",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_Ke4r_PzB_oQ-1",
+          "timestamp_sec": 413.5,
+          "original_timestamp_sec": 413.5,
+          "original_movie_timestamp": "00:06:53.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "부부가 포옹하는 조용한 클로즈업 직후 00:05에 강렬한 스팅어·굉음과 함께 거대한 검은 인형 괴물의 얼굴이 눈앞에 갑자기 컷 전환으로 나타남."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_L-tXg6yhgrY",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_LBKQuRvjHu8",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_LBKQuRvjHu8-1",
+          "timestamp_sec": 201.5,
+          "original_timestamp_sec": 201.5,
+          "original_movie_timestamp": "00:03:21.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "바닥을 기어가던 남성 앞으로 00:03경 땅속에서 괴물이 굉음과 함께 기습적으로 솟구쳐 오르며 덮침."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_LUWNB2DXBEE",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_MLkwJKBEVSA",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_MLkwJKBEVSA-1",
+          "timestamp_sec": 534.0,
+          "original_timestamp_sec": 534.0,
+          "original_movie_timestamp": "00:08:54.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "어머니의 뒷모습을 향해 소리치던 중 00:06에 귀가 찢어질 듯한 스팅어 효과음 및 비명과 함께 의자에 앉은 인물이 시커먼 얼굴의 괴물로 급변하며 고개를 확 돌리는 연출로 기준 1~4를 모두 충족합니다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_Ma8jfhGywy4",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_Ma8jfhGywy4-1",
+          "timestamp_sec": 14.0,
+          "original_timestamp_sec": 14.0,
+          "original_movie_timestamp": "00:00:14.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "00:04경 조용한 자막 화면 직후 VHS 글리치 컷 전환과 함께 숲속 괴생명체의 모습과 날카로운 비명이 동시에 터진다."
+        },
+        {
+          "id": "ai2-yt_Ma8jfhGywy4-3",
+          "timestamp_sec": 231.5,
+          "original_timestamp_sec": 231.5,
+          "original_movie_timestamp": "00:03:51.50",
+          "label": "jump_scare",
+          "confidence": "medium",
+          "note": "00:04경 나무 뒤로 시야가 열리자마자 거대 거미 괴물이 사람을 덮치는 모습이 나타나며 날카로운 괴성과 비명이 폭발한다."
+        },
+        {
+          "id": "ai2-yt_Ma8jfhGywy4-4",
+          "timestamp_sec": 258.0,
+          "original_timestamp_sec": 258.0,
+          "original_movie_timestamp": "00:04:18.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "00:04경 속삭이며 숨어 있던 순간 어둠 속에서 괴물이 카메라 앞을 불시에 덮치며 비명과 괴성이 폭발한다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_MfcPtYIXU8I",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_MfcPtYIXU8I-1",
+          "timestamp_sec": 210.5,
+          "original_timestamp_sec": 210.5,
+          "original_movie_timestamp": "00:03:30.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "00:03경 어둠 속에서 정적을 깨고 귀신 얼굴이 클로즈업 컷으로 불시에 나타나며 강렬한 비명과 괴성이 폭발한다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_N6wiXBPDJ_E",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_N6wiXBPDJ_E-1",
+          "timestamp_sec": 223.0,
+          "original_timestamp_sec": 223.0,
+          "original_movie_timestamp": "00:03:43.00",
+          "label": "jump_scare",
+          "confidence": "medium",
+          "note": "정적 속에서 손전등을 들고 탐색하던 중 00:03에 암전 상태의 문틈으로 턱이 찢긴 피투성이 시체가 불시에 점등되며 날카로운 금속성 스팅어와 충격음이 동시에 폭발함(판별 기준 1~4 충족)."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_N8zPa9pBxjk",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_NIzGiQhUpL4",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_NIzGiQhUpL4-1",
+          "timestamp_sec": 1.0,
+          "original_timestamp_sec": 1.0,
+          "original_movie_timestamp": "00:00:01.00",
+          "label": "jump_scare",
+          "confidence": "medium",
+          "note": "00:00 검은 화면에서 00:01에 날카로운 글리치·괴성 스팅어와 함께 일그러진 인물 얼굴 및 붉은 발톱 몽타주가 갑작스럽게 섬광처럼 터진다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_Nbom3BwsS8Y",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_Nbom3BwsS8Y-1",
+          "timestamp_sec": 572.5,
+          "original_timestamp_sec": 572.5,
+          "original_movie_timestamp": "00:09:32.50",
+          "label": "jump_scare",
+          "confidence": "medium",
+          "note": "두 남녀가 주위를 살피던 중 00:05에 붉은 조명 속 뿔 달린 악마 형상의 괴물이 강한 충격음·포효와 함께 갑작스러운 인서트 컷으로 덮친다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_NeqDUc7Bp-Q",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_OX9oy5QXEck",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_OX9oy5QXEck-1",
+          "timestamp_sec": 590.0,
+          "original_timestamp_sec": 590.0,
+          "original_movie_timestamp": "00:09:50.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "낮은 째깍거림 속에서 00:05에 날카로운 비명·스팅어와 함께 어둠 속 괴물이 침대 위 여성 얼굴로 덮치는 인서트 컷이 불시에 삽입된다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_OfGPPwRnXYQ",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_OgC_xqgjjoo",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_Osu2HySQUTg",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_PvrXHqf3Cg8",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_PwSWo_-UkiE",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_PzhBbnOhTQM",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_QAcbR5fY5-A",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [
+        {
+          "start_sec": 781.0,
+          "end_sec": 784.0,
+          "center_sec": 782.5,
+          "note": ""
+        },
+        {
+          "start_sec": 375.5,
+          "end_sec": 378.5,
+          "center_sec": 377.0,
+          "note": ""
+        }
+      ],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_QHjxT5yBzk4",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_QbbP-BhLrXQ",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_QbbP-BhLrXQ-2",
+          "timestamp_sec": 266.5,
+          "original_timestamp_sec": 266.5,
+          "original_movie_timestamp": "00:04:26.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "파란 커튼을 비추며 정적과 째깍거림이 이어지다 00:05에 커튼 뒤에서 빙의된 괴물 얼굴이 카메라를 향해 불시에 튀어나오며 찢어지는 비명과 스팅어가 터진다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_QftSaGDpW2Y",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_QftSaGDpW2Y-1",
+          "timestamp_sec": 1019.0,
+          "original_timestamp_sec": 1019.0,
+          "original_movie_timestamp": "00:16:59.00",
+          "label": "jump_scare",
+          "confidence": "medium",
+          "note": "00:01~00:04의 정적 속에서 숨을 고르던 주인공이 00:05에 강한 충격음과 함께 화면 밖 공격자의 기습을 받아 벽으로 내동댕이쳐진다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_QtJVgevKutA",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_QtJVgevKutA-1",
+          "timestamp_sec": 382.5,
+          "original_timestamp_sec": 382.5,
+          "original_movie_timestamp": "00:06:22.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "침대에 누워 있던 소녀가 눈을 뜬 직후 00:05에 입을 크게 벌리고 비명을 지르는 노인 형상의 컷 전환이 강렬한 스팅어 사운드와 함께 나타남."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_RQx-SAH7zuU",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_Re0soUo5G7g",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_Re0soUo5G7g-1",
+          "timestamp_sec": 340.0,
+          "original_timestamp_sec": 340.0,
+          "original_movie_timestamp": "00:05:40.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "휴대폰 카메라로 침대 밑을 확인한 직후 00:05에 이불 속에서 기괴한 손이 갑자기 뻗어 나와 인물을 붙잡으며 굉음·스팅어가 터지고, 이어 00:07에 괴물 얼굴이 카메라로 돌진한다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_RmsbRUA3jOw",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_S--600PIa9I",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_S--600PIa9I-1",
+          "timestamp_sec": 142.0,
+          "original_timestamp_sec": 142.0,
+          "original_movie_timestamp": "00:02:22.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "정적 속에서 휴대폰 보안 카메라 화면을 보던 중 00:05에 귀신의 얼굴이 카메라 앞으로 불시에 들이닥치며 강한 스팅어와 비명이 터진다."
+        },
+        {
+          "id": "ai2-yt_S--600PIa9I-2",
+          "timestamp_sec": 236.0,
+          "original_timestamp_sec": 236.0,
+          "original_movie_timestamp": "00:03:56.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "휴대폰 화면에 시선이 고정된 사이 00:05에 뒤쪽 프레임 밖에서 귀신의 손이 나타나 주인공을 덮치며 강한 충격음과 비명이 터진다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_S3y6Oau21lY",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_S6cdOZxjKd4",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_SWlGbcvFLtI",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_SWlGbcvFLtI-1",
+          "timestamp_sec": 410.5,
+          "original_timestamp_sec": 410.5,
+          "original_movie_timestamp": "00:06:50.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "조용히 방을 살피던 남성의 바로 뒤편에 00:05에 갑자기 빛나는 눈을 가진 괴물이 클로즈업 컷 전환으로 나타나며 날카로운 비명 스팅어가 터진다."
+        },
+        {
+          "id": "ai2-yt_SWlGbcvFLtI-2",
+          "timestamp_sec": 421.0,
+          "original_timestamp_sec": 421.0,
+          "original_movie_timestamp": "00:07:01.00",
+          "label": "jump_scare",
+          "confidence": "medium",
+          "note": "정적 속에서 문 구멍(피프홀)을 들여다보자 문 바로 앞에 서 있던 괴한이 00:05에 카메라 플래시를 터뜨리며 굉음과 비명이 동시에 폭발한다."
+        },
+        {
+          "id": "ai2-yt_SWlGbcvFLtI-3",
+          "timestamp_sec": 449.5,
+          "original_timestamp_sec": 449.5,
+          "original_movie_timestamp": "00:07:29.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "뒤돌아선 채 서 있던 괴물이 남성이 고개를 돌리자 00:05에 갑자기 빛나는 눈과 입을 벌린 얼굴 클로즈업으로 컷 전환되며 강렬한 포효가 터진다."
+        },
+        {
+          "id": "ai2-yt_SWlGbcvFLtI-4",
+          "timestamp_sec": 498.5,
+          "original_timestamp_sec": 498.5,
+          "original_movie_timestamp": "00:08:18.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "거친 숨소리만 들리던 정적 후 00:05에 남성이 갑자기 카메라를 향해 고개를 돌리며 눈이 검게 변함과 동시에 날카로운 비명 스팅어가 터진다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [
+        {
+          "start_sec": 24.5,
+          "end_sec": 27.5,
+          "center_sec": 26.0,
+          "note": ""
+        }
+      ],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_SkxLjrjTFSA",
+      "complete": true,
+      "marks": [
+        {
+          "timestamp_sec": 417.5,
+          "confidence": "human_recovered",
+          "source": "hitl_top100",
+          "note": ""
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [
+        {
+          "start_sec": 390.0,
+          "end_sec": 393.0,
+          "center_sec": 391.5,
+          "note": ""
+        }
+      ],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_TEB0LvdMdog",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_TEB0LvdMdog-1",
+          "timestamp_sec": 5.0,
+          "original_timestamp_sec": 5.0,
+          "original_movie_timestamp": "00:00:05.00",
+          "label": "jump_scare",
+          "confidence": "medium",
+          "note": "문 위로 피가 흐르는 정적인 오프닝 몽타주 도중 00:05에 날카로운 셔터·충격음과 함께 어둠 속 기괴한 얼굴 클로즈업 인서트 컷이 불시에 삽입된다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_TGKRUEbrtEQ",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_TGKRUEbrtEQ-1",
+          "timestamp_sec": 767.5,
+          "original_timestamp_sec": 767.5,
+          "original_movie_timestamp": "00:12:47.50",
+          "label": "jump_scare",
+          "confidence": "medium",
+          "note": "00:05에 강한 충격음과 함께 화면이 컷 전환되며 문간에 붉은 베일을 쓴 귀신이 정면을 향해 갑자기 모습을 드러낸다."
+        },
+        {
+          "id": "ai2-yt_TGKRUEbrtEQ-2",
+          "timestamp_sec": 891.5,
+          "original_timestamp_sec": 891.5,
+          "original_movie_timestamp": "00:14:51.50",
+          "label": "jump_scare",
+          "confidence": "medium",
+          "note": "00:02~00:04 감은 눈의 정적 뒤 00:05에 부감 컷 전환과 동시에 흰 눈으로 빙의된 여성이 비명을 지르며 충격음이 터진다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_TTi5PXlscy4",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_TTi5PXlscy4-1",
+          "timestamp_sec": 225.0,
+          "original_timestamp_sec": 225.0,
+          "original_movie_timestamp": "00:03:45.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "여성이 이불 밖을 살짝 내다보는 순간 00:03에 문틀을 잡은 긴 손톱의 검은 괴물이 컷 전환으로 나타나며 날카로운 비명이 터진다."
+        },
+        {
+          "id": "ai2-yt_TTi5PXlscy4-2",
+          "timestamp_sec": 287.0,
+          "original_timestamp_sec": 287.0,
+          "original_movie_timestamp": "00:04:47.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "조용한 침실에 앉아 있던 여성 위로 00:05에 조명이 꺼짐과 동시에 검은 괴물 형체가 덮치며 강렬한 괴성이 터진다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_TXykqZ9iROg",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_TXykqZ9iROg-2",
+          "timestamp_sec": 194.0,
+          "original_timestamp_sec": 194.0,
+          "original_movie_timestamp": "00:03:14.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "상자를 칼로 찌른 직후 음악이 멎고 약 2.5초간 거친 숨소리만 흐르던 정적 상태에서, 00:05에 상자 구멍으로부터 피 묻은 손이 카메라 정면 클로즈업으로 급습해 주인공의 머리를 낚아채며 폭발적인 충격음이 동시 발생하여 기준 1~4를 충족함."
+        },
+        {
+          "timestamp_sec": 213.0,
+          "confidence": "human_recovered",
+          "source": "hitl_top100",
+          "note": ""
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_TlhLntB03jY",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_Trax8qtVXUE",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_UGD4zaA-ksw",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_UGD4zaA-ksw-1",
+          "timestamp_sec": 38.0,
+          "original_timestamp_sec": 38.0,
+          "original_movie_timestamp": "00:00:38.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "무전 교신이 흐르던 암전 화면에서 00:05에 갑작스러운 굉음·괴성과 함께 괴물이 병사를 내던지며 공격하는 장면으로 기습 전환됩니다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [
+        {
+          "start_sec": 36.5,
+          "end_sec": 39.5,
+          "center_sec": 38.0,
+          "note": ""
+        }
+      ],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_UaYS420TrqU",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_UaYS420TrqU-1",
+          "timestamp_sec": 34.0,
+          "original_timestamp_sec": 34.0,
+          "original_movie_timestamp": "00:00:34.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "어두운 방에서 주변을 살피던 소년 뒤에서 손과 그림자가 날카로운 비명·충격음과 함께 갑자기 덮침."
+        },
+        {
+          "id": "ai2-yt_UaYS420TrqU-2",
+          "timestamp_sec": 297.0,
+          "original_timestamp_sec": 297.0,
+          "original_movie_timestamp": "00:04:57.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "길 건너에 서 있던 가면 쓴 위협 인물이 강한 스팅어와 컷 전환과 함께 소년의 친구 바로 옆에 갑자기 나타남."
+        },
+        {
+          "id": "ai2-yt_UaYS420TrqU-3",
+          "timestamp_sec": 560.5,
+          "original_timestamp_sec": 560.5,
+          "original_movie_timestamp": "00:09:20.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "주인공의 시선 컷 이후 기괴한 흰 분장 인물이 컷 전환과 함께 입을 크게 벌리고 비명·충격음을 터뜨리며 클로즈업으로 덮침."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_Uj5rX3HUo6g",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_UqJMOSQ2mgI",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_UqJMOSQ2mgI-1",
+          "timestamp_sec": 108.5,
+          "original_timestamp_sec": 108.5,
+          "original_movie_timestamp": "00:01:48.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "잔잔하고 조용한 현악기 선율 속에서 여성이 고개를 드는 순간(00:05), 컷 전환과 함께 흉측하게 일그러진 악마의 얼굴이 카메라 정면 클로즈업으로 급작스럽게 덮치며 고음량의 괴성과 충격음이 동시에 폭발하여 점프스케어 4대 기준을 완벽히 충족합니다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_Uxazl0kaju8",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_VGQ2QHpsvbc",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_VGQ2QHpsvbc-1",
+          "timestamp_sec": 50.5,
+          "original_timestamp_sec": 50.5,
+          "original_movie_timestamp": "00:00:50.50",
+          "label": "jump_scare",
+          "confidence": "medium",
+          "note": "낮은 배경음 속 남자가 뒤를 돌아보던 중 00:05에 강한 호러 스팅어 타격음과 함께 안개 속 붉은 눈의 괴물 실루엣으로 급격히 컷 전환된다."
+        },
+        {
+          "id": "ai2-yt_VGQ2QHpsvbc-2",
+          "timestamp_sec": 355.5,
+          "original_timestamp_sec": 355.5,
+          "original_movie_timestamp": "00:05:55.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "텐트 안에서 여성이 속삭이던 중 날카로운 비명·타격음과 함께 00:05에 텐트 밖 괴물의 실루엣으로 컷 전환되며 기습적으로 등장한다."
+        },
+        {
+          "id": "ai2-yt_VGQ2QHpsvbc-3",
+          "timestamp_sec": 434.5,
+          "original_timestamp_sec": 434.5,
+          "original_movie_timestamp": "00:07:14.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "어두운 숲속에서 차분한 내레이션이 이어지다 00:05에 강한 괴물 포효·충격음과 동시에 붉은 눈의 괴물 얼굴 클로즈업으로 컷 전환된다."
+        },
+        {
+          "id": "ai2-yt_VGQ2QHpsvbc-4",
+          "timestamp_sec": 479.5,
+          "original_timestamp_sec": 479.5,
+          "original_movie_timestamp": "00:07:59.50",
+          "label": "jump_scare",
+          "confidence": "medium",
+          "note": "모닥불 앞 대화 직후 00:05에 괴물의 포효·스팅어 폭음과 함께 흉측하게 변이한 스킨워커의 모습으로 급격히 컷 전환된다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_VTL1B7ybhP4",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_VeatQILHoh0",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_W7nyLC1C8-Q",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [
+        {
+          "start_sec": 284.0,
+          "end_sec": 287.0,
+          "center_sec": 285.5,
+          "note": ""
+        }
+      ],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_WHPI4UPvI0w",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_WIrXzQ0dd2I",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_WIrXzQ0dd2I-1",
+          "timestamp_sec": 468.0,
+          "original_timestamp_sec": 468.0,
+          "original_movie_timestamp": "00:07:48.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "여성이 링라이트를 들고 말하던 중 00:04에 조명 안에서 기괴한 손이 불시에 튀어나와 얼굴을 낚아채며 날카로운 비명과 스팅어가 터집니다."
+        },
+        {
+          "id": "ai2-yt_WIrXzQ0dd2I-2",
+          "timestamp_sec": 617.0,
+          "original_timestamp_sec": 617.0,
+          "original_movie_timestamp": "00:10:17.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "차에 탄 남성이 뒤를 돌아본 직후 00:05에 뒷좌석 귀신의 얼굴이 해골 악령으로 급변해 돌진하며 날카로운 괴성과 스팅어가 터집니다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_Wb8_CZi8YVg",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_Wb8_CZi8YVg-1",
+          "timestamp_sec": 48.5,
+          "original_timestamp_sec": 48.5,
+          "original_movie_timestamp": "00:00:48.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "조용히 접근해 어깨에 손을 대려는 순간 00:05에 강시가 갑작스러운 괴성과 함께 뒤돌아 들이닥친다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_WuiYbccQROA",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_WuiYbccQROA-1",
+          "timestamp_sec": 641.0,
+          "original_timestamp_sec": 641.0,
+          "original_movie_timestamp": "00:10:41.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "어둠 속에서 남성이 두리번거리던 중 00:05에 괴물이 등 뒤에서 불시에 나타나 덮치며 날카로운 비명과 충격음이 터진다."
+        },
+        {
+          "id": "ai2-yt_WuiYbccQROA-2",
+          "timestamp_sec": 745.5,
+          "original_timestamp_sec": 745.5,
+          "original_movie_timestamp": "00:12:25.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "긴장감 속 정적 상태에서 00:05에 괴물이 프레임 밖에서 갑자기 돌진해 남성을 덮치며 큰 비명과 충돌음이 발생한다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_XLXOV6Tg4so",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_XLXOV6Tg4so-1",
+          "timestamp_sec": 110.5,
+          "original_timestamp_sec": 110.5,
+          "original_movie_timestamp": "00:01:50.50",
+          "label": "jump_scare",
+          "confidence": "medium",
+          "note": "00:05에 폐허 컷 직후 커튼 뒤 괴생명체가 갑자기 남자의 팔을 낚아채며 날카로운 괴성·비명과 함께 화면이 급변합니다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_XXF9ItdhDP8",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_XXF9ItdhDP8-1",
+          "timestamp_sec": 576.5,
+          "original_timestamp_sec": 576.5,
+          "original_movie_timestamp": "00:09:36.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "남자와 어머니가 조용히 껴안고 있다가 00:04에 화면 밖에서 괴물의 촉수가 갑작스러운 굉음·비명과 함께 튀어나와 어머니를 낚아챈다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_Xok91KgMUdg",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_Xok91KgMUdg-1",
+          "timestamp_sec": 284.0,
+          "original_timestamp_sec": 284.0,
+          "original_movie_timestamp": "00:04:44.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "눈을 뜬 클로즈업으로 긴장이 감돌던 00:05에 화면이 전환되며 여성 바로 등 뒤에 괴물이 갑자기 나타나 들이닥침과 동시에 날카로운 괴성·충격음이 터진다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_XyyUx2vMq80",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_XyyUx2vMq80-1",
+          "timestamp_sec": 255.5,
+          "original_timestamp_sec": 255.5,
+          "original_movie_timestamp": "00:04:15.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "새소리가 들리는 고요한 창가에서 00:05에 프레임 밖 왼쪽에서 괴물의 손이 갑자기 머리를 낚아채며 날카로운 파열음과 스팅어가 터진다."
+        },
+        {
+          "id": "ai2-yt_XyyUx2vMq80-2",
+          "timestamp_sec": 417.5,
+          "original_timestamp_sec": 417.5,
+          "original_movie_timestamp": "00:06:57.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "새소리가 들리는 창가에서 자신을 바라보던 중 00:05에 프레임 밖 왼쪽에서 괴물의 손이 갑자기 머리를 꺾으며 강한 스팅어가 터진다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_Y3ZmLQfYlzU",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_Y3ZmLQfYlzU-1",
+          "timestamp_sec": 125.0,
+          "original_timestamp_sec": 125.0,
+          "original_movie_timestamp": "00:02:05.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "거친 숨소리와 정적 속에서 뒤를 돌아본 남성이 00:05에 강한 충격음과 함께 끔찍하게 탄 해골 괴물 얼굴로 급변하며 클로즈업된다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_YFSGI66nw80",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_YFSGI66nw80-1",
+          "timestamp_sec": 852.5,
+          "original_timestamp_sec": 852.5,
+          "original_movie_timestamp": "00:14:12.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "침대에 누워 긴장하던 남자의 얼굴 클로즈업 직후 00:03에 기괴한 괴물의 얼굴 클로즈업이 날카로운 괴성 스팅어와 함께 갑작스레 들이닥친다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_YgnrXkmX3UU",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_YjMOSMBQm_Q",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": [
+        {
+          "timestamp_sec": 624.5,
+          "category": "FP_ZERO_VID",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "video_id": "yt_Yn31BfAGk6E",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_Yn31BfAGk6E-1",
+          "timestamp_sec": 62.5,
+          "original_timestamp_sec": 62.5,
+          "original_movie_timestamp": "00:01:02.50",
+          "label": "jump_scare",
+          "confidence": "medium",
+          "note": "00:03에 조용한 호흡음 직후 날카로운 스팅어 효과음과 함께 피범벅이 된 딸이 침대에 누워 있는 충격적인 모습으로 급컷된다."
+        },
+        {
+          "id": "ai2-yt_Yn31BfAGk6E-2",
+          "timestamp_sec": 331.5,
+          "original_timestamp_sec": 331.5,
+          "original_movie_timestamp": "00:05:31.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "문 손잡이에 시선이 쏠린 직후 00:04에 괴물의 팔이 샤워 커튼을 뚫고 갑자기 튀어나와 아이를 낚아채며 비명과 강렬한 굉음이 터진다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_YzxnF2v0D7I",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_Z_9SPtAY2Po",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_Z_9SPtAY2Po-1",
+          "timestamp_sec": 249.0,
+          "original_timestamp_sec": 249.0,
+          "original_movie_timestamp": "00:04:09.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "상자를 살피던 소년 등 뒤에 괴물이 불시에 나타난 직후 날카로운 스팅어·비명과 함께 소년을 덮침."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_ZeaSXo6RfIw",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_ZfkTNAOBZDw",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_ZqPADiYBVmk",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt__BUvb-NXr7A",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt__lrp7pP1xLA",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt__sOZcsC27ZE",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt__sOZcsC27ZE-1",
+          "timestamp_sec": 607.0,
+          "original_timestamp_sec": 607.0,
+          "original_movie_timestamp": "00:10:07.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "남매가 차에 올라타던 중 00:05에 시야 밖 우측 어둠 속에서 괴물이 불시에 프레임 안으로 덮치며 파열음과 비명이 동시에 폭발함(판별 기준 1~4 충족)."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [
+        {
+          "start_sec": 696.5,
+          "end_sec": 699.5,
+          "center_sec": 698.0,
+          "note": ""
+        },
+        {
+          "start_sec": 605.5,
+          "end_sec": 608.5,
+          "center_sec": 607.0,
+          "note": ""
+        }
+      ],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt__sWXaYcpQOk",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt__sWXaYcpQOk-1",
+          "timestamp_sec": 528.0,
+          "original_timestamp_sec": 528.0,
+          "original_movie_timestamp": "00:08:48.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "어두운 안개 속을 살피던 소녀 앞으로 00:05에 괴물이 날카로운 괴성과 급변하는 음악과 함께 갑자기 덮쳐 옴."
+        },
+        {
+          "id": "ai2-yt__sWXaYcpQOk-2",
+          "timestamp_sec": 545.0,
+          "original_timestamp_sec": 545.0,
+          "original_movie_timestamp": "00:09:05.00",
+          "label": "jump_scare",
+          "confidence": "medium",
+          "note": "뒤를 돌아보며 경계하던 중 00:04에 위쪽에서 괴물이 괴성을 지르며 나타나는 컷 전환 급습이 발생함."
+        },
+        {
+          "id": "ai2-yt__sWXaYcpQOk-3",
+          "timestamp_sec": 785.5,
+          "original_timestamp_sec": 785.5,
+          "original_movie_timestamp": "00:13:05.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "00:00~00:04의 차분한 대화 후 00:05에 괴물이 날카로운 괴성과 함께 카메라 정면 클로즈업으로 갑자기 덮쳐 옴."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [
+        {
+          "start_sec": 462.0,
+          "end_sec": 465.0,
+          "center_sec": 463.5,
+          "note": ""
+        }
+      ],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_aRN_Zt1rT9w",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_b1DXQ-_onv0",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_bBF1qYNUeHQ",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_bWWvVe3W0jc",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_bWWvVe3W0jc-1",
+          "timestamp_sec": 594.5,
+          "original_timestamp_sec": 594.5,
+          "original_movie_timestamp": "00:09:54.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "소녀가 조용히 창가로 다가가 블라인드 틈을 벌리는 순간(00:04.5), 창밖에 있던 붉은 눈의 늑대인간(루가루) 얼굴이 카메라 정면 클로즈업으로 불시에 등장하며 묵직한 충격음과 포효가 동시에 폭발하여 판별 기준 1~4를 모두 충족함."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_d4BfFJu9_Qw",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_dH95Ls5mZJU",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_dH95Ls5mZJU-1",
+          "timestamp_sec": 181.0,
+          "original_timestamp_sec": 181.0,
+          "original_movie_timestamp": "00:03:01.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "4초간의 암전과 거친 숨소리 직후 00:05에 불이 켜지며 주인공 어깨 뒤로 창백한 괴물 얼굴이 강렬한 스팅어와 함께 갑자기 나타난다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_dM4U6JLRWfI",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_dM4U6JLRWfI-1",
+          "timestamp_sec": 314.5,
+          "original_timestamp_sec": 314.5,
+          "original_movie_timestamp": "00:05:14.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "조용한 주차장 빈 공간을 패닝하던 카메라가 00:04~00:05에 여성 뒤에 숨어 있던 공격자를 불시에 비추는 동시에 강한 타격음과 비명·스팅어가 터진다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_dNPWM7vNARA",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_dNPWM7vNARA-1",
+          "timestamp_sec": 126.0,
+          "original_timestamp_sec": 126.0,
+          "original_movie_timestamp": "00:02:06.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "거실 불이 꺼지는 00:05경 등 뒤 문간에 검은 괴물의 실루엣이 포착됨과 동시에 강한 굉음과 비명이 터짐."
+        },
+        {
+          "id": "ai2-yt_dNPWM7vNARA-2",
+          "timestamp_sec": 202.5,
+          "original_timestamp_sec": 202.5,
+          "original_movie_timestamp": "00:03:22.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "천장을 올려다보던 중 00:04경 괴물이 기습적으로 나타나 덮치며 날카로운 괴성과 비명이 동시에 터짐."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_dZuRlvVWJ30",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_dZuRlvVWJ30-1",
+          "timestamp_sec": 244.5,
+          "original_timestamp_sec": 244.5,
+          "original_movie_timestamp": "00:04:04.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "남편이 상자 걸쇠를 여는 순간 00:05에 상자 안에서 날카로운 기계 손·발톱이 갑자기 튀어나와 얼굴을 강타하며 찢어지는 듯한 금속성 비명음이 터짐."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_dbmRxp96J54",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_dq9KwpK_OoI",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_e-4B40AsYho",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_e-4B40AsYho-1",
+          "timestamp_sec": 285.0,
+          "original_timestamp_sec": 285.0,
+          "original_movie_timestamp": "00:04:45.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "남자가 말을 거는 중 00:05에 날카로운 스팅어·비명과 함께 백안·피 묻은 악령 얼굴로 돌변한 클로즈업 컷이 기습 전환되며 남자의 팔이 꺾입니다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_ePbGrPUTe4U",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_ePbGrPUTe4U-1",
+          "timestamp_sec": 194.5,
+          "original_timestamp_sec": 194.5,
+          "original_movie_timestamp": "00:03:14.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "차분한 내레이션이 흐르던 00:03에 청록색으로 빛나는 눈을 가진 산타 모자 괴물의 얼굴이 날카로운 괴성·스팅어와 함께 화면 전면을 덮치며 클로즈업으로 들이닥친다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_eWDuitF35bY",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_elewIIwTAzk",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_fRadTYwFkrk",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_fRdk7RgTAH0",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_fRdk7RgTAH0-1",
+          "timestamp_sec": 242.5,
+          "original_timestamp_sec": 242.5,
+          "original_movie_timestamp": "00:04:02.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "00:05에 손전등을 켠 직후 조용한 숲속 어둠에서 괴물이 비명·괴성과 함께 화면 앞으로 불시에 들이닥친다."
+        },
+        {
+          "id": "ai2-yt_fRdk7RgTAH0-2",
+          "timestamp_sec": 289.5,
+          "original_timestamp_sec": 289.5,
+          "original_movie_timestamp": "00:04:49.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "00:01에 차 안에 혼자 있는 줄 알고 무전기를 들던 중 컷 전환과 동시에 조수석에 앉은 괴물이 괴성·스팅어와 함께 클로즈업으로 나타난다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_fSWFUFdV5TU",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_fw4gwwS-nFI",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_gVKIWLYU-bk",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_gVKIWLYU-bk-1",
+          "timestamp_sec": 326.0,
+          "original_timestamp_sec": 326.0,
+          "original_movie_timestamp": "00:05:26.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "차 안에서 숨을 고르던 여성이 00:05 시점에 고개를 돌리자 괴물의 얼굴이 근접 클로즈업으로 나타나며 강렬한 괴성과 비명이 동시에 터집니다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_gd_Pz3xiTcM",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [
+        {
+          "start_sec": 542.0,
+          "end_sec": 545.0,
+          "center_sec": 543.5,
+          "note": ""
+        }
+      ],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_h9a4D2C4-cY",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_h9a4D2C4-cY-1",
+          "timestamp_sec": 153.0,
+          "original_timestamp_sec": 153.0,
+          "original_movie_timestamp": "00:02:33.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "어두운 파이프 틈에서 아이의 속삭임 직후 00:05에 날카로운 스팅어·괴성과 함께 정체불명의 손·괴물이 어둠 속에서 튀어나와 손전등이 떨어지며 암전된다."
+        },
+        {
+          "id": "ai2-yt_h9a4D2C4-cY-2",
+          "timestamp_sec": 192.5,
+          "original_timestamp_sec": 192.5,
+          "original_movie_timestamp": "00:03:12.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "깜빡이던 전구가 다시 켜진 빈 지하실 화면 위로 00:04에 강렬한 비명·스팅어와 함께 기괴한 얼굴이 프레임 밖에서 클로즈업으로 돌진한다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_hAj22lgJg8M",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_hJPTcMeSdMA",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_hV99fv7fZWU",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_hZ2Ww8G_AUo",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_hZ2Ww8G_AUo-1",
+          "timestamp_sec": 195.5,
+          "original_timestamp_sec": 195.5,
+          "original_movie_timestamp": "00:03:15.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "조용히 닫혀 있던 텐트 틈을 주시하던 중 00:05에 괴물이 강한 포효음과 함께 갑자기 튀어나와 클로즈업된다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_hcjhQNyEDZ0",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_hhBCYRcC3bA",
+      "complete": true,
+      "marks": [
+        {
+          "timestamp_sec": 316.0,
+          "confidence": "human_recovered",
+          "source": "hitl_top100",
+          "note": ""
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_htaFpAeXJ34",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_htaFpAeXJ34-1",
+          "timestamp_sec": 195.5,
+          "original_timestamp_sec": 195.5,
+          "original_movie_timestamp": "00:03:15.50",
+          "label": "jump_scare",
+          "confidence": "medium",
+          "note": "어두운 복도를 살피던 누나가 00:04에 고개를 돌리자 중절모를 쓴 Mr. Dentonn의 실루엣이 강렬한 충격음과 함께 바로 앞에 나타남."
+        },
+        {
+          "id": "ai2-yt_htaFpAeXJ34-2",
+          "timestamp_sec": 315.5,
+          "original_timestamp_sec": 315.5,
+          "original_movie_timestamp": "00:05:15.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "문 앞에서 도망치려 뒤돌아서던 누나 앞에 00:05에 Mr. Dentonn이 날카로운 비명·충격음과 함께 갑자기 나타나 덮침."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [
+        {
+          "start_sec": 194.5,
+          "end_sec": 197.5,
+          "center_sec": 196.0,
+          "note": ""
+        },
+        {
+          "start_sec": 315.0,
+          "end_sec": 318.0,
+          "center_sec": 316.5,
+          "note": ""
+        }
+      ],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_iILTY-5_3Rs",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_iOECfjQHcHo",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_iOECfjQHcHo-1",
+          "timestamp_sec": 157.0,
+          "original_timestamp_sec": 157.0,
+          "original_movie_timestamp": "00:02:37.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "조용한 숲속에서 00:05에 날카로운 금속성 스팅어 및 비명과 함께 귀신 소녀가 주인공 바로 앞에 컷 전환으로 불시에 나타난다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_ihUCXQIqeiA",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [
+        {
+          "start_sec": 180.0,
+          "end_sec": 183.0,
+          "center_sec": 181.5,
+          "note": ""
+        }
+      ],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_k0T4jesL1XE",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_kSVWcmd8pdI",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_kSVWcmd8pdI-1",
+          "timestamp_sec": 414.0,
+          "original_timestamp_sec": 414.0,
+          "original_movie_timestamp": "00:06:54.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "창문을 잠그던 남자가 뒤를 돌아보는 순간인 00:03에 강렬한 오케스트라 스팅어와 함께 어둠 속 후드 쓴 살인마가 갑작스럽게 컷 전환으로 등장한다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_lJ5MOYc-PBs",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_lhBXL4F3dqk",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_lhBXL4F3dqk-1",
+          "timestamp_sec": 31.0,
+          "original_timestamp_sec": 31.0,
+          "original_movie_timestamp": "00:00:31.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "잔잔한 내레이션 도중 00:05에 붉은 섬광과 함께 눈이 뽑히는 기괴한 클로즈업 컷 전환 및 날카로운 비명·충격음이 불시에 터진다."
+        },
+        {
+          "id": "ai2-yt_lhBXL4F3dqk-2",
+          "timestamp_sec": 184.5,
+          "original_timestamp_sec": 184.5,
+          "original_movie_timestamp": "00:03:04.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "차분한 내레이션 중 00:05에 칼부림·혈흔 장면으로 기습 컷 전환되며 날카로운 비명과 충격음이 동시에 터진다."
+        },
+        {
+          "id": "ai2-yt_lhBXL4F3dqk-3",
+          "timestamp_sec": 251.0,
+          "original_timestamp_sec": 251.0,
+          "original_movie_timestamp": "00:04:11.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "내레이션 도중 00:05에 룩씨 괴물이 순간이동하듯 갑자기 나타나 덮치며 날카로운 괴성과 충격음이 터진다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_lhLrYZe4I1k",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_lr6odgg1dn8",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_mDFEzUN6SBc",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_mzXfhSkbXTE",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_mzXfhSkbXTE-1",
+          "timestamp_sec": 724.5,
+          "original_timestamp_sec": 724.5,
+          "original_movie_timestamp": "00:12:04.50",
+          "label": "jump_scare",
+          "confidence": "medium",
+          "note": "스마트폰 화면 속 정지해 있던 괴생물체 사진이 00:05에 날카로운 굉음과 함께 갑자기 붉은 눈과 이빨을 드러내며 돌진한다."
+        },
+        {
+          "id": "ai2-yt_mzXfhSkbXTE-2",
+          "timestamp_sec": 841.5,
+          "original_timestamp_sec": 841.5,
+          "original_movie_timestamp": "00:14:01.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "테이블 위를 내려다보던 여성이 00:04에 고개를 돌리자 문가에 붉은 눈을 빛내며 서 있던 괴생물체가 포효와 함께 모습을 드러낸다."
+        },
+        {
+          "id": "ai2-yt_mzXfhSkbXTE-3",
+          "timestamp_sec": 1060.0,
+          "original_timestamp_sec": 1060.0,
+          "original_movie_timestamp": "00:17:40.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "보안관이 숨을 고르던 중 00:05에 갑작스러운 저음의 포효 스팅어와 함께 붉은 눈을 빛내는 괴생물체의 클로즈업 컷이 불시에 등장한다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_n9af3z0Z_b4",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [
+        {
+          "start_sec": 515.5,
+          "end_sec": 518.5,
+          "center_sec": 517.0,
+          "note": ""
+        }
+      ],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_nt9D55oZCnE",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_nt9D55oZCnE-1",
+          "timestamp_sec": 167.5,
+          "original_timestamp_sec": 167.5,
+          "original_movie_timestamp": "00:02:47.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "정적 속에서 손으로 눈을 가리고 있던 여성이 00:04에 손을 내리자 흉측하게 변한 얼굴이 드러나고, 액자 창문 속 비명 지르는 컷과 함께 날카로운 괴성·스팅어가 터진다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_nu03fCS7hgc",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_odlO-IHsVPc",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_odlO-IHsVPc-1",
+          "timestamp_sec": 454.0,
+          "original_timestamp_sec": 454.0,
+          "original_movie_timestamp": "00:07:34.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "도망치다 멈춰 선 두 인물 앞 프레임에 00:05에 괴물이 불시에 나타나 공격하며 괴성과 비명이 동시에 터진다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_omsgfpbUrmA",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_omsgfpbUrmA-1",
+          "timestamp_sec": 205.0,
+          "original_timestamp_sec": 205.0,
+          "original_movie_timestamp": "00:03:25.00",
+          "label": "jump_scare",
+          "confidence": "medium",
+          "note": "오르골을 쥐는 정적인 움직임 직후 00:04에 괴물의 얼굴 클로즈업 컷 전환과 동시에 날카로운 괴성·포효가 폭발해 소년이 놀라 도망친다."
+        },
+        {
+          "id": "ai2-yt_omsgfpbUrmA-2",
+          "timestamp_sec": 361.0,
+          "original_timestamp_sec": 361.0,
+          "original_movie_timestamp": "00:06:01.00",
+          "label": "jump_scare",
+          "confidence": "medium",
+          "note": "왼쪽 장식장 안의 괴물을 보고 시선을 돌린 직후 00:08에 오른쪽 거울 속으로 괴물이 갑작스럽게 들이닥치며 날카로운 괴성을 지른다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_pCHiNDEtyrs",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_pCHiNDEtyrs-1",
+          "timestamp_sec": 444.0,
+          "original_timestamp_sec": 444.0,
+          "original_movie_timestamp": "00:07:24.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "울음소리를 따라 뒤를 돌아본 아버지 앞에 00:04에 조조 악령의 기괴한 얼굴이 클로즈업으로 갑자기 덮치며 굉음과 비명이 터집니다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_pjKITjS4JSU",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_pppJaJGhJW8",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_pqzTpseVWZk",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_qSgSXy7UDtc",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_qV2ZWfrhNRs",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_qV2ZWfrhNRs-1",
+          "timestamp_sec": 299.5,
+          "original_timestamp_sec": 299.5,
+          "original_movie_timestamp": "00:04:59.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "조용히 계단을 올라온 남성이 방문 쪽을 바라보는 순간 00:05에 묵직한 충격음 스팅어와 함께 어두운 문간에 서 있는 검은 형체가 갑자기 드러난다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_qYXMDeAmZBQ",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_qbRqLhGMIhM",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_qbRqLhGMIhM-1",
+          "timestamp_sec": 258.5,
+          "original_timestamp_sec": 258.5,
+          "original_movie_timestamp": "00:04:18.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "옷장 쪽을 보던 소녀가 문 쪽으로 고개를 돌리자 00:05에 괴물이 된 엄마가 문틈에서 불시에 튀어나와 달려들며 굉음 스팅어가 터집니다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_r6hzO5ngKBs",
+      "complete": true,
+      "marks": [
+        {
+          "timestamp_sec": 268.0,
+          "confidence": "human_recovered",
+          "source": "hitl_top100",
+          "note": ""
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_rjAebQmHGJI",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_rjAebQmHGJI-1",
+          "timestamp_sec": 153.5,
+          "original_timestamp_sec": 153.5,
+          "original_movie_timestamp": "00:02:33.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "일정한 이명음 속에서 00:05에 강한 충격음과 동시에 전경 문틀을 가로질러 검은 인영이 갑자기 들이닥침."
+        },
+        {
+          "id": "ai2-yt_rjAebQmHGJI-2",
+          "timestamp_sec": 269.0,
+          "original_timestamp_sec": 269.0,
+          "original_movie_timestamp": "00:04:29.00",
+          "label": "jump_scare",
+          "confidence": "medium",
+          "note": "바닥의 핏자국을 보던 남자가 고개를 돌리자 00:08에 날카로운 스팅어 충격음과 함께 창문 블라인드 밖으로 검은 인영이 컷 전환되며 스쳐 지나감."
+        },
+        {
+          "id": "ai2-yt_rjAebQmHGJI-4",
+          "timestamp_sec": 322.0,
+          "original_timestamp_sec": 322.0,
+          "original_movie_timestamp": "00:05:22.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "00:00 시작과 동시에 날카로운 괴성·스팅어 효과음과 함께 날카로운 이빨을 가진 괴물이 남자 바로 뒤에 나타나 컷 전환됨."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [
+        {
+          "start_sec": 152.0,
+          "end_sec": 155.0,
+          "center_sec": 153.5,
+          "note": ""
+        }
+      ],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_s3YOkGO3bAE",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_s8BEcfSer9Q",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_s8BEcfSer9Q-1",
+          "timestamp_sec": 569.5,
+          "original_timestamp_sec": 569.5,
+          "original_movie_timestamp": "00:09:29.50",
+          "label": "jump_scare",
+          "confidence": "medium",
+          "note": "00:02~00:04 동안 시동을 걸려던 정적·긴장 상태에서 00:05에 앞유리가 깨지는 굉음 및 포효와 동시에 괴물이 프레임 밖에서 급습해 남성을 끌어당긴다."
+        },
+        {
+          "id": "ai2-yt_s8BEcfSer9Q-3",
+          "timestamp_sec": 712.5,
+          "original_timestamp_sec": 712.5,
+          "original_movie_timestamp": "00:11:52.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "쓰러진 줄 알았던 괴물이 00:00~00:02의 정적과 경계 시선 이후 00:04에 큰 포효와 함께 바닥에서 갑자기 튀어 올라 덮친다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_szSq-lBvQ10",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_t2M2H5rih5A",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_tBlQdys8MzI",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_tBlQdys8MzI-1",
+          "timestamp_sec": 495.5,
+          "original_timestamp_sec": 495.5,
+          "original_movie_timestamp": "00:08:15.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "빗소리 속에서 손전등으로 어둠을 비추던 중 00:05에 피투성이 괴물의 모습이 갑자기 컷 전환으로 나타나며 강렬한 포효음과 스팅어가 터진다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_tSLQMlKaTKU",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_tSLQMlKaTKU-1",
+          "timestamp_sec": 178.5,
+          "original_timestamp_sec": 178.5,
+          "original_movie_timestamp": "00:02:58.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "정적이 흐르던 빈 지하실 창문에 00:03경 괴한이 창문을 강하게 들이받으며 날카로운 충격음과 여성의 비명이 동시에 터진다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_tbmqlvsI6GQ",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_u0bs__TAvmA",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_uEWKW7gEOh8",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_uYYBlXApC1A",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_ubpzaWlmD-Q",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_ubpzaWlmD-Q-1",
+          "timestamp_sec": 288.0,
+          "original_timestamp_sec": 288.0,
+          "original_movie_timestamp": "00:04:48.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "잔잔한 라디오 소리가 흐르던 중 00:04에 강렬한 굉음·스팅어와 함께 어두운 화면 속 기괴한 악령의 얼굴이 클로즈업 인서트 컷으로 불시에 등장한다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_vBPd0RDMyhA",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_vBPd0RDMyhA-1",
+          "timestamp_sec": 352.0,
+          "original_timestamp_sec": 352.0,
+          "original_movie_timestamp": "00:05:52.00",
+          "label": "jump_scare",
+          "confidence": "medium",
+          "note": "어두운 문 틈을 비추던 장면에서 00:05에 강한 충격음(스팅어)과 동시에 공포스러운 인형 얼굴이 화면 가득 클로즈업 컷으로 기습 전환됨."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_vLec2oAzGek",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_vNKo-CUzGRY",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_vNYF0P1xPBk",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_vNYF0P1xPBk-1",
+          "timestamp_sec": 266.0,
+          "original_timestamp_sec": 266.0,
+          "original_movie_timestamp": "00:04:26.00",
+          "label": "jump_scare",
+          "confidence": "medium",
+          "note": "00:01 지점에서 침대 밑에 혼자 있는 줄 알았던 아이가 고개를 돌리는 순간 날카로운 스팅어 효과음과 함께 바로 옆에 누워 있던 괴물이 컷 전환으로 불시에 드러남."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_vZ6fDt5f_rg",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_vZ6fDt5f_rg-1",
+          "timestamp_sec": 355.0,
+          "original_timestamp_sec": 355.0,
+          "original_movie_timestamp": "00:05:55.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "이불 속에서 숨죽여 울던 아이 앞으로 00:05에 날카로운 괴성과 함께 괴물이 문쪽에서 침대 앞까지 순식간에 돌진한다."
+        },
+        {
+          "id": "ai2-yt_vZ6fDt5f_rg-2",
+          "timestamp_sec": 509.5,
+          "original_timestamp_sec": 509.5,
+          "original_movie_timestamp": "00:08:29.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "안도하며 태블릿을 내려놓던 아이가 00:05에 화면을 보자마자 강렬한 포효음과 함께 천장 위 괴물이 불시에 나타난다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [
+        {
+          "start_sec": 210.5,
+          "end_sec": 213.5,
+          "center_sec": 212.0,
+          "note": ""
+        }
+      ],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_vy8fgfEdpQo",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_w-jOpjgOG9U",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_w-jOpjgOG9U-2",
+          "timestamp_sec": 53.0,
+          "original_timestamp_sec": 53.0,
+          "original_movie_timestamp": "00:00:53.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "계단 위 빈 복도 모서리에서 기괴한 인물이 날카로운 스팅어·고함 소리와 함께 갑자기 고개를 내밀며 튀어나옴."
+        },
+        {
+          "id": "ai2-yt_w-jOpjgOG9U-3",
+          "timestamp_sec": 104.0,
+          "original_timestamp_sec": 104.0,
+          "original_movie_timestamp": "00:01:44.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "여자 얼굴 클로즈업 직후 컷 전환과 강한 충격음·스팅어가 터지며 아기 침대 안에 앉아 있는 기괴한 남자의 실루엣이 불시에 나타남."
+        },
+        {
+          "id": "ai2-yt_w-jOpjgOG9U-4",
+          "timestamp_sec": 113.0,
+          "original_timestamp_sec": 113.0,
+          "original_movie_timestamp": "00:01:53.00",
+          "label": "jump_scare",
+          "confidence": "medium",
+          "note": "어두운 실루엣 상태에서 붉은 조명이 켜지며 송곳니가 드러난 괴물 얼굴 클로즈업과 날카로운 포효가 갑자기 터짐."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [
+        {
+          "start_sec": 102.5,
+          "end_sec": 105.5,
+          "center_sec": 104.0,
+          "note": ""
+        }
+      ],
+      "uncertain_marks": [
+        {
+          "timestamp_sec": 53.0,
+          "category": "FN_HIGH",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "video_id": "yt_w467AlZzi84",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_w8pqbAB60aA",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_wJ3ImxWEFhI",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_wJ3ImxWEFhI-1",
+          "timestamp_sec": 734.0,
+          "original_timestamp_sec": 734.0,
+          "original_movie_timestamp": "00:12:14.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "어두운 차창을 비추던 중 00:05에 강한 충격음·비명과 함께 손이 창문에 갑자기 내려쳐지며 덮침."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_wnHtYBJ3ekg",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_wo5APsk2hIk",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_wo5APsk2hIk-1",
+          "timestamp_sec": 296.5,
+          "original_timestamp_sec": 296.5,
+          "original_movie_timestamp": "00:04:56.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "00:04 지점에서 정적 속에 서 있던 여성의 왼쪽 나무 기둥 뒤에서 피 묻은 괴이한 얼굴의 인물이 비명·스팅어 효과음과 함께 불시에 덮침."
+        },
+        {
+          "id": "ai2-yt_wo5APsk2hIk-2",
+          "timestamp_sec": 397.0,
+          "original_timestamp_sec": 397.0,
+          "original_movie_timestamp": "00:06:37.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "00:04 지점에서 밧줄을 올려다보던 여성 앞에 목이 매달린 시체가 강한 타격음·비명과 함께 갑자기 떨어져 내려옴."
+        },
+        {
+          "id": "ai2-yt_wo5APsk2hIk-3",
+          "timestamp_sec": 588.5,
+          "original_timestamp_sec": 588.5,
+          "original_movie_timestamp": "00:09:48.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "00:04 지점에서 벽의 핏자국을 비추던 여성에게 화면 밖에서 어두운 손이 갑자기 뻗어 나와 강한 충격음·비명과 함께 공격함."
+        },
+        {
+          "id": "ai2-yt_wo5APsk2hIk-4",
+          "timestamp_sec": 635.0,
+          "original_timestamp_sec": 635.0,
+          "original_movie_timestamp": "00:10:35.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "00:05 지점에서 등을 돌리고 조용히 서 있던 남성이 갑자기 뒤돌아보며 괴성과 스팅어 효과음과 함께 카메라/여성을 향해 돌진함."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_wtecRgmowFk",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_wtecRgmowFk-1",
+          "timestamp_sec": 568.5,
+          "original_timestamp_sec": 568.5,
+          "original_movie_timestamp": "00:09:28.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "어두운 기숙사 침대에서 조용히 주위를 살피던 소년 옆으로 00:04경 괴수가 괴성 및 강한 충격음과 함께 갑작스럽게 튀어나와 옆 소년을 덮친다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_wwgb54cNF8I",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_x1msEk1c0Hw",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_x2c39v5NMj4",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_xC5wmm036KA",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_xIrwH1eoVfY",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_xIrwH1eoVfY-1",
+          "timestamp_sec": 128.5,
+          "original_timestamp_sec": 128.5,
+          "original_movie_timestamp": "00:02:08.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "침대 밑을 조용히 들여다보던 정적 직후 00:04~00:05에 시선 밖에 있던 괴물(Miss Annity)의 기괴한 얼굴이 침대 밑으로 거꾸로 들이닥치며 폭발적인 스팅어 효과음이 터져 기준 1~4를 모두 충족합니다."
+        },
+        {
+          "id": "ai2-yt_xIrwH1eoVfY-2",
+          "timestamp_sec": 163.5,
+          "original_timestamp_sec": 163.5,
+          "original_movie_timestamp": "00:02:43.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "숨을 죽이던 정적 끝에 주인공이 위를 올려다보는 순간(00:05) 벽에 붙어 있던 거미 괴물이 괴성 및 강렬한 브라스 스팅어와 함께 드러나며 덮치는 연출로 기준 1~4를 모두 충족합니다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_xaH2pENJSfo",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_xp0DIwYJbMw",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_xp0DIwYJbMw-1",
+          "timestamp_sec": 717.0,
+          "original_timestamp_sec": 717.0,
+          "original_movie_timestamp": "00:11:57.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "남자가 어두운 문간 끝의 소녀 형체를 보며 다가가던 중, 00:04.5에 왼쪽 어둠 속에서 괴수가 갑작스러운 굉음과 함께 튀어나와 남자를 덮친다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_xpQK6RjDk2Y",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_xsDXUgl5oaE",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_xtAE5B5RzyA",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_xtAE5B5RzyA-1",
+          "timestamp_sec": 504.0,
+          "original_timestamp_sec": 504.0,
+          "original_movie_timestamp": "00:08:24.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "어둠 속 속삭임 직후 00:05에 손전등 점등과 동시에 기괴한 거미형 괴물이 카메라 코앞으로 돌진하며 날카로운 비명·괴성이 터짐."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_xvgqhn-G-Es",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_yEbWWz9rsZQ",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_yEbWWz9rsZQ-1",
+          "timestamp_sec": 195.5,
+          "original_timestamp_sec": 195.5,
+          "original_movie_timestamp": "00:03:15.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "무전 대화가 이어지던 중 00:04~00:05에 갑작스러운 컷 전환과 함께 소녀의 공포에 질린 얼굴 클로즈업이 나타나며 날카로운 비명·스팅어가 폭발한다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_yUMNeUJZOxk",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_ynNZJuwjrEs",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_ynNZJuwjrEs-1",
+          "timestamp_sec": 9.5,
+          "original_timestamp_sec": 9.5,
+          "original_movie_timestamp": "00:00:09.50",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "어두운 복도를 비추던 정적 속에서 00:05경 날카로운 괴성과 함께 괴물의 얼굴이 화면 가득 클로즈업 컷으로 불시에 등장한다."
+        },
+        {
+          "id": "ai2-yt_ynNZJuwjrEs-2",
+          "timestamp_sec": 223.0,
+          "original_timestamp_sec": 223.0,
+          "original_movie_timestamp": "00:03:43.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "조용한 병원 복도 대화 도중 00:05경 날카로운 스팅어 효과음과 함께 괴물의 얼굴이 짧은 인서트 컷으로 불시에 섬광처럼 삽입된다."
+        },
+        {
+          "id": "ai2-yt_ynNZJuwjrEs-3",
+          "timestamp_sec": 561.0,
+          "original_timestamp_sec": 561.0,
+          "original_movie_timestamp": "00:09:21.00",
+          "label": "jump_scare",
+          "confidence": "high",
+          "note": "어두운 현관 앞에서 뒤를 돌아보는 정적 직후 00:04경 강한 저음 스팅어와 함께 계단 위쪽에 서 있는 거대한 괴물이 컷 전환으로 불시에 나타난다."
+        },
+        {
+          "id": "ai2-yt_ynNZJuwjrEs-4",
+          "timestamp_sec": 602.0,
+          "original_timestamp_sec": 602.0,
+          "original_movie_timestamp": "00:10:02.00",
+          "label": "jump_scare",
+          "confidence": "medium",
+          "note": "안개 낀 복도에서 심장 박동 소리가 흐르던 중 00:05경 등 뒤에서 괴물이 굉음과 함께 갑작스럽게 돌진하여 남자를 벽으로 내동댕이친다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_zZ_c7yMw0As",
+      "complete": true,
+      "marks": [
+        {
+          "timestamp_sec": 601.5,
+          "confidence": "human_recovered",
+          "source": "hitl_top100",
+          "note": ""
+        },
+        {
+          "timestamp_sec": 675.5,
+          "confidence": "human_recovered",
+          "source": "hitl_top100",
+          "note": ""
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [
+        {
+          "start_sec": 487.0,
+          "end_sec": 490.0,
+          "center_sec": 488.5,
+          "note": ""
+        }
+      ],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_zdjR7A_szGI",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_zdjR7A_szGI-1",
+          "timestamp_sec": 320.5,
+          "original_timestamp_sec": 320.5,
+          "original_movie_timestamp": "00:05:20.50",
+          "label": "jump_scare",
+          "confidence": "medium",
+          "note": "앵커가 말을 잇던 중 00:04에 식인 괴물이 프레임 밖에서 뉴스 데스크 위로 갑자기 덮쳐 오르며 큰 굉음과 포효가 터진다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_zhK9flGswkY",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_zhK9flGswkY-1",
+          "timestamp_sec": 989.0,
+          "original_timestamp_sec": 989.0,
+          "original_movie_timestamp": "00:16:29.00",
+          "label": "jump_scare",
+          "confidence": "medium",
+          "note": "나무뿌리 구덩이에서 벗어나려던 소녀가 뒤를 돌아본 순간 00:04경 멧돼지 괴물이 근접 클로즈업과 굉음으로 기습 등장함."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_zxQm8HX-akw",
+      "complete": true,
+      "marks": [],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [],
+      "uncertain_marks": []
+    },
+    {
+      "video_id": "yt_zyV4eNDJYgk",
+      "complete": true,
+      "marks": [
+        {
+          "id": "ai2-yt_zyV4eNDJYgk-2",
+          "timestamp_sec": 213.0,
+          "original_timestamp_sec": 213.0,
+          "original_movie_timestamp": "00:03:33.00",
+          "label": "jump_scare",
+          "confidence": "medium",
+          "note": "여성의 얼굴로 시선이 전환된 직후 00:04에 프레임 밖에서 갑작스러운 비명·충격음과 함께 여성이 옥수수밭 뒤로 기습적으로 끌려갑니다."
+        },
+        {
+          "id": "ai2-yt_zyV4eNDJYgk-3",
+          "timestamp_sec": 253.0,
+          "original_timestamp_sec": 253.0,
+          "original_movie_timestamp": "00:04:13.00",
+          "label": "jump_scare",
+          "confidence": "medium",
+          "note": "어둠 속에서 00:05에 날카로운 비명·스팅어와 함께 부리 가면 괴물이 카메라를 향해 갑작스럽게 덮칩니다."
+        }
+      ],
+      "segments": [],
+      "none": {
+        "intro": false,
+        "outro": false
+      },
+      "hard_negatives": [
+        {
+          "start_sec": 212.5,
+          "end_sec": 215.5,
+          "center_sec": 214.0,
+          "note": ""
+        }
+      ],
+      "uncertain_marks": []
+    }
+  ],
+  "hitl_cleaning_stats": {
+    "total_rows": 100,
+    "labeled_rows": 100,
+    "false_labels_removed": 30,
+    "fp_true_scares_recovered": 7,
+    "timestamps_shifted": 0,
+    "hard_neg_intervals_added": 27,
+    "uncertain_recorded": 6
+  }
+}

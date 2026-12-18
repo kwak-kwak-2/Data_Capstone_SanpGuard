@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+cache/
+outputs/
+*.parquet
+data/precursor_features/
+data/trainGPU_v2_semantic.csv
+*.onnx
+*.pt
+audit/

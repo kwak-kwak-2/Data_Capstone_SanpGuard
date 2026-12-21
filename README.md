@@ -119,12 +119,10 @@ Data_Capstone_SanpGuard/
 ├── deploy/v23_asym_package/                                  # v2.3-Asym 5-Fold 모델·전처리기·PCA·실시간 추론 패키지
 ├── docs/
 │   ├── 캡스톤디자인_결과보고서_과제요약보고서_작성본.md      # 과제 요약보고서 마크다운본
-│   ├── images/                                               # README 아키텍처·성능 그래프
-│   └── ...                                                   # ETL, EDA, Kappa, LGBM 분석 보고서
-├── src/                                                      # Zero-Storage ETL, 18D/42D 피처, 베이스라인, 검증
-├── contracts/                                                # 5-Fold 분할 및 42D 피처 화이트리스트 계약
-├── data/                                                     # 250편 물리 피처(2 FPS), 메타데이터, 라벨
-├── modeling_info/modeling_share/                             # 최종 v2.3-Asym 모델, 50ms/HPSS, 급침입 피처, 학습/평가 코드
+│   ├── images/                                               # README 아키텍처·성능 그래프 (단일 원본)
+│   └── ...                                                   # ETL, EDA, Kappa, LGBM 분석 보고서 및 SCHEMAS
+├── src/                                                      # Zero-Storage ETL, 18D/42D 피처, 베이스라인
+├── modeling_info/modeling_share/                             # 250편 데이터·임베딩·계약(contracts)·v2.3-Asym 학습/평가 코드
 ├── models/                                                   # Phase 0 LightGBM 베이스라인 모델
 └── tests/                                                    # 파이프라인·모델 무결성 단위 테스트 (9건)
 ```

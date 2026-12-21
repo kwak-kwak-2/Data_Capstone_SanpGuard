@@ -45,13 +45,13 @@ YouTube 플레이어가 재생 위치보다 미리 수신해 두는 선행 버�
 
 ### 크롬 확장 프로그램과 로컬 서버 연동 (M4)
 
-![크롬 확장과 M4 로컬 서버의 선행 버퍼 분석 및 재생 제어 흐름](docs/images/architecture.png)
+![크롬 확장과 M4 로컬 서버의 선행 버퍼 분석 및 재생 제어 흐름](../docs/images/architecture.png)
 
 <br/>
 
 ### 팀의 후속 연구 모델 (v2.3-Asym)
 
-![비대칭 앙상블 모델의 피처 분담, 점수 결합 및 후처리](docs/images/model_pipeline.png)
+![비대칭 앙상블 모델의 피처 분담, 점수 결합 및 후처리](../docs/images/model_pipeline.png)
 
 <br/>
 
@@ -119,7 +119,7 @@ py -3.13 -m venv .venv
 
 아래 그래프는 [검증 묶음별로 판정 설정을 선택한 평가](https://github.com/kwak-kwak-2/Data_Capstone_SanpGuard/blob/main/modeling_info/modeling_share/docs/v23_audio_unification_report.md) 결과입니다. 이 조건의 전체 Event F1은 **0.4859**이며, 묶음별 Event F1은 0.4138~0.5747입니다.
 
-![검증 묶음별 Event F1, 정밀도 및 재현율](docs/images/fold_f1.png)
+![검증 묶음별 Event F1, 정밀도 및 재현율](../docs/images/fold_f1.png)
 
 ### 라벨링 신뢰도 및 장르 일반화 확장
 - 더욱 높은 카파 지수의 라벨링 신뢰도를 확보하기 위해 다수 평가자 기준 정교화 및 AI 단독 표시 구간 재검수를 진행할 예정입니다.

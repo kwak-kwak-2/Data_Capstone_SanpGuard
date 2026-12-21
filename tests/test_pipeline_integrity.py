@@ -64,7 +64,7 @@ def _make_synthetic_dataset(n_frames: int = 30) -> pd.DataFrame:
 
 class PipelineIntegrityTests(unittest.TestCase):
     def test_whitelist_schema_parity(self) -> None:
-        wl_path = ROOT / "contracts" / "feature_whitelist.json"
+        wl_path = ROOT / "modeling_info" / "modeling_share" / "contracts" / "feature_whitelist.json"
         wl = json.loads(wl_path.read_text(encoding="utf-8"))
         expected_42 = common.ORIG_18D + common.LEVEL1_15D + common.NEW_9D
         wl_union = wl["audio_cols"] + wl["video_cols"] + wl["cross_meta_cols"]

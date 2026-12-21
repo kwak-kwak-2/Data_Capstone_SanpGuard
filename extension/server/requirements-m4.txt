@@ -1,0 +1,13 @@
+# 민재 M4_Ensemble 엔진 (snapguard_m4). 설치: server/setup_m4.sh
+numpy==2.5.5
+pandas==3.1.1
+scipy==1.18.1
+scikit-learn==1.9.1   # 번들 피클이 1.9.1 로 저장됨
+lightgbm==4.7.0
+torch==2.15.0
+onnxruntime==1.32.0
+opencv-python-headless==4.14.0.94   # 5.x 는 Haar 얼굴 검출이 빠짐
+silero-vad==6.3
+pyarrow==26.0.1       # src/surprise.py 가 import
+pillow==13.0.0        # src/extract_precursor_features.py 계열
+yt-dlp==2026.11.23    # 대조 스크립트(parity.py)에서만 사용

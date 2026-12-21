@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>SnapGuard</title>
+<style>
+  :root { color-scheme: light dark; --fg:#1f2328; --muted:#656d76; --bg:#ffffff; --line:#d0d7de; --accent:#8250df; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e6edf3; --muted:#8d96a0; --bg:#161b22; --line:#30363d; --accent:#a371f7; } }
+  body { margin:0; width:300px; padding:14px; font:13px/1.45 system-ui, -apple-system, sans-serif; color:var(--fg); background:var(--bg); }
+  h1 { font-size:15px; margin:0 0 10px; display:flex; justify-content:space-between; align-items:center; }
+  label { display:flex; justify-content:space-between; align-items:center; gap:8px; margin:8px 0; }
+  select, input[type=range] { flex:1; max-width:150px; }
+  .row { display:flex; gap:6px; margin-top:12px; }
+  button { flex:1; padding:6px; border:1px solid var(--line); border-radius:6px; background:transparent; color:var(--fg); cursor:pointer; font:inherit; }
+  button:hover { border-color:var(--accent); }
+  pre { white-space:pre-wrap; margin:10px 0 0; padding:8px; border:1px solid var(--line); border-radius:6px; font:11px/1.45 ui-monospace, Menlo, monospace; color:var(--muted); }
+  small { color:var(--muted); }
+</style>
+</head>
+<body>
+  <h1>SnapGuard <label style="margin:0"><input type="checkbox" id="enabled"> 켜기</label></h1>
+  <label>판정
+    <select id="engine">
+      <option value="builtin">확장 내장 모델</option>
+      <option value="server">로컬 서버 (127.0.0.1:8765)</option>
+    </select>
+  </label>
+  <label>차단 방식
+    <select id="action">
+      <option value="both">소리 끄기 + 화면 가리기</option>
+      <option value="mute">소리만 끄기</option>
+      <option value="blur">화면만 가리기</option>
+    </select>
+  </label>
+  <label><span>민감도 기준 <small id="thresholdValue"></small></span>
+    <input type="range" id="threshold" min="0.05" max="0.95" step="0.05">
+  </label>
+  <label><small>모델 기본 기준 사용</small><input type="checkbox" id="useModelThreshold"></label>
+  <label><small>디버그 오버레이 (점수 그래프)</small><input type="checkbox" id="debug"></label>
+  <div class="row">
+    <button id="exportCsv" title="이 영상에서 계산한 피처를 학습 CSV 형식으로 저장">피처 CSV 저장</button>
+    <button id="clearSchedule">예약 지우기</button>
+  </div>
+  <pre id="status">불러오는 중…</pre>
+  <script src="popup.js"></script>
+</body>
+</html>

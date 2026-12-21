@@ -1,0 +1,34 @@
+{
+  "name": "@kjg-capstone/media-pipeline",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit && tsc -p tsconfig.examples.json",
+    "build": "node scripts/build.mjs",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "check": "npm run typecheck && npm test",
+    "example": "node scripts/serve.mjs",
+    "fixtures": "node scripts/generate-fixtures.mjs",
+    "test:browser": "node scripts/browser-check.mjs",
+    "test:youtube": "node scripts/youtube-check.mjs",
+    "test:mv3": "node scripts/mv3-check.mjs"
+  },
+  "devDependencies": {
+    "@types/dom-webcodecs": "^0.1.17",
+    "esbuild": "^0.25.0",
+    "playwright": "^1.65.0",
+    "typescript": "^5.8.0"
+  }
+}

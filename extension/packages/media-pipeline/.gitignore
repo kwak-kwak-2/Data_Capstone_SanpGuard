@@ -1,0 +1,13 @@
+node_modules/
+dist/
+examples/mv3/generated/
+artifacts/
+captures/
+*.mp4
+*.webm
+*.wav
+*.png
+*.zip
+.DS_Store
+*.log
+.env*

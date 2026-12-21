@@ -25,7 +25,7 @@ YouTube 플레이어가 재생 위치보다 미리 수신해 두는 선행 버�
 -----------
 ## 개발 언어
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=Python&logoColor=white"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/> <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=Python&logoColor=white"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/> <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
 <br/>
 
 ## 개발 도구 / 프레임워크
@@ -53,7 +53,35 @@ YouTube 플레이어가 재생 위치보다 미리 수신해 두는 선행 버�
 ------
 ## 데모 영상
 
-> 시연 데모 영상은 별도 파일로 보관 중이며, GitHub 웹 편집 화면에서 데모 `.mp4` 파일을 본 섹션에 드래그 앤 드롭하여 바로 재생되도록 연결할 수 있습니다.
+김정곽팀의 1분 시연 영상입니다. **00:12**, **00:25**, **00:50** 부근에서 화면과 소리가 사전 차단되고 다시 복원되는 모습을 확인할 수 있습니다.
+
+https://github.com/user-attachments/assets/ab8020cd-b709-42ea-a808-50b9d5d8b314
+
+<details>
+<summary>크롬 확장 프로그램 설치 및 사용 방법 (<code>extension/</code>)</summary>
+
+기본 모드는 **확장 내장 모델**로, 별도 서버 없이 음량과 화면의 급격한 변화를 규칙에 따라 감지합니다.
+
+```sh
+cd extension
+npm ci
+npm run build
+```
+
+1. Chrome 주소창에 `chrome://extensions`를 입력하고 **개발자 모드**를 켭니다.
+2. **압축해제된 확장 프로그램을 로드합니다**를 눌러 빌드로 생성된 `extension/dist/` 폴더를 선택합니다.
+3. YouTube 영상 페이지를 열거나 새로고침합니다. 플레이어 설정에 **안정적인 볼륨**이 있다면 꺼 주세요.
+4. SnapGuard 팝업의 **차단 방식**에서 음소거와 화면 가리기를 선택할 수 있습니다.
+
+</details>
+
+<details>
+<summary>로컬 판정 서버 실행 방법 (M4 / v2.3-Asym)</summary>
+
+- **M4 로컬 서버 (`extension/server/`)**: 별도 모델 번들을 `extension/server/bundle/`에 배치한 뒤 `python -m snapguard_server --engine snapguard_m4:create`로 실행합니다.
+- **v2.3-Asym 독립 추론 패키지 (`deploy/v23_asym_package/`)**: 5-Fold LightGBM(`103D`) + BiGRU(`86D`) + 전처리기·PCA(`16D`)·초기 로짓·14D 스태커가 모두 패키징되어 있으며, `python deploy/v23_asym_package/infer_v23_asym.py --self-test`로 즉시 동작을 검증할 수 있습니다.
+
+</details>
 
 ------
 ## 결과 및 향후 개발 계획
@@ -78,16 +106,25 @@ YouTube 플레이어가 재생 위치보다 미리 수신해 두는 선행 버�
 
 ```text
 Data_Capstone_SanpGuard/
-├── 26-2 캡스톤디자인-최종보고서_곽민재.docx             # 최종 보고서 (학교 양식 1~5장 + 부록 A)
-├── 캡스톤디자인_결과보고서_과제요약보고서 (1).hwp       # 학교 제출용 요약보고서 원본 양식
+├── 26-2 캡스톤디자인-최종보고서_곽민재.docx                  # 최종 보고서 (학교 양식 1~5장 + 부록 A)
+├── 26-2 캡스톤디자인-최종보고서_곽민재_한글버전.hwp          # 최종 보고서 HWP 버전
+├── 캡스톤디자인_결과보고서_과제요약보고서_작성본.docx         # [양식 3·4] 과제 요약보고서 (DOCX)
+├── 캡스톤디자인_결과보고서_과제요약보고서_작성본.hwp          # [양식 3·4] 과제 요약보고서 (HWP)
+├── extension/                                                # 크롬 확장 프로그램 (TypeScript, MSE/WebCodecs, 로컬 서버)
+│   ├── packages/media-pipeline/                              # 선행 버퍼 수집 및 WebCodecs 메모리 디코딩
+│   ├── src/                                                  # 확장 본체 (main, detector, protect, popup)
+│   ├── static/                                               # Chrome Manifest V3 및 팝업 UI
+│   ├── server/                                               # 로컬 판정 서버 및 M4 연동 코드
+│   └── tests/                                                # 확장·피처·차단 로직 테스트
+├── deploy/v23_asym_package/                                  # v2.3-Asym 5-Fold 모델·전처리기·PCA·실시간 추론 패키지
 ├── docs/
-│   ├── 캡스톤디자인_결과보고서_과제요약보고서_작성본.md  # [양식 3·4] 과제 요약보고서 작성본
-│   ├── images/                                      # README 아키텍처·성능 그래프
-│   └── ...                                          # ETL, EDA, Kappa, LGBM 분석 보고서
-├── src/                                             # Zero-Storage ETL, 18D/42D 피처, 베이스라인, 검증
-├── contracts/                                       # 5-Fold 분할 및 42D 피처 화이트리스트 계약
-├── data/                                            # 250편 물리 피처(2 FPS), 메타데이터, 라벨
-├── modeling_info/modeling_share/                    # 최종 v2.3-Asym 모델, 50ms/HPSS, 급침입 피처, 학습/평가 코드
-├── models/                                          # Phase 0 LightGBM 베이스라인 모델
-└── tests/                                           # 파이프라인·모델 무결성 단위 테스트 (9건)
+│   ├── 캡스톤디자인_결과보고서_과제요약보고서_작성본.md      # 과제 요약보고서 마크다운본
+│   ├── images/                                               # README 아키텍처·성능 그래프
+│   └── ...                                                   # ETL, EDA, Kappa, LGBM 분석 보고서
+├── src/                                                      # Zero-Storage ETL, 18D/42D 피처, 베이스라인, 검증
+├── contracts/                                                # 5-Fold 분할 및 42D 피처 화이트리스트 계약
+├── data/                                                     # 250편 물리 피처(2 FPS), 메타데이터, 라벨
+├── modeling_info/modeling_share/                             # 최종 v2.3-Asym 모델, 50ms/HPSS, 급침입 피처, 학습/평가 코드
+├── models/                                                   # Phase 0 LightGBM 베이스라인 모델
+└── tests/                                                    # 파이프라인·모델 무결성 단위 테스트 (9건)
 ```

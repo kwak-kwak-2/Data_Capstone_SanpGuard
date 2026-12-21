@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ko" data-media-id="synthetic-av1-opus">
+<meta charset="utf-8"><title>미디어 파이프라인 실제 디코딩 검증</title>
+<style>body{font:16px system-ui;margin:2rem;max-width:900px}video{width:640px;max-width:100%}pre{white-space:pre-wrap}</style>
+<h1>로컬 MSE 검증</h1>
+<p>합성 AV1/fMP4와 Opus/WebM을 재생합니다. 점프스케어 모델은 없습니다.</p>
+<button id="play">미디어 재생</button><button id="stop">파이프라인 중지</button><button id="start">새로고침 후 다시 시작</button><button id="export">최근 구간 내보내기</button>
+<video controls muted playsinline></video><pre id="status"></pre>
+<script type="module">
+import { createMediaPipeline, exportWindow } from '/dist/index.js';
+let last,outputs=0;const states=[];const video=document.querySelector('video');
+// With the installed MV3 example, its document_start pipeline takes precedence.
+if(!window.mediaPipelineExample){
+ const pipeline=createMediaPipeline({getPlayback:()=>({videoId:'synthetic-av1-opus',time:video.currentTime,seeking:video.seeking,drm:!!video.mediaKeys}),windowSeconds:1,intervalSeconds:1,minLeadSeconds:2,maxWidth:160,maxHeight:90,fps:8,onStatus:s=>{states.push(s);if(states.length>40)states.shift();},onWindow:w=>{last=w;outputs++;window.dispatchEvent(new CustomEvent('kjg-media-window',{detail:w}));}});
+ window.mediaPipelineExample={start:()=>pipeline.start(),stop:()=>pipeline.stop(),status:()=>pipeline.getStatus(),stats:()=>({windows:outputs,statuses:states}),exportLast:()=>last?exportWindow(last,save):Promise.resolve()};pipeline.start();
+}
+async function save(name,blob){const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),10000);}
+window.addEventListener('kjg-media-window',e=>{window.latestWindow=e.detail;});
+document.querySelector('#stop').onclick=()=>window.mediaPipelineExample.stop();
+document.querySelector('#start').onclick=()=>location.reload();
+document.querySelector('#export').onclick=()=>window.mediaPipelineExample.exportLast();
+setInterval(()=>document.querySelector('#status').textContent=JSON.stringify(window.mediaPipelineExample.stats(),null,2),500);
+document.querySelector('#play').onclick=async()=>{
+ if(video.src)return;const ms=new MediaSource();video.src=URL.createObjectURL(ms);
+ await new Promise(r=>ms.addEventListener('sourceopen',r,{once:true}));
+ const vm='video/mp4; codecs="av01.0.00M.08"',am='audio/webm; codecs="opus"';
+ if(!MediaSource.isTypeSupported(vm)||!MediaSource.isTypeSupported(am)){document.querySelector('#status').textContent='이 브라우저에서 합성 AV1/Opus MSE 미지원';return;}
+ const v=ms.addSourceBuffer(vm),a=ms.addSourceBuffer(am);
+ window.mseErrors=[];v.addEventListener('error',()=>window.mseErrors.push('video'));a.addEventListener('error',()=>window.mseErrors.push('audio'));
+ const [vb,ab]=await Promise.all(['/artifacts/fixtures/video.mp4','/artifacts/fixtures/audio.webm'].map(u=>fetch(u).then(r=>r.arrayBuffer())));
+ const append=async(sb,bytes)=>{for(let p=0;p<bytes.byteLength;p+=8192){const done=new Promise((resolve,reject)=>{sb.addEventListener('updateend',resolve,{once:true});sb.addEventListener('error',()=>reject(Error('native-mse-error')),{once:true});});sb.appendBuffer(bytes.slice(p,p+8192));await done;}};
+ await Promise.all([append(v,vb),append(a,ab)]);ms.endOfStream();await video.play();
+};
+</script></html>

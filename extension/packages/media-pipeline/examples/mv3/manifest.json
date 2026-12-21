@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Media Pipeline 검증 도구",
+  "version": "0.1.0",
+  "description": "미재생 구간 반복 디코딩 검증용. 모델·경고·음량 조절 없음.",
+  "permissions": ["storage", "contextMenus"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "캡처 시작·중지 (다시 시작할 때 새로고침)" },
+  "content_scripts": [
+    { "matches": ["https://www.youtube.com/*", "http://localhost/*", "http://127.0.0.1/*"], "js": ["generated/main.js"], "run_at": "document_start", "world": "MAIN" },
+    { "matches": ["https://www.youtube.com/*", "http://localhost/*", "http://127.0.0.1/*"], "js": ["bridge.js"], "run_at": "document_start", "world": "ISOLATED" }
+  ]
+}

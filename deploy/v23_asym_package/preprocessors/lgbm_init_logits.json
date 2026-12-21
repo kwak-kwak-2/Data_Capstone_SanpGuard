@@ -1,0 +1,36 @@
+{
+  "model_version": "v2.3-Asym",
+  "note": "Add init_logit to LightGBM raw margin before sigmoid: p = sigmoid(booster.predict(X) + init_logit)",
+  "folds": {
+    "0": {
+      "ev_prior_prob": 0.020607995425739743,
+      "ev_init_logit": -3.8612528476824313,
+      "on_prior_prob": 0.004121599085147949,
+      "on_init_logit": -5.487383947173884
+    },
+    "1": {
+      "ev_prior_prob": 0.01905247318091355,
+      "ev_init_logit": -3.9413220497378822,
+      "on_prior_prob": 0.0038104946361827096,
+      "on_init_logit": -5.566178499434058
+    },
+    "2": {
+      "ev_prior_prob": 0.018961313994434733,
+      "ev_init_logit": -3.9462110961341783,
+      "on_prior_prob": 0.0037922627988869464,
+      "on_init_logit": -5.570992921828311
+    },
+    "3": {
+      "ev_prior_prob": 0.01902167243452863,
+      "ev_init_logit": -3.9429713835719573,
+      "on_prior_prob": 0.003804334486905726,
+      "on_init_logit": -5.5678026184797265
+    },
+    "4": {
+      "ev_prior_prob": 0.01955578732784981,
+      "ev_init_logit": -3.914734477577941,
+      "on_prior_prob": 0.003911157465569962,
+      "on_init_logit": -5.540003095748414
+    }
+  }
+}

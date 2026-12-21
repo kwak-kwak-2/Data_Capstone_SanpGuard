@@ -20,3 +20,4 @@ tmp_*/
 temp_clips/
 ~$*
 ~WRL*.tmp
+deploy/*.zip

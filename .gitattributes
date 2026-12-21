@@ -1,2 +1,2 @@
-modeling_info/modeling_share/data/trainGPU_v2.csv filter=lfs diff=lfs merge=lfs -text
-modeling_info/modeling_share/data/trainGPU_v2_semantic.csv filter=lfs diff=lfs merge=lfs -text
+data/trainGPU_v2.csv filter=lfs diff=lfs merge=lfs -text
+data/trainGPU_v2_semantic.csv filter=lfs diff=lfs merge=lfs -text

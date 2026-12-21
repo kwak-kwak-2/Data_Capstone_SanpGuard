@@ -12,19 +12,19 @@ import pandas as pd
 import torch
 
 ROOT = Path(__file__).resolve().parent.parent
-SHARE_DIR = ROOT / "modeling_info" / "modeling_share"
-DEPLOY_DIR = ROOT / "deploy" / "v23_asym_package"
-if str(SHARE_DIR) not in sys.path:
-    sys.path.insert(0, str(SHARE_DIR))
+ML_MODELING_DIR = ROOT / "ml" / "modeling"
+V23_DIR = ROOT / "models" / "v23_asym"
+if str(ML_MODELING_DIR) not in sys.path:
+    sys.path.insert(0, str(ML_MODELING_DIR))
 
 
 class V23ModelingInfoTests(unittest.TestCase):
     def test_v23_artifacts_load_and_match_specs(self) -> None:
-        stacker_path = DEPLOY_DIR / "v23_stacker_5fold.json"
-        gbdt_path = DEPLOY_DIR / "gbdt_v23" / "lgbm_ev_fold0.txt"
-        dl_path = DEPLOY_DIR / "m4f_models" / "fold0_best.pt"
-        init_logits_path = DEPLOY_DIR / "preprocessors" / "lgbm_init_logits.json"
-        cleaned_gt_path = SHARE_DIR / "data" / "labels_v2_hitl_cleaned.json"
+        stacker_path = V23_DIR / "v23_stacker_5fold.json"
+        gbdt_path = V23_DIR / "gbdt_v23" / "lgbm_ev_fold0.txt"
+        dl_path = V23_DIR / "m4f_models" / "fold0_best.pt"
+        init_logits_path = V23_DIR / "preprocessors" / "lgbm_init_logits.json"
+        cleaned_gt_path = ROOT / "data" / "labels_v2_hitl_cleaned.json"
 
         self.assertTrue(stacker_path.exists())
         self.assertTrue(gbdt_path.exists())
@@ -38,7 +38,7 @@ class V23ModelingInfoTests(unittest.TestCase):
         booster = lgb.Booster(model_file=str(gbdt_path))
         self.assertEqual(booster.num_feature(), 103)
 
-        from src.models.m4_final import M4FinalNet
+        from models.m4_final import M4FinalNet
 
         ckpt = torch.load(dl_path, map_location="cpu", weights_only=True)
         model = M4FinalNet(**ckpt["config"]).eval()
@@ -46,7 +46,7 @@ class V23ModelingInfoTests(unittest.TestCase):
         self.assertEqual(model.input_dim, 86)
 
     def test_sampling_crop_rules(self) -> None:
-        from src.sampling import HN_CROP_HALF_WINDOW_SEC, ONSET_CROP_HALF_WINDOW_SEC, build_train_crops
+        from sampling import HN_CROP_HALF_WINDOW_SEC, ONSET_CROP_HALF_WINDOW_SEC, build_train_crops
 
         self.assertEqual(ONSET_CROP_HALF_WINDOW_SEC, 60.0)
         self.assertEqual(HN_CROP_HALF_WINDOW_SEC, 30.0)

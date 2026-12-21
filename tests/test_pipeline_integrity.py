@@ -14,7 +14,7 @@ import numpy as np
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parent.parent
-SRC = ROOT / "src"
+SRC = ROOT / "ml" / "etl"
 if str(SRC) not in sys.path:
     sys.path.insert(0, str(SRC))
 
@@ -64,7 +64,7 @@ def _make_synthetic_dataset(n_frames: int = 30) -> pd.DataFrame:
 
 class PipelineIntegrityTests(unittest.TestCase):
     def test_whitelist_schema_parity(self) -> None:
-        wl_path = ROOT / "modeling_info" / "modeling_share" / "contracts" / "feature_whitelist.json"
+        wl_path = ROOT / "contracts" / "feature_whitelist.json"
         wl = json.loads(wl_path.read_text(encoding="utf-8"))
         expected_42 = common.ORIG_18D + common.LEVEL1_15D + common.NEW_9D
         wl_union = wl["audio_cols"] + wl["video_cols"] + wl["cross_meta_cols"]
@@ -138,7 +138,7 @@ class PipelineIntegrityTests(unittest.TestCase):
     def test_lgbm_feature_names_match_saved_models(self) -> None:
         df = _make_synthetic_dataset(20)
         for lookahead, model_name in ((False, "lgbm_causal_0s.txt"), (True, "lgbm_lookahead_05s.txt")):
-            model_path = ROOT / "models" / model_name
+            model_path = ROOT / "models" / "baseline" / model_name
             if not model_path.exists():
                 continue
             _, feat_cols = tlb.build_features(df, lookahead_05s=lookahead)

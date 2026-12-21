@@ -20,4 +20,12 @@ tmp_*/
 temp_clips/
 ~$*
 ~WRL*.tmp
-deploy/*.zip
+models/*.zip
+
+# Chrome extension build & local server runtime
+node_modules/
+dist/
+build/
+tests/.fixtures/
+server/.venv/
+server/bundle/

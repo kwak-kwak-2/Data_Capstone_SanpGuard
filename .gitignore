@@ -29,3 +29,14 @@ build/
 tests/.fixtures/
 server/.venv/
 server/bundle/
+
+# Large datasets, intermediate contracts & model binaries
+data/
+contracts/*.parquet
+models/**/*.pt
+models/**/*.pkl
+models/**/*.parquet
+
+# Binary office reports & archive bundles
+*.hwp
+*.zip

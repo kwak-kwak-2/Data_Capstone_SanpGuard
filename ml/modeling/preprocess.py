@@ -10,7 +10,7 @@ import numpy as np
 import pandas as pd
 from sklearn.preprocessing import RobustScaler
 
-PROJECT_ROOT = Path(__file__).resolve().parent.parent
+PROJECT_ROOT = Path(__file__).resolve().parent.parent.parent
 DEFAULT_DATA_CSV = PROJECT_ROOT / "data" / "trainGPU_v2.csv"
 DEFAULT_WHITELIST_PATH = PROJECT_ROOT / "contracts" / "feature_whitelist.json"
 DEFAULT_FOLD_SPLITS_PATH = PROJECT_ROOT / "contracts" / "fold_splits.json"

@@ -37,7 +37,7 @@ from src.eval_events import (
 )
 from src.postprocess import tune_postprocess_nested_cv
 
-PROJECT_ROOT = Path(__file__).resolve().parent.parent
+PROJECT_ROOT = Path(__file__).resolve().parent.parent.parent
 OUTPUT_DIR = PROJECT_ROOT / "outputs" / "m1_lgbm"
 OOF_PATH = PROJECT_ROOT / "contracts" / "oof_predictions_m1_lgbm.parquet"
 MODEL_NAME = "M1_LGBM"

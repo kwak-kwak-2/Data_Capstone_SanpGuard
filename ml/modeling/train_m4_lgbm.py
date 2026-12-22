@@ -55,7 +55,7 @@ from src.train_m1_surprise import (
     merge_and_scale_surprise,
 )
 
-PROJECT_ROOT = Path(__file__).resolve().parent.parent
+PROJECT_ROOT = Path(__file__).resolve().parent.parent.parent
 SEMANTIC_CSV_PATH = PROJECT_ROOT / "data" / "trainGPU_v2_semantic.csv"
 EMBEDDINGS_DIR = PROJECT_ROOT / "data" / "precursor_features" / "embeddings"
 CONTRACTS_DIR = PROJECT_ROOT / "contracts"

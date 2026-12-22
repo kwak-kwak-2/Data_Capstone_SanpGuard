@@ -9,19 +9,18 @@
   그래서 점수는 17틱(8.5초) 늦게 나온다. 확장은 보통 15초 이상 앞서 틱을 보낸다.
 
 피처 계산은 학습 코드 함수를 그대로 부른다 (최근 WINDOW 틱만 잘라서, 결과는 처음부터 계산한 것과 같다).
-학습 때 맞춘 값 (bundle/derived/, refit_m4final.py 로 민재 학습 데이터에서 다시 뽑음, OOF 예측과 오차 5e-5 이하):
+학습 때 맞춘 값 (m4_runtime/derived/, refit_m4final.py 로 민재 학습 데이터에서 다시 뽑음, OOF 예측과 오차 5e-5 이하):
   m4_final_prep_fold{k}.npz  M4_Final 의 RobustScaler(놀람 3D + 의미 22D), YAMNet/MobileNet StandardScaler + PCA(32)
   onset_513d_metrics.json    Onset 513D 의 fold별 사전 로짓 (민재 checkpoints/m4_ensemble)
 
 환경변수
   SNAPGUARD_M4_FOLDS   쓸 fold 목록 (기본 "0,1,2,3,4", 평균). 대조용으로는 "0".
-  SNAPGUARD_M4_BUNDLE  번들 위치 (기본 server/bundle)
+  SNAPGUARD_M4_BUNDLE  번들 위치 (기본 server/m4_runtime)
 """
 from __future__ import annotations
 
 import json
 import os
-import pickle
 import time
 from typing import Dict, List, Optional
 
@@ -54,10 +53,34 @@ def _sig(x):
     return mj.m1l._sigmoid(np.asarray(x, dtype=np.float64))
 
 
-def _load_pickle(path):
-    # 번들 피클은 sklearn/numpy 객체만 들어 있음을 pickletools 로 확인함 (RobustScaler, StandardScaler, PCA)
-    with open(path, "rb") as f:
-        return pickle.load(f)
+def _embedding_pca(x, mean, scale, pca_mean, components):
+    # sklearn StandardScaler와 PCA의 계산 순서와 입력 정밀도를 유지한다.
+    z = x.copy()
+    z -= mean
+    z /= scale
+    return (z @ components.T - pca_mean @ components.T).astype(np.float32)
+
+
+def _load_preprocessing(sp, k, cols, log_cols):
+    path = sp / f"preprocess_fold{k}.npz"
+    if path.exists() or not os.environ.get("SNAPGUARD_M4_BUNDLE"):
+        with np.load(path, allow_pickle=False) as params:
+            return dict(params)
+
+    # 기존 개발 환경에서 명시적으로 지정한 로컬 번들과의 호환용.
+    import pickle
+    with (sp / f"1_surprise_gru_30d_scaler_fold{k}.pkl").open("rb") as f:
+        gs = pickle.load(f)
+    if list(gs["columns"]) != cols or set(gs["log1p_cols"]) != log_cols:
+        raise RuntimeError(f"fold{k}: GRU 스케일러 열 구성이 다릅니다")
+    data = {"gru_center": gs["scaler"].center_, "gru_scale": gs["scaler"].scale_}
+    with (sp / f"3_yamnet_mobilenet_std_pca32_fold{k}.pkl").open("rb") as f:
+        pca = pickle.load(f)
+    for name in ("yamnet", "mobilenet"):
+        ss, proj = pca[name + "_standard_scaler"], pca[name + "_pca32"]
+        data[name + "_mean"], data[name + "_scale"] = ss.mean_, ss.scale_
+        data[name + "_pca_mean"], data[name + "_pca_comp"] = proj.mean_, proj.components_
+    return data
 
 
 class FoldModels:
@@ -76,11 +99,12 @@ class FoldModels:
         self.gru = mj.CausalSurpriseGRU(in_dim=g["in_dim"], hidden_dim=g["hidden_dim"])
         self.gru.load_state_dict(g["state_dict"])
         self.gru.eval()
-        gs = _load_pickle(sp / f"1_surprise_gru_30d_scaler_fold{k}.pkl")  # {columns, scaler(RobustScaler), log1p_cols, ...}
-        self.gru_cols: List[str] = list(gs["columns"])  # 30D (audio 19 + video 11)
-        if self.gru_cols != self.audio_cols + self.video_cols or set(gs["log1p_cols"]) != self.log1p_cols:
-            raise RuntimeError(f"fold{k}: 놀람 GRU 스케일러의 열 구성이 feature_spec 과 다릅니다")
-        self.gru_scaler = gs["scaler"]
+        self.gru_cols = self.audio_cols + self.video_cols
+        params = _load_preprocessing(sp, k, self.gru_cols, self.log1p_cols)
+        self.gru_center, self.gru_scale = params["gru_center"], params["gru_scale"]
+        suffixes = ("_mean", "_scale", "_pca_mean", "_pca_comp")
+        self.yam_pca = tuple(params["yamnet" + key] for key in suffixes)
+        self.mnv_pca = tuple(params["mobilenet" + key] for key in suffixes)
 
         s2 = json.loads((sp / "2_m4_lgbm_surprise_scalers_5fold.json").read_text())[str(k)]
         self.surp_lgbm_c, self.surp_lgbm_s = np.asarray(s2["center"]), np.asarray(s2["scale"])
@@ -96,10 +120,6 @@ class FoldModels:
         self.m4f = mj.M4FinalNet(**m4["config"])
         self.m4f.load_state_dict(m4["state_dict"])
         self.m4f.eval()
-
-        pca = _load_pickle(sp / f"3_yamnet_mobilenet_std_pca32_fold{k}.pkl")
-        self.yam_ss, self.yam_pca = pca["yamnet_standard_scaler"], pca["yamnet_pca32"]
-        self.mnv_ss, self.mnv_pca = pca["mobilenet_standard_scaler"], pca["mobilenet_pca32"]
 
         lb = mj.lightgbm.Booster
         self.lgb_full = lb(model_file=str(ck / f"lgbm_full_fold{k}.txt"))
@@ -145,7 +165,9 @@ class FoldModels:
         for j, c in enumerate(self.gru_cols):
             if c in self.log1p_cols:
                 G[:, j] = np.log1p(np.maximum(G[:, j], 0.0))
-        G = np.clip(self.gru_scaler.transform(G).astype(np.float32), -5.0, 5.0)
+        G -= self.gru_center
+        G /= self.gru_scale
+        G = np.clip(G, -5.0, 5.0)
         pred = mj_surprise_predict(self.gru, G)
         diff = G - pred
         na = len(self.audio_cols)
@@ -167,11 +189,11 @@ class FoldModels:
 
         A = sem[list(mj.m4l.AUDIO_SEMANTIC_COLS)].to_numpy(dtype=np.float32)
         aud_blk, aud_names = mj.m4l.build_semantic_temporal_block(vids, ts, A, mj.m4l.AUDIO_SEMANTIC_COLS, mj.m4l.AUDIO_TEMPORAL_COLS)
-        Zy = self.yam_pca.transform(self.yam_ss.transform(yam)).astype(np.float32)
+        Zy = _embedding_pca(yam, *self.yam_pca)
         ysh, ysh_names = mj.m4l.build_pca_shift_features(vids, ts, Zy, "yamnet_pca")
         V = sem[list(mj.m4l.VIDEO_SEMANTIC_COLS)].to_numpy(dtype=np.float32)
         vid_blk, vid_names = mj.m4l.build_semantic_temporal_block(vids, ts, V, mj.m4l.VIDEO_SEMANTIC_COLS, mj.m4l.VIDEO_SEMANTIC_COLS)
-        Zm = self.mnv_pca.transform(self.mnv_ss.transform(mnv)).astype(np.float32)
+        Zm = _embedding_pca(mnv, *self.mnv_pca)
         msh, msh_names = mj.m4l.build_pca_shift_features(vids, ts, Zm, "mnv3_pca")
 
         r = slice(idx, idx + 1)
@@ -245,7 +267,7 @@ def _pca(x: np.ndarray, mean, scale, pca_mean, comp) -> np.ndarray:
 
 
 def mj_surprise_predict(model, arr: np.ndarray) -> np.ndarray:
-    from src.surprise import predict_video_causal_20step
+    from m4_runtime.src.surprise import predict_video_causal_20step
 
     return predict_video_causal_20step(model, arr, device=torch.device("cpu"))
 

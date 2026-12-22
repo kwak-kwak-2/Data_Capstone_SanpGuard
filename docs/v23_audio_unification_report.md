@@ -1,7 +1,7 @@
 # SnapGuard v2.3 (Track 3-A) — 네이티브 고속(`hop=320, k=7`) 무클립 `log1p` 50ms/HPSS 오디오 통합 및 DL 포화 해소 최종 보고서
 
 > **작성 기준일**: 2026-12-06  
-> **단일 진실 공급원 (SSOT)**: [v23_results.json](file:///e:/Data_analyze_jump_scare/new_version/outputs/v23_audio/v23_results.json), [distribution_audit.json](file:///e:/Data_analyze_jump_scare/new_version/outputs/v23_audio/distribution_audit.json), [v23_stacker_5fold.json](file:///e:/Data_analyze_jump_scare/new_version/outputs/v23_audio/v23_stacker_5fold.json)  
+> **단일 진실 공급원 (SSOT)**: [v23_results.json](../models/v23_asym/v23_results.json), [distribution_audit.json](../models/v23_asym/distribution_audit.json), [v23_stacker_5fold.json](../models/v23_asym/v23_stacker_5fold.json)  
 > **엄격 준수 원칙**: 단일 에이전트 모드, 배포 패키징 미수행, Zero-Storage 준수(임시 미디어 파일 `0`건), 기존 `v2.2` 산출물 및 구 파케이 비파괴 보존, 완전 무누수(과거 60s 인과 분위수 3종 + `CausalSurpriseGRU` 3D + `OnlinePeakDetector` 유지).
 
 ---
@@ -27,7 +27,7 @@
 
 ## 2. Step 1 감사: `audio_refined_50ms_v23_hop320.parquet` 추출 및 왜도·포화 Before vs. After
 
-- **추출 스펙 ([extract_audio_refined_v23.py](file:///e:/Data_analyze_jump_scare/new_version/src/extract_audio_refined_v23.py))**:
+- **추출 스펙 ([extract_audio_refined_v23.py](../ml/modeling/extract_audio_refined_v23.py))**:
   - 커널: `16 kHz` 모노, `[t-0.5s, t]` 인과 청크(`1.0s` 인과 HPSS 버퍼), `n_fft=256`, **`hop_length=320 (20ms)`**, **`median_filter k=7`**.
   - 셀프테스트: 미래 파형 교란 시 인과성 최대 오차 **`0.000000`**, CPU `threads=1` 1-step 지연시간 **`1.544 ~ 1.586 ms` (`≤ 1.9 ms` PASS)**.
   - 250편 추출 결과: **`246 / 250`편 성공 (`98.4%` ≥ 245편 PASS)**, 정확히 **`284,081`행 × `8`열**, `NaN/Inf = 0`건 (비공개/삭제 4편 `yt_4HYDxpva4EE`, `yt_ZfkTNAOBZDw`, `yt_xtAE5B5RzyA`, `yt_zdjR7A_szGI`는 `0.0` 안전 패딩).
@@ -116,5 +116,5 @@
 
 - **최종 승격 판정**: **`SnapGuard v2.3-Asym`**을 새로운 공식 챔피언으로 확정합니다. 기존 `v2.2-Hybrid`의 유일한 엔지니어링 갭이었던 `hop=160` vs `hop=320` 학습–서빙 불일치를 **0으로 완전히 제거**하면서도, **Cleaned GT Fixed F1 `0.5026` (`+0.0065`), Worst-Fold `0.4138` (`+0.0278`), Fold Std `0.0584` (`-21.5%`), `FA/10min 0.3379`, `zero_vid_fp 20` (`-3`건), Original GT `0.4512`, 네이티브 E2E `19.465 ms`**로 모든 게이트를 단독 통과했습니다.
 - **저장 산출물**:
-  - [extract_audio_refined_v23.py](file:///e:/Data_analyze_jump_scare/new_version/src/extract_audio_refined_v23.py) → [audio_refined_50ms_v23_hop320.parquet](file:///e:/Data_analyze_jump_scare/new_version/data/audio_refined_50ms_v23_hop320.parquet)
-  - [run_v23_audio_unification.py](file:///e:/Data_analyze_jump_scare/new_version/src/run_v23_audio_unification.py) → [v23_stacker_5fold.json](file:///e:/Data_analyze_jump_scare/new_version/outputs/v23_audio/v23_stacker_5fold.json), [oof_v23_best.parquet](file:///e:/Data_analyze_jump_scare/new_version/outputs/v23_audio/oof_v23_best.parquet), [v23_results.json](file:///e:/Data_analyze_jump_scare/new_version/outputs/v23_audio/v23_results.json)
+  - [extract_audio_refined_v23.py](../ml/modeling/extract_audio_refined_v23.py) → [audio_refined_50ms_v23_hop320.parquet](../data/audio_refined_50ms_v23_hop320.parquet)
+  - [run_v23_audio_unification.py](../ml/modeling/run_v23_audio_unification.py) → [v23_stacker_5fold.json](../models/v23_asym/v23_stacker_5fold.json), [oof_v23_best.parquet](../models/v23_asym/oof_v23_best.parquet), [v23_results.json](../models/v23_asym/v23_results.json)

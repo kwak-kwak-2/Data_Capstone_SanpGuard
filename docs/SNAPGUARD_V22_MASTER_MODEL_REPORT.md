@@ -2,7 +2,7 @@
 
 > **문서 버전**: SnapGuard v2.2-Hybrid Master Technical Report (Ground-Truth Introspection Edition)  
 > **작성 기준일**: 2026-12-05  
-> **단일 진실 공급원 (SSOT)**: [master_model_facts.json](file:///e:/Data_analyze_jump_scare/new_version/outputs/v22_hybrid/master_model_facts.json) ([inspect_v22_master_facts.py](file:///e:/Data_analyze_jump_scare/new_version/src/inspect_v22_master_facts.py)를 통해 실제 디스크 체크포인트·부스터·OOF 파케이에서 직접 추출)  
+> **단일 진실 공급원 (SSOT)**: [master_model_facts.json](../models/v22_hybrid/master_model_facts.json) ([inspect_v22_master_facts.py](../ml/modeling/inspect_v22_master_facts.py)를 통해 실제 디스크 체크포인트·부스터·OOF 파케이에서 직접 추출)  
 > **검증 프로토콜**: 5-Fold `StratifiedGroupKFold` (`video_id` 단위 완전 격리), 100% 전체 길이 영상 스트리밍 평가(`284,081` 프레임, `39.46`시간), Zero-Storage 준수(임시 미디어 파일 `0`개).
 
 ---
@@ -50,13 +50,13 @@
 - **대상 영상 코퍼스**: 서구권 크리처·초자연 단편 호러 영화 **`250`편** (`ALTER`, `Crypt TV`, `Featured Creature`, `Screamfest`, `Bloody Cuts` 등 다채널 단편).
 - **시간 해상도 및 규모**: `2.0 FPS` (`0.5초` 등간격 타임스탬프 그리드), 총 **`284,081` 프레임**, 누적 평가 재생 시간 **`142,040.5초` (`39.4557`시간)**.
 - **디스크 원천 데이터 자산 (100% Zero-Storage)**:
-  1. [trainGPU_v2.csv](file:///e:/Data_analyze_jump_scare/new_version/data/trainGPU_v2.csv): `284,081행 × 48열` (오디오·비디오·크로스모달 기본 물리 신호 43D + 메타·타깃 열).
-  2. [trainGPU_v2_semantic.csv](file:///e:/Data_analyze_jump_scare/new_version/data/trainGPU_v2_semantic.csv): `284,081행 × 70열` (온라인 경량 백본 `Silero VAD`, `YAMNet`, `MobileNetV3-Small`, Haar 얼굴, 광류 방사 발산, 샷 컷 등 22D 시맨틱 신호 포함).
+  1. [trainGPU_v2.csv](../data/trainGPU_v2.csv): `284,081행 × 48열` (오디오·비디오·크로스모달 기본 물리 신호 43D + 메타·타깃 열).
+  2. [trainGPU_v2_semantic.csv](../data/trainGPU_v2_semantic.csv): `284,081행 × 70열` (온라인 경량 백본 `Silero VAD`, `YAMNet`, `MobileNetV3-Small`, Haar 얼굴, 광류 방사 발산, 샷 컷 등 22D 시맨틱 신호 포함).
   3. `data/embeddings/{yamnet_emb,mnv3_emb}.npz`: 프레임 정렬된 원시 임베딩 저장소(Fold 내부 무누수 `PCA(16)` 적합용).
-  4. [audio_refined_50ms.parquet](file:///e:/Data_analyze_jump_scare/new_version/data/audio_refined_50ms.parquet): Stage 3에서 오디오 스트림만 일시 추출 후 즉시 파기하여 생성한 **`284,081행 × 8열`** (`video_id`, `timestamp_sec` + `6D` 50ms 서브프레임·STFT-HPSS 피처). 전체 `250`편 중 **`248`편(`99.2%`) 추출 성공**, 현재 원본 비공개·삭제된 `2`편(`yt_G0h3fvgtGWc`, `yt_kSVWcmd8pdI`)만 `0.0` 안전 패딩 처리되었으며 디스크 내 임시 미디어 파일(`.mp4`, `.wav`, `.part`) 잔존 수는 **`0`개**입니다.
+  4. [audio_refined_50ms.parquet](../data/audio_refined_50ms.parquet): Stage 3에서 오디오 스트림만 일시 추출 후 즉시 파기하여 생성한 **`284,081행 × 8열`** (`video_id`, `timestamp_sec` + `6D` 50ms 서브프레임·STFT-HPSS 피처). 전체 `250`편 중 **`248`편(`99.2%`) 추출 성공**, 현재 원본 비공개·삭제된 `2`편(`yt_G0h3fvgtGWc`, `yt_kSVWcmd8pdI`)만 `0.0` 안전 패딩 처리되었으며 디스크 내 임시 미디어 파일(`.mp4`, `.wav`, `.part`) 잔존 수는 **`0`개**입니다.
 
 ### 2.2 Ground-Truth 라벨 진화: `labels_ai_250.json` → HITL Top-100 → `labels_v2_hitl_cleaned.json`
-초기 AI 합의 라벨([labels_ai_250.json](file:///e:/Data_analyze_jump_scare/new_version/data/labels_ai_250.json))과 모델 예측 간 상위 충돌 구간 **100건**([hitl_review_top100_labeled.csv](file:///e:/Data_analyze_jump_scare/new_version/reports/hitl_review_top100_labeled.csv))을 Zero-Storage 웹 리뷰어([hitl_reviewer_app.py](file:///e:/Data_analyze_jump_scare/new_version/src/hitl_reviewer_app.py))로 전수 육안 검수하여 정제 라벨([labels_v2_hitl_cleaned.json](file:///e:/Data_analyze_jump_scare/new_version/data/labels_v2_hitl_cleaned.json))을 구축했습니다.
+초기 AI 합의 라벨([labels_ai_250.json](../data/labels_ai_250.json))과 모델 예측 간 상위 충돌 구간 **100건**([hitl_review_top100_labeled.csv](../data/hitl_review_top100_labeled.csv))을 Zero-Storage 웹 리뷰어([hitl_reviewer_app.py](../ml/modeling/hitl_reviewer_app.py))로 전수 육안 검수하여 정제 라벨([labels_v2_hitl_cleaned.json](../data/labels_v2_hitl_cleaned.json))을 구축했습니다.
 
 | 검수 카테고리 (`hitl_review_top100.csv`) | 검수 건수 | `false_label` (AI 오기재 삭제) | `true_scare` (실제 점프스케어 확정) | `hard_neg` (유사 충격 비점프스케어) | `uncertain` (경계 모호) | 핵심 발견 |
 |---|---:|---:|---:|---:|---:|---|
@@ -69,7 +69,7 @@
 - **정제 전 (`Original GT`, `labels_ai_250.json`)**: 총 **`229`건** (`high=193`, `medium=36`), 점프스케어 보유 영상 `140`편 / 무점프스케어(`Zero-JS`) 영상 `110`편, 이벤트 양성 프레임 `1,145`개(`0.403%`, 온셋 주변 `[-1.0s, +1.0s]` 5프레임), 온셋 프레임 `229`개(`0.081%`).
 - **정제 후 (`Cleaned GT`, `labels_v2_hitl_cleaned.json`)**: 총 **`206`건** (`high=164`, `medium=35`, `human_recovered=7`), 점프스케어 보유 영상 **`127`편** / 무점프스케어(`Zero-JS`) 영상 **`123`편**, 이벤트 양성 프레임 **`1,030`개(`0.363%`)**, 온셋 프레임 **`206`개(`0.073%`)**, 학습 전용 하드네거티브 구간 `27`개, 모호(`uncertain`) 기록 `6`개.
 
-### 2.3 5-Fold 무누수 교차검증 분할 명세 ([fold_splits.json](file:///e:/Data_analyze_jump_scare/new_version/contracts/fold_splits.json))
+### 2.3 5-Fold 무누수 교차검증 분할 명세 ([fold_splits.json](../contracts/fold_splits.json))
 모든 분할은 `video_id`를 그룹으로 묶어 동일 영화의 프레임이 학습과 검증에 절대 동시에 등장하지 않도록 격리(`50`편 × `5` Folds = `250`편)했습니다.
 
 | Fold | 영상 수 | JS 영상 수 (Orig / Clean) | Zero-JS 영상 수 (Orig / Clean) | 프레임 수 (`2 FPS`) | 재생 시간 (`hr`) | GT 이벤트 수 (Orig / Clean) | 양성 이벤트 프레임 수 (Orig / Clean) | 양성 프레임 비율 (Orig / Clean) |
@@ -119,7 +119,7 @@
 | **11. `Hybrid_Core` 메타 피처** | 보정 로짓 4D + 과거 60s/10s 롤링 확률 대조 4D + 교차곱 2D + Track 1/컨텍스트 4D | 14D | - | - | - | **14D** | `fold != k` `StandardScaler` 적합 후 단일 L2 로지스틱 회귀 투입 |
 | **총 투입 차원 합계** | — | — | **30D 입력 → 3D 출력** | **104D** | **86D** *(43+33+10)* | **14D** | — |
 
-### 3.2 Stage 3 신규 `50ms` 서브프레임 + `STFT-HPSS` 6D 오디오 피처의 수학적 정의 ([extract_audio_refined_50ms.py](file:///e:/Data_analyze_jump_scare/new_version/src/extract_audio_refined_50ms.py))
+### 3.2 Stage 3 신규 `50ms` 서브프레임 + `STFT-HPSS` 6D 오디오 피처의 수학적 정의 ([extract_audio_refined_50ms.py](../ml/modeling/extract_audio_refined_50ms.py))
 기존 `0.5초`(`500ms`) 평균 RMS 창에서 희석되던 수십 밀리초 단위의 날카로운 타격음(Stinger)과 비명(Harmonic Scream)을 분리하기 위해, 엄격히 과거 인과 청크 `[t - 0.5s, t]`(화성/타악 배경 대조용 버퍼 `[t - 1.0s, t]`, `16 kHz` 모노)에서 계산하는 6차원 물리 피처입니다:
 1. `sub50_crest_factor`: 현재 `0.5s` 구간을 10개의 `50ms` 서브프레임(`800 samples`)으로 분할했을 때 최대 서브프레임 RMS 대비 전체 `0.5s` 평균 RMS 비율(`max(rms_50ms) / (rms_500ms + ε)`). 순간 타격의 첨예도를 측정합니다.
 2. `sub50_attack_slope_max`: 연속된 `50ms` 서브프레임 간 양(+)의 로그 에너지 상승 기울기 최댓값(`max_i [log(E_{i} + ε) - log(E_{i-1} + ε)]`). 완만한 볼륨 페이드인과 즉각적인 쾅(Bang) 어택을 구분합니다.
@@ -184,14 +184,14 @@
 
 ### 4.2 핵심 서브모델별 정밀 아키텍처 및 실측 파라미터 명세
 
-#### (1) 순수 인과 문맥 예측기: `CausalSurpriseGRU` ([surprise.py](file:///e:/Data_analyze_jump_scare/new_version/src/surprise.py))
+#### (1) 순수 인과 문맥 예측기: `CausalSurpriseGRU` ([surprise.py](../ml/modeling/surprise.py))
 - **역할**: 직전 `10.0초`(`20 steps`: `[t - 10.0s, ..., t - 0.5s]`)의 30차원 물리 오디오(19D)·비디오(11D) 궤적으로부터 현재 시점 `t`의 30차원 물리 상태를 자기지도 회귀 예측(`SmoothL1Loss`)하고, 실제 관측값과의 절대 예측 오차(`|x_t - x̂_t|`)를 계산합니다.
 - **레이어 형상 및 파라미터 수 (`20,382`개)**:
   - `gru`: 단방향(`bidirectional=False`) 1-Layer GRU, `input_size=30, hidden_size=64` (`weight_ih_l0: [192, 30]`, `weight_hh_l0: [192, 64]`, 편향 포함 `18,432`개).
   - `head`: `Linear(64 → 30)` (`weight: [30, 64]`, `bias: [30]`, `1,950`개).
   - 출력: 오디오 19개 채널 평균 오차(`surprise_aud`), 비디오 11개 채널 평균 오차(`surprise_vis`), 전체 30개 채널 평균 오차(`surprise_joint`).
 
-#### (2) 물리·HPSS 트리 분기: `v2.2-B` Dual-Head LightGBM ([run_v22_dirB_audio.py](file:///e:/Data_analyze_jump_scare/new_version/src/run_v22_dirB_audio.py))
+#### (2) 물리·HPSS 트리 분기: `v2.2-B` Dual-Head LightGBM ([run_v22_dirB_audio.py](../ml/modeling/run_v22_dirB_audio.py))
 - **입력 및 하이퍼파라미터**: `104D` 실수 행렬, `boosting_type="gbdt"`, `learning_rate=0.04`, `num_leaves=31`, `max_depth=6`, `min_child_samples=40`, `subsample=0.8`, `colsample_bytree=0.8`, `reg_alpha=0.1`, `reg_lambda=2.0`.
 - **커스텀 목적함수 및 초기화**: 극심한 클래스 불균형(온셋 양성률 `0.073%`)에서 트리가 0회 분기로 멈추는 현상을 방지하기 위해 반드시 `init_score = log(p_prior / (1 - p_prior))`를 주입하고, **Focal Loss(`α = 0.25, γ = 2.0, pos_weight = 3.0 / 6.0`) + HITL Mild Hard-Negative 가중치(`w_hn = 1.5`)** 커스텀 1·2차 미분 목적함수로 학습합니다.
 - **실제 디스크 부스터 트리 구조 통계 (`outputs/v22_final/gbdt_v22b/lgbm_{ev,on}_fold0..4.txt`)**:
@@ -201,7 +201,7 @@
 | **Event 헤드 트리 수 / 평균 리프 / 최대 깊이** | 150 / 30.87 / 6 | 150 / 29.94 / 6 | 158 / 28.39 / 6 | 603 / 30.68 / 6 | 293 / 30.60 / 6 | **270.8그루** / 30.10 / 6.0 |
 | **Onset 헤드 트리 수 / 평균 리프 / 최대 깊이** | 237 / 28.19 / 6 | 150 / 26.41 / 6 | 150 / 26.75 / 6 | 150 / 25.75 / 6 | 150 / 26.08 / 6 | **167.4그루** / 26.64 / 6.0 |
 
-#### (3) 시공간 크로스 게이팅 신경망 분기: `A2` `M4_Final` (`M4FinalNet`, [m4_final.py](file:///e:/Data_analyze_jump_scare/new_version/src/models/m4_final.py))
+#### (3) 시공간 크로스 게이팅 신경망 분기: `A2` `M4_Final` (`M4FinalNet`, [m4_final.py](../ml/modeling/models/m4_final.py))
 - **유계 윈도우 구조 (`ContiguousWindowIndex`)**: 추론 시 전체 영상을 양방향으로 훑지 않으며, 매 스텝 독립적인 **`(1, 49, 86)`** 슬라이딩 윈도우(`past_steps = 40 [20.0s]` + 현재 `1` + `future_steps = 8 [4.0s]`)만 입력받습니다.
 - **단계별 텐서 연산 흐름**:
   1. **모달리티별 투영 (`dropout = 0.35`)**:
@@ -226,7 +226,7 @@
 #### (4) Fold-내부 Platt 보정기 · 14D 단일 L2 스태커 · 인과 `OnlinePeakDetector`
 - **Platt Calibration**: 각 베이스 스트림 확률 $p$를 로짓 $\ell = \log\frac{p}{1-p}$로 변환한 뒤 학습 Fold OOF에서 적합된 $(a_k, b_k)$로 $p_{\text{cal}} = \sigma(a_k \ell + b_k)$를 산출하고, 다시 보정 로짓 $\text{logit}(p_{\text{cal}})$을 메타 피처로 투입합니다.
 - **14D 단일 L2 로지스틱 스태커**: `StandardScaler` 정규화 후 단일 `LogisticRegression(penalty="l2")`으로 결합합니다. 내부 그룹 CV로 선택된 Fold별 정규화 계수는 `C = {Fold 0: 0.2, Fold 1: 0.05, Fold 2: 0.2, Fold 3: 0.01, Fold 4: 0.5}`이며 5-Fold 평균 절편은 **`-8.11662 ± 0.07301`**입니다.
-- **인과 `OnlinePeakDetector` ([postprocess.py](file:///e:/Data_analyze_jump_scare/new_version/src/postprocess.py#L105-L145))**:
+- **인과 `OnlinePeakDetector` ([postprocess.py](../ml/modeling/postprocess.py#L105-L145))**:
   - EMA 평활화($s_t = 0.5 p_t + 0.5 s_{t-1}$) 시계열에서 현재 시점 `t`가 들어왔을 때 오직 직전 스텝 `t-1`이 국소 극대($s_{t-1} \ge s_{t-2}$ 및 $s_{t-1} > s_t$, `height ≥ 0.300`, 좌우 기저 대비 인과 돌출도 `prominence ≥ 0.08`, 직전 발화 이후 `distance ≥ 14 steps [7.0s]`)인지를 판별합니다. 미래 프레임을 단 1스텝도 엿보지 않으면서(`0.5s` 확인 지연만 존재) 오프라인 `scipy.signal.find_peaks`와 **소수점 넷째 자리까지 `0.0000` 차이로 완벽히 일치**합니다.
 
 ### 4.3 단일 스레드(`CPU threads=1`) 1-Step 지연시간 정밀 분해표
@@ -341,7 +341,7 @@ Focal Loss와 양성 가중치(`pos_weight = 3.0~6.0`)로 인해 원시 예측 �
   - **Event 헤드 vs Onset 헤드의 역할 분담**: Event 헤드는 `surprise_aud_past6_max`(`17.17%`), `time_since_last_shock_peak`(`8.70%`), `hpss_harm_hf_surge`(`4.16%`)처럼 **문맥적 기습성과 화성 비명 에너지**에 집중하는 반면, Onset 헤드는 `contrast_rms`(`4.83%`), `surprise_joint`(`2.37%`), **`sub50_micro_silence_drop`(`1.53%`, 79.6회 분기)**, `darkness`(`1.56%`)를 사용해 **"어두운 화면에서 50ms 숨죽임 직후 터지는 정확한 타격 시각($t_{\text{scare}}$)"**을 핀포인트로 조준합니다.
   - **사문화(Zero-Gain) 피처 실측**: 104개 피처 중 이진 샷 컷 플래그인 `is_shot_cut`은 Event와 Onset 양쪽 모두에서 **`Gain = 0.00` (104위, 분기 0회)**으로 완전히 무시되었고, 정면 얼굴 면적 `max_face_area_ratio` 역시 `0.037%`(102위)에 그쳤습니다. 트리는 단순 컷 여부 대신 연속 시맨틱 변화량인 `mnv3_drift_5s`(28위/21위)와 `vis_novelty_burst_ratio`(35위/34위)를 압도적으로 선호했습니다.
 
-### 6.2 `Hybrid_Core` 14D L2 스태커 전수 표준화 계수 분석표 ([v22_hybrid_stacker_5fold.json](file:///e:/Data_analyze_jump_scare/new_version/outputs/v22_hybrid/v22_hybrid_stacker_5fold.json))
+### 6.2 `Hybrid_Core` 14D L2 스태커 전수 표준화 계수 분석표 ([v22_hybrid_stacker_5fold.json](../models/v22_hybrid/v22_hybrid_stacker_5fold.json))
 
 | 절대값 순위 | 메타 피처명 (`14D`) | 5-Fold 평균 계수 (`Mean ± Std`) | 최소 ~ 최대 범위 (`Min .. Max`) | 부호 일관성 및 도메인·통계적 해석 |
 |:---:|---|:---:|:---:|---|
@@ -454,7 +454,7 @@ Focal Loss와 양성 가중치(`pos_weight = 3.0~6.0`)로 인해 원시 예측 �
 1. **무점프스케어 영상 오경보 목표 미달 (`zero_vid_fp = 23`건 vs 도전 목표 `≤ 18`건)**:
    - 기존 `32`건에서 `23`건(`105/123`편 무오탐)까지 줄였으나 여전히 목표 대비 5건이 초과됩니다. 특히 괴수 격투·슬래셔 액션 단편에서 `hpss_harm_hf_surge = 100.0` 상한 포화가 발생할 때 "기습 놀래킴(Startle)"과 "지속적 격투(Combat)"를 완벽히 분리하지 못합니다.
 2. **`STFT-HPSS` 학습 추출(`hop=160, k=9`)과 고속 벤치마크 커널(`hop=320, k=7`) 간 정합성 검증 필수**:
-   - 디스크의 [audio_refined_50ms.parquet](file:///e:/Data_analyze_jump_scare/new_version/data/audio_refined_50ms.parquet)(OOF F1 `0.4961` 산출 기준)는 `hop_length=160 (10ms), median_filter=(9,9)` 설정(`3.389 ms/step`, 총 E2E `21.408 ms`)으로 추출된 반면, `E2E ≤ 20.0 ms` 게이트 통과(`19.376 ms`)는 `hop_length=320 (20ms), median_filter=(7,7)` 고속화 커널(`1.357 ms/step`)로 측정되었습니다. 따라서 **실제 서빙 패키징 전 반드시 `hop=320, k=7`로 재추출한 피처에서도 동일한 OOF F1(`~0.496`)이 유지되는지 검증하거나 해당 설정으로 GBDT 부스터를 재적합해 Train-Serve 괴리 `0`을 확정**해야 합니다.
+   - 디스크의 [audio_refined_50ms.parquet](../data/audio_refined_50ms.parquet)(OOF F1 `0.4961` 산출 기준)는 `hop_length=160 (10ms), median_filter=(9,9)` 설정(`3.389 ms/step`, 총 E2E `21.408 ms`)으로 추출된 반면, `E2E ≤ 20.0 ms` 게이트 통과(`19.376 ms`)는 `hop_length=320 (20ms), median_filter=(7,7)` 고속화 커널(`1.357 ms/step`)로 측정되었습니다. 따라서 **실제 서빙 패키징 전 반드시 `hop=320, k=7`로 재추출한 피처에서도 동일한 OOF F1(`~0.496`)이 유지되는지 검증하거나 해당 설정으로 GBDT 부스터를 재적합해 Train-Serve 괴리 `0`을 확정**해야 합니다.
 3. **`B = 2.0s` 결과는 `B = 4.0s` 학습 체크포인트의 Zero-Shot 우측 마스킹 수치**:
    - 표 5.4의 `B = 2.0s`(`0.4877`)는 `future_steps = 4`로 처음부터 재학습한 모델이 아니라 `future_steps = 8`로 학습된 `A2` 체크포인트의 후반 4스텝을 영벡터로 절단해 측정한 보수적 하한치입니다. 향후 `B = 2.0s` 저지연 모드를 정식 제품 옵션으로 제공할 경우 `future_steps = 4` 전용 체크포인트 학습이 권장됩니다.
 4. **비인간 크리처 시맨틱 비전 부재 및 미검수 구간의 AI 라벨 잔여 노이즈**:
@@ -471,9 +471,9 @@ Focal Loss와 양성 가중치(`pos_weight = 3.0~6.0`)로 인해 원시 예측 �
 ---
 
 ## 부록: 주요 검증 산출물 파일 인덱스
-- **마스터 팩트 추출 스크립트**: [inspect_v22_master_facts.py](file:///e:/Data_analyze_jump_scare/new_version/src/inspect_v22_master_facts.py)
-- **검증된 마스터 팩트 JSON**: [master_model_facts.json](file:///e:/Data_analyze_jump_scare/new_version/outputs/v22_hybrid/master_model_facts.json)
-- **최종 하이브리드 파이프라인 스크립트**: [run_v22_hybrid_final.py](file:///e:/Data_analyze_jump_scare/new_version/src/run_v22_hybrid_final.py)
-- **최종 5-Fold 스태커·보정·후처리 파라미터**: [v22_hybrid_stacker_5fold.json](file:///e:/Data_analyze_jump_scare/new_version/outputs/v22_hybrid/v22_hybrid_stacker_5fold.json)
-- **최종 284,081행 OOF 예측 파케이**: [oof_v22_hybrid.parquet](file:///e:/Data_analyze_jump_scare/new_version/outputs/v22_hybrid/oof_v22_hybrid.parquet)
-- **정제된 HITL 라벨 세트**: [labels_v2_hitl_cleaned.json](file:///e:/Data_analyze_jump_scare/new_version/data/labels_v2_hitl_cleaned.json)
+- **마스터 팩트 추출 스크립트**: [inspect_v22_master_facts.py](../ml/modeling/inspect_v22_master_facts.py)
+- **검증된 마스터 팩트 JSON**: [master_model_facts.json](../models/v22_hybrid/master_model_facts.json)
+- **최종 하이브리드 파이프라인 스크립트**: [run_v22_hybrid_final.py](../ml/modeling/run_v22_hybrid_final.py)
+- **최종 5-Fold 스태커·보정·후처리 파라미터**: [v22_hybrid_stacker_5fold.json](../models/v22_hybrid/v22_hybrid_stacker_5fold.json)
+- **최종 284,081행 OOF 예측 파케이**: [oof_v22_hybrid.parquet](../models/v22_hybrid/oof_v22_hybrid.parquet)
+- **정제된 HITL 라벨 세트**: [labels_v2_hitl_cleaned.json](../data/labels_v2_hitl_cleaned.json)

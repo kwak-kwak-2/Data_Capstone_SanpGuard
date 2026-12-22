@@ -5,6 +5,7 @@
   "type": "module",
   "description": "YouTube 선행 버퍼를 분석해 점프스케어 직전에 소리를 끄거나 화면을 가리는 크롬 확장",
   "scripts": {
+    "demo": "node scripts/demo.mjs",
     "build": "node scripts/build.mjs",
     "typecheck": "tsc --noEmit",
     "test": "npm run build && node --test tests/*.test.mjs",

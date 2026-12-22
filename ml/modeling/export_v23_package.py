@@ -17,8 +17,8 @@ import torch
 from sklearn.decomposition import PCA
 from sklearn.preprocessing import RobustScaler, StandardScaler
 
-MODELING_ROOT = Path(__file__).resolve().parent.parent
-REPO_ROOT = MODELING_ROOT.parent.parent
+REPO_ROOT = Path(__file__).resolve().parent.parent.parent
+MODELING_ROOT = REPO_ROOT
 sys.path.insert(0, str(MODELING_ROOT))
 
 from src.dataset_lookahead import get_fold  # noqa: E402
@@ -66,7 +66,7 @@ from src.train_m4_lgbm import (  # noqa: E402
     merge_semantic_cols,
 )
 
-PKG_DIR = REPO_ROOT / "deploy" / "v23_asym_package"
+PKG_DIR = REPO_ROOT / "models" / "v23_asym"
 V23_OUT = MODELING_ROOT / "outputs" / "v23_audio"
 V22_A2_OUT = MODELING_ROOT / "outputs" / "v22_step0" / "A2"
 

@@ -75,9 +75,9 @@ npm run build
 </details>
 
 <details>
-<summary>로컬 판정 서버 실행 방법 (M4 / v2.3-Asym)</summary>
+<summary>원클릭 데모 실행 및 로컬 판정 서버 (M4 / v2.3-Asym)</summary>
 
-- **M4 로컬 서버 (`server/`)**: 별도 모델 번들을 `server/bundle/`에 배치한 뒤 `cd server && python -m snapguard_server --engine snapguard_m4:create`로 실행합니다.
+- **원클릭 M4 데모 (`npm run demo`)**: 별도 번들 다운로드 없이 5-Fold M4 가중치(`server/m4_runtime/`)가 저장소에 포함되어 있어, 루트에서 `npm run demo` 한 번으로 확장 프로그램 빌드(`dist/`)와 M4 로컬 서버를 동시에 실행할 수 있습니다.
 - **v2.3-Asym 독립 추론 패키지 (`models/v23_asym/`)**: 5-Fold LightGBM(`103D`) + BiGRU(`86D`) + 전처리기·PCA(`16D`)·초기 로짓·14D 스태커가 패키징되어 있으며, `python models/v23_asym/infer_v23_asym.py --self-test`로 즉시 동작을 검증할 수 있습니다.
 
 </details>
@@ -113,8 +113,8 @@ Data_Capstone_SanpGuard/
 ├── src/                                                      # 크롬 확장 프로그램 본체 (TypeScript: main, detector, protect, popup, features, stream)
 ├── packages/media-pipeline/                                  # 선행 버퍼 수집 및 WebCodecs 메모리 디코딩
 ├── static/                                                   # Chrome Manifest V3 및 팝업 UI
-├── server/                                                   # 로컬 판정 서버 및 M4 연동 코드
-├── scripts/                                                  # 확장 빌드 및 E2E 검증 스크립트
+├── server/                                                   # 로컬 판정 서버 및 M4 5-Fold 런타임 (m4_runtime/)
+├── scripts/                                                  # 확장 빌드, 원클릭 데모(demo.mjs), E2E 검증 스크립트
 ├── tools/                                                    # 확장 모델 내보내기 및 피처 정합성 유틸
 ├── ml/
 │   ├── etl/                                                  # Zero-Storage ETL, 18D/42D 피처, 라벨링, 베이스라인

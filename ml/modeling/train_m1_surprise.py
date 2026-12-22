@@ -51,7 +51,7 @@ from src.train_m1_lgbm import (
     split_internal_train_val,
 )
 
-PROJECT_ROOT = Path(__file__).resolve().parent.parent
+PROJECT_ROOT = Path(__file__).resolve().parent.parent.parent
 CONTRACTS_DIR = PROJECT_ROOT / "contracts"
 OUTPUT_DIR = PROJECT_ROOT / "outputs" / "m1_surprise"
 OOF_PATH = CONTRACTS_DIR / "oof_predictions_m1_surprise.parquet"

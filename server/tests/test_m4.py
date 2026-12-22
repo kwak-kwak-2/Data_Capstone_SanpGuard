@@ -1,18 +1,13 @@
-"""M4 엔진 동작 확인 (번들이 있을 때만). 가짜 소리·프레임 → 점수가 17틱 늦게, 0~1 사이로 나오는지.
+"""M4 엔진 동작 확인. 가짜 소리·프레임 → 점수가 17틱 늦게, 0~1 사이로 나오는지.
 확장은 영상 중간부터 세션을 시작하므로 t=2.5 부터 보낸다 (0초 시작만 가정한 버그가 있었음).
 
   cd server && SNAPGUARD_M4_FOLDS=0 .venv/bin/python -m unittest tests.test_m4 -v
 """
 import os
 import unittest
-from pathlib import Path
 
 import numpy as np
 
-BUNDLE = Path(os.environ.get("SNAPGUARD_M4_BUNDLE", Path(__file__).resolve().parent.parent / "bundle"))
-
-
-@unittest.skipUnless((BUNDLE / "src" / "train_m4_ensemble.py").exists(), "M4 번들 없음")
 class M4EngineTest(unittest.TestCase):
     def test_scores_after_lookahead(self):
         import snapguard_m4  # noqa: F401  lightgbm 먼저

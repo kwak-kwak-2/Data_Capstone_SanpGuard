@@ -12,33 +12,28 @@
 [크롬 확장]  점수 ≥ 기준(또는 alert=True)인 틱마다 차단 구간 예약 → 재생이 오면 차단
 ```
 
-## 실행
+## M4 앙상블 실행
+
+프로젝트 최상위 폴더에서 `npm run demo`를 실행하면 확장 빌드와 서버 설치·실행을 한 번에 진행한다. Chrome 연결 방법은 [M4 빠른 실행](../README.md#m4-빠른-실행)을 참고한다.
+
+macOS와 Linux에서 서버만 실행하려면 다음 명령을 사용한다.
 
 ```sh
 cd server
-pip install -r requirements.txt          # numpy (모델 쪽 의존성은 모델이 추가)
-python -m snapguard_server               # 연결 확인용 가짜 모델(dummy)
-python -m snapguard_server --engine m4_engine:create   # 실제 모델: 모듈:함수 (함수가 Engine을 돌려줌)
+sh setup_m4.sh
+.venv/bin/python -m snapguard_server --engine snapguard_m4:create
 ```
 
-확장 팝업에서 **판정 → 로컬 서버**를 고르면 탭이 새로고침되고 서버로 판정한다.
-상태 줄에 `로컬 서버 <engine 이름> · <처리 ms>`가 보이면 연결된 것이다. 서버가 꺼져 있으면 `server-unreachable`.
+- [서버 상태](http://127.0.0.1:8765/v1/health)에 `m4-ensemble-v1 (fold 0,1,2,3,4)`가 표시되면 5개 폴드가 모두 로드된 것이다. 엔진을 생략하면 연결 테스트용 `dummy`가 실행된다.
+- [m4_runtime/](m4_runtime/)에 PyTorch·LightGBM 가중치, YAMNet·MobileNetV3 ONNX 파일, 피처 순서와 스케일러·PCA·스태커 파라미터, 추론용 코드가 포함되어 있다. 학습 데이터와 원본 영상은 사용하지 않는다.
+- `snapguard_m4/`가 0.5초 단위 입력을 처리한다. 기본 모델과 스태커가 이후 구간을 참조하므로 17틱(8.5초) 뒤에 점수가 나온다. 확장 프로그램은 선행 버퍼를 사용해 재생 전에 차단 구간을 예약한다.
+- 기본값은 5개 폴드의 평균이다. 개발 중 단일 폴드만 확인하려면 환경 변수 `SNAPGUARD_M4_FOLDS=0`을 사용한다.
 
-## 민재 M4_Ensemble 엔진 (`snapguard_m4/`)
+<details>
+<summary>개발 당시의 피처 및 연동 검증 기록</summary>
 
-팀원은 드라이브의 `크롬확장프로그램M4.zip` 을 `server/` 에 풀면 아래 1)·2) 를 건너뛸 수 있다 (루트 README '팀원 로컬 실행').
+기존 비교용 도구 `parity.py`와 `refit.py`는 별도 학습 자료와 개발용 패키지가 있어야 한다. 기본 실행에는 사용하지 않는다.
 
-```sh
-cd server
-sh setup_m4.sh                      # .venv 생성 + 패키지 + lightgbm/torch OpenMP 충돌 해결 (macOS, brew 의 libomp 불필요)
-# 1) 민재 번들(git에 안 올림)을 server/bundle/ 에: checkpoints/ models/ scalers_and_params/ contracts/ src/ samples/ reference_video_scores.csv
-# 2) 민재 전체 압축본(Data_analyze_jump_scare.zip)을 풀고, 번들에 없는 M4_Final 전처리 값·Onset 사전 로짓을 뽑는다 → bundle/derived/
-.venv/bin/python -m snapguard_m4.refit <압축 푼 곳>/Data_analyze_jump_scare/new_version
-.venv/bin/python -m snapguard_server --engine snapguard_m4:create          # 5개 fold 평균
-SNAPGUARD_M4_FOLDS=0 .venv/bin/python -m snapguard_m4.parity              # 민재 기준 점수와 대조 (기준 영상은 fold0 검증 영상)
-```
-
-- 학습 코드 함수(`bundle/src`)를 그대로 불러 피처를 만든다. 피처 이름·순서는 시작할 때 LightGBM 모델 5종과 대조한다.
 - 파생 피처 24개(`derived.py`)는 민재 `build_causal_features.py`(15개)·`build_meta_desync_features.py`(9개)를 옮긴 것이다.
   (`build_trainGPU_v2.py` 는 학습 CSV 를 만든 코드가 아님.) 학습 CSV 250편 전체와 대조해 오차 0 (`av_corr_5s` 만 2e-4)
 - `refit` 은 민재 `train_m4_final.prepare_fold_features` 와 같은 호출로 학습 fold 에서 RobustScaler·PCA 를 다시 맞춘다 (학습 안 함).
@@ -53,7 +48,9 @@ SNAPGUARD_M4_FOLDS=0 .venv/bin/python -m snapguard_m4.parity              # 민�
   기준 0.275 로는 1편만 잡힌다. 통합 문제가 아니라 모델 일반화 문제로 보임 (위 대조 결과)
 - 자동화 브라우저 한계: Playwright 브라우저에서는 YouTube 가 앞부분 약 60초까지만 재생한다 (확장 없이도 같음). 실제 확인은 Chrome 에서 직접
 
-## 모델 붙이기 (민재 작업 범위)
+</details>
+
+## 다른 모델 연결
 
 [`snapguard_server/engine.py`](snapguard_server/engine.py)의 `Engine`, `Session`만 구현하면 된다. 서버·확장 쪽은 건드릴 필요 없다.
 예시는 [`dummy.py`](snapguard_server/dummy.py).
@@ -121,7 +118,7 @@ def create() -> Engine:
 ## 테스트
 
 ```sh
-python -m unittest discover -s tests -v            # 서버 단위 테스트 (가짜 모델)
-python -m snapguard_server &                       # 서버를 켠 채로
+SNAPGUARD_M4_FOLDS=0,1,2,3,4 .venv/bin/python -m unittest discover -s tests -v   # 서버 동작과 M4 추론 검증
+.venv/bin/python -m snapguard_server --engine snapguard_m4:create &
 cd .. && ENGINE=server UNMUTED=1 node scripts/e2e-youtube.mjs   # 실제 YouTube에서 서버 판정 → 차단 확인
 ```

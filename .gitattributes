@@ -1,2 +1,6 @@
 data/trainGPU_v2.csv filter=lfs diff=lfs merge=lfs -text
 data/trainGPU_v2_semantic.csv filter=lfs diff=lfs merge=lfs -text
+server/m4_runtime/checkpoints/*.txt binary
+server/m4_runtime/checkpoints/*.pt binary
+server/m4_runtime/models/*.onnx binary
+server/m4_runtime/**/*.npz binary

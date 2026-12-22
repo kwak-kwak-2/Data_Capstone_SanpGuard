@@ -43,7 +43,7 @@ from scipy.ndimage import median_filter
 from scipy.stats import skew as scipy_skew
 from sklearn.metrics import roc_auc_score
 
-PROJECT_ROOT = Path(__file__).resolve().parent.parent
+PROJECT_ROOT = Path(__file__).resolve().parent.parent.parent
 sys.path.insert(0, str(PROJECT_ROOT))
 
 from src.eval_events import benchmark_cpu_latency  # noqa: E402

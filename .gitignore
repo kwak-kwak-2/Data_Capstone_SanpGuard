@@ -39,4 +39,6 @@ models/**/*.parquet
 
 # Binary office reports & archive bundles
 *.hwp
+*.hwpx
+*.pdf
 *.zip
